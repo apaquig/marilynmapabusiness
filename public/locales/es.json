@@ -24,11 +24,11 @@
     },
     "slide_poderes": {
       "title": "Poderes",
-      "desc": "Redacción y notarización de poderes notariales para representación legal, trámites bancarios, inmobiliarios y más."
+      "desc": "Preparación y notarización de poderes, con apoyo para la apostilla ante la entidad oficial, para trámites bancarios, inmobiliarios y más."
     },
     "slide_permisos": {
       "title": "Permisos de Trabajo",
-      "desc": "Gestión completa de la solicitud del permiso de trabajo (I-765), seguimiento y renovaciones para migrantes en New Jersey."
+      "desc": "Ayuda con el llenado y la organización de documentos del permiso de trabajo (I-765), seguimiento y renovaciones. No somos abogados."
     },
     "slide_licencias": {
       "title": "Licencias de Conducir",
@@ -60,11 +60,7 @@
     },
     "slide_doble_nacionalidad": {
       "title": "Doble Nacionalidad",
-      "desc": "Asesoría completa para el proceso de doble nacionalidad, documentación requerida y gestión ante consulados y embajadas."
-    },
-    "slide_divorcios": {
-      "title": "Divorcios",
-      "desc": "Asistencia en el proceso de divorcio sin disputa, preparación de documentos y orientación sobre los pasos legales requeridos en NJ."
+      "desc": "Ayuda para reunir y organizar los documentos que piden los consulados para la doble nacionalidad: actas, apostillas y traducciones."
     },
     "slide_matrimonios": {
       "title": "Matrimonios",
@@ -130,7 +126,7 @@
     },
     "poderes-notariales": {
       "title": "Poderes Notariales",
-      "desc": "Redacción y notarización de poderes notariales para representación legal, trámites bancarios, inmobiliarios y más.",
+      "desc": "Preparación y notarización de poderes, con apoyo para la apostilla ante la entidad oficial, para trámites bancarios, inmobiliarios y más.",
       "spoke_title": "Poderes Notariales en",
       "faqs": [
         {
@@ -145,7 +141,7 @@
     },
     "permisos-de-trabajo": {
       "title": "Permisos de Trabajo",
-      "desc": "Gestión completa de la solicitud del permiso de trabajo (I-765), seguimiento y renovaciones para migrantes en New Jersey.",
+      "desc": "Ayuda con el llenado y la organización de documentos del permiso de trabajo (I-765), seguimiento y renovaciones. No somos abogados.",
       "spoke_title": "Permisos de Trabajo en",
       "faqs": [
         {
@@ -180,7 +176,7 @@
       "faqs": [
         {
           "q": "¿Para qué sirve el ITIN?",
-          "a": "Sirve para pagar impuestos, abrir cuentas bancarias, obtener crédito, tramitar ITIN de dependientes y aplicar a ciertos préstamos."
+          "a": "Sirve para presentar tu declaración de impuestos cuando no tienes Seguro Social. Algunos bancos y prestamistas también lo aceptan como identificación, según cada institución. El ITIN no autoriza a trabajar ni cambia tu estatus migratorio."
         },
         {
           "q": "¿Cómo obtengo mi ITIN en {city}, NJ?",
@@ -195,7 +191,7 @@
       "faqs": [
         {
           "q": "¿Puede un migrante hacer su declaración de taxes en NJ?",
-          "a": "Sí. Todos los que trabajan en EE.UU. deben declarar, sin importar su estatus migratorio. Se puede hacer con ITIN si no tienes seguro social."
+          "a": "Sí. Los migrantes con ingresos pueden presentar su declaración sin importar su estatus migratorio, y si no tienes seguro social se hace con ITIN. Si debes presentar o no depende de tus ingresos y tu situación; lo revisamos contigo."
         },
         {
           "q": "¿Cuánto cuesta preparar los taxes en New Jersey?",
@@ -265,31 +261,16 @@
     },
     "doble-nacionalidad": {
       "title": "Doble Nacionalidad",
-      "desc": "Asesoría completa para el proceso de doble nacionalidad, documentación requerida y gestión ante consulados y embajadas.",
+      "desc": "Ayuda para reunir y organizar los documentos que piden los consulados para la doble nacionalidad: actas, apostillas y traducciones.",
       "spoke_title": "Doble Nacionalidad en",
       "faqs": [
         {
           "q": "¿Cómo obtengo la doble nacionalidad desde New Jersey?",
-          "a": "El proceso varía según tu país de origen. Te ayudamos a identificar los requisitos y a gestionar la documentación necesaria ante el consulado correspondiente."
+          "a": "El proceso varía según tu país de origen. Te ayudamos a reunir y organizar la documentación que pide el consulado correspondiente. Confirma siempre los requisitos con tu consulado."
         },
         {
           "q": "¿Cuánto tarda el proceso de doble nacionalidad?",
           "a": "Depende del país de origen. Te orientamos sobre los tiempos estimados y los pasos a seguir para tu caso específico."
-        }
-      ]
-    },
-    "divorcios": {
-      "title": "Divorcios",
-      "desc": "Asistencia en el proceso de divorcio sin disputa, preparación de documentos y orientación sobre los pasos legales requeridos en NJ.",
-      "spoke_title": "Divorcios en",
-      "faqs": [
-        {
-          "q": "¿Cuánto tarda un divorcio en New Jersey?",
-          "a": "Un divorcio sin disputa puede resolverse en 3-6 meses en NJ. Te ayudamos a preparar todos los documentos correctamente para agilizar el proceso."
-        },
-        {
-          "q": "¿Necesito abogado para divorciarme en NJ?",
-          "a": "Para divorcios sin disputa puedes presentar sin abogado. Nosotros te ayudamos a preparar y organizar toda la documentación requerida."
         }
       ]
     },
@@ -438,7 +419,7 @@
     "services_sub_prefix": "Selecciona el servicio que necesitas para ver información detallada y cómo te ayudamos en",
     "info_title_prefix": "Servicio en",
     "info_text_1": "Atendemos a toda la comunidad hispana de",
-    "info_text_2": "y sus alrededores. Nuestro objetivo es que nunca tengas que ir lejos para resolver tus trámites — te asesoramos en español con la confianza y experiencia de más de 10 años ayudando a familias en New Jersey.",
+    "info_text_2": "y sus alrededores. Nuestro objetivo es que nunca tengas que ir lejos para resolver tus trámites — te atendemos en español con la confianza y experiencia de más de 10 años ayudando a familias en New Jersey.",
     "zip_codes_prefix": "Zip codes que atendemos en",
     "nearby_title": "También atendemos <span>áreas cercanas</span>",
     "nearby_desc_prefix": "Además de",
@@ -453,13 +434,13 @@
   },
   "cities": {
     "newark": {
-      "desc": "Atendemos con orgullo a la diversa comunidad hispana y lusófona en Newark, especialmente en el vibrante distrito de Ironbound. Como el centro económico de Essex County, ofrecemos asesoramiento cercano en trámites migratorios y financieros en español a familias y pequeños empresarios locales."
+      "desc": "Atendemos con orgullo a la diversa comunidad hispana y lusófona en Newark, especialmente en el vibrante distrito de Ironbound. Como el centro económico de Essex County, ofrecemos ayuda cercana con documentos y trámites financieros y migratorios en español a familias y pequeños empresarios locales."
     },
     "elizabeth": {
       "desc": "En Elizabeth, Union County, brindamos apoyo directo a una de las comunidades hispanas más activas de New Jersey. Nos especializamos en la creación de LLCs, bookkeeping y seguros de auto adaptados para empresarios colombianos, peruanos y cubanos del área."
     },
     "paterson": {
-      "desc": "Paterson, conocida históricamente como la Ciudad de la Seda en Passaic County, alberga una de las mayores concentraciones de familias de origen dominicano y peruano. Te asesoramos con confianza en notaría pública, ITIN y preparación de taxes sin salir de tu comunidad."
+      "desc": "Paterson, conocida históricamente como la Ciudad de la Seda en Passaic County, alberga una de las mayores concentraciones de familias de origen dominicano y peruano. Te atendemos con confianza en notaría pública, ITIN y preparación de taxes sin salir de tu comunidad."
     },
     "jersey-city": {
       "desc": "Atendemos a la multicultural y creciente población hispana de Jersey City, Hudson County. Ofrecemos soluciones ágiles en seguros de salud, traducción de documentos y asistencia de crédito a profesionales y familias que residen frente al río Hudson."
@@ -468,10 +449,10 @@
       "desc": "Union City, conocida cariñosamente como la 'Habana en el Hudson' en Hudson County, tiene una rica tradición hispana. Marilyn Paladinez te acompaña paso a paso en trámites de doble nacionalidad, permisos de trabajo y licencias de conducir para la comunidad latina local."
     },
     "trenton": {
-      "desc": "Como la capital del estado de New Jersey en Mercer County, Trenton cuenta con una administración pública clave y una comunidad migrante en constante crecimiento. Brindamos servicios accesibles de contabilidad de negocios y asistencia legal de divorcios sin disputas."
+      "desc": "Como la capital del estado de New Jersey en Mercer County, Trenton cuenta con una administración pública clave y una comunidad migrante en constante crecimiento. Brindamos servicios accesibles de contabilidad de negocios."
     },
     "camden": {
-      "desc": "Servimos con dedicación a las familias y pequeños comercios hispanos en Camden y todo el sur de New Jersey. Ofrecemos asesoramiento integral en español para la solicitud del número ITIN, seguros de vida y planes de crédito para comprar vivienda en Camden County."
+      "desc": "Servimos con dedicación a las familias y pequeños comercios hispanos en Camden y todo el sur de New Jersey. Ofrecemos ayuda en español para la solicitud del número ITIN, seguros de vida y planes de crédito para comprar vivienda en Camden County."
     },
     "clifton": {
       "desc": "En Clifton, Passaic County, apoyamos a familias residenciales y negocios locales ubicados cerca de la Ruta 3. Te ayudamos a preparar tus taxes anuales, redactar poderes notariales y tramitar tu licencia de conducir ante el MVC de forma rápida y sin complicaciones."

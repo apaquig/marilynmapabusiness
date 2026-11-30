@@ -32,6 +32,496 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "por-que-descuentan-impuestos-de-tu-cheque-new-jersey",
+    title: {
+      es: "¿Por qué te descuentan dinero de tu cheque? Lo que casi nadie te explica sobre tu pago en EE. UU.",
+      en: "Why Is Money Taken Out of Your Paycheck? What Almost Nobody Explains About Your U.S. Pay"
+    },
+    excerpt: {
+      es: "Miras tu cheque y ves que falta dinero. Entiende a dónde va cada descuento y por qué dos personas con el mismo sueldo pueden terminar con resultados distintos al final del año.",
+      en: "You look at your check and money is missing. Learn where each deduction goes and why two people with the same salary can end the year with different results."
+    },
+    date: "2026-11-20",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & ITIN",
+      en: "Taxes & ITIN"
+    },
+    categoryKey: "itin",
+    image: "/images/blog/trabajador-hispano-revisando-cheque-descuentos-impuestos-newark-nj.webp",
+    readingTime: "4 min",
+    tip: {
+      es: "El dinero que te retienen del impuesto sobre el ingreso es un adelanto, no el impuesto final. La declaración anual es donde se compara lo que pagaste con lo que realmente debías.",
+      en: "The income tax withheld from your pay is an advance, not the final tax. The annual return is where what you paid is compared with what you actually owed."
+    },
+    content: {
+      es: `
+        <h2>El cheque que recibes no es el sueldo que calculaste</h2>
+        <p>Si trabajas para un empleador en New Jersey, tu cheque casi siempre llega más pequeño que tu pago por hora multiplicado por tus horas. Esa diferencia no es un error: son descuentos. Y saber a dónde va ese dinero cambia la forma en que ves cada pago.</p>
+
+        <h2>¿Qué te descuentan?</h2>
+        <ul>
+          <li><strong>Impuesto federal sobre el ingreso:</strong> tu empleador lo retiene y lo envía al IRS por adelantado, en tu nombre.</li>
+          <li><strong>Seguro Social y Medicare (FICA):</strong> suman el 7.65 % de tu pago bruto: 6.2 % de Seguro Social y 1.45 % de Medicare. Tu empleador aporta una cantidad igual.</li>
+          <li><strong>Impuestos y aportes de New Jersey:</strong> el estado también retiene impuesto sobre el ingreso y aportes para programas como el seguro por incapacidad temporal y la licencia familiar pagada.</li>
+          <li><strong>Otros descuentos:</strong> seguro médico, plan de retiro u otros conceptos que hayas aceptado con tu empleador.</li>
+        </ul>
+
+        <h2>La parte que casi nadie cuenta: es un adelanto</h2>
+        <p>El impuesto sobre el ingreso que te retienen en cada cheque no es el impuesto final. Es un pago adelantado, calculado con los datos que diste en tu formulario W-4. Al terminar el año, la <strong>declaración de impuestos</strong> compara lo que te retuvieron con lo que realmente debías. Si te retuvieron de más, la diferencia puede volver como reembolso. Si te retuvieron de menos, puede quedar un saldo por pagar.</p>
+
+        <h2>Por qué dos personas con el mismo sueldo terminan distinto</h2>
+        <p>El resultado final depende de cosas que el cheque no siempre refleja:</p>
+        <ul>
+          <li>Si tienes hijos u otros dependientes.</li>
+          <li>Tu estado civil y si alguien más en tu hogar trabaja.</li>
+          <li>Si tuviste trabajo extra por tu cuenta, como entregas, limpieza o construcción.</li>
+          <li>Los gastos y créditos que pueden aplicar a tu situación.</li>
+        </ul>
+        <p>Por eso dos vecinos con el mismo salario pueden recibir resultados muy distintos en la misma temporada.</p>
+
+        <h2>Qué puedes mirar hoy en tu recibo de pago</h2>
+        <ol>
+          <li>Busca la diferencia entre el pago <strong>bruto</strong> (antes de descuentos) y el pago <strong>neto</strong> (lo que recibes).</li>
+          <li>Localiza la línea de retención federal y la de New Jersey.</li>
+          <li>Guarda tus recibos. En enero, tu empleador debe darte un formulario W-2 con el resumen del año.</li>
+        </ol>
+
+        <h2>¿Y si algo no te cuadra?</h2>
+        <p>Muchas personas trabajan años sin saber que el dinero retenido es solo un adelanto. Si te das cuenta de que nunca presentaste una declaración o no estás seguro de si te corresponde, lee la siguiente guía: <a href="/blog/nunca-he-declarado-impuestos-que-hacer-new-jersey/">Nunca he declarado impuestos: qué pasa y qué puedes hacer</a>.</p>
+        <p><em>Este artículo es informativo y no constituye asesoría fiscal ni legal personalizada. Las reglas y los montos cambian; confirma en irs.gov y consulta con un profesional para tu caso.</em></p>
+`,
+      en: `
+        <h2>The check you receive is not the pay you calculated</h2>
+        <p>If you work for an employer in New Jersey, your check almost always arrives smaller than your hourly rate multiplied by your hours. That gap is not a mistake: it is deductions. Knowing where that money goes changes how you look at every paycheck.</p>
+
+        <h2>What is taken out?</h2>
+        <ul>
+          <li><strong>Federal income tax:</strong> your employer withholds it and sends it to the IRS in advance, on your behalf.</li>
+          <li><strong>Social Security and Medicare (FICA):</strong> together 7.65% of your gross pay: 6.2% for Social Security and 1.45% for Medicare. Your employer contributes an equal amount.</li>
+          <li><strong>New Jersey taxes and contributions:</strong> the state also withholds income tax and contributions for programs such as temporary disability insurance and paid family leave.</li>
+          <li><strong>Other deductions:</strong> health insurance, retirement plan or other items you agreed to with your employer.</li>
+        </ul>
+
+        <h2>The part almost nobody tells you: it is an advance</h2>
+        <p>The income tax withheld from each check is not the final tax. It is an advance payment, calculated from the information you gave on your W-4 form. At the end of the year, the <strong>tax return</strong> compares what was withheld with what you actually owed. If too much was withheld, the difference can come back as a refund. If too little was withheld, a balance may be due.</p>
+
+        <h2>Why two people with the same salary end up differently</h2>
+        <p>The final result depends on things your paycheck does not always show:</p>
+        <ul>
+          <li>Whether you have children or other dependents.</li>
+          <li>Your filing status and whether someone else in your household works.</li>
+          <li>Whether you had extra work on your own, such as deliveries, cleaning or construction.</li>
+          <li>The expenses and credits that may apply to your situation.</li>
+        </ul>
+        <p>That is why two neighbors with the same salary can get very different results in the same season.</p>
+
+        <h2>What you can check today on your pay stub</h2>
+        <ol>
+          <li>Find the difference between <strong>gross</strong> pay (before deductions) and <strong>net</strong> pay (what you receive).</li>
+          <li>Locate the federal withholding line and the New Jersey line.</li>
+          <li>Keep your stubs. In January, your employer must give you a W-2 form summarizing the year.</li>
+        </ol>
+
+        <h2>What if something does not add up?</h2>
+        <p>Many people work for years without knowing that withheld money is only an advance. If you realize you never filed a return or you are not sure whether you must, read the next guide: <a href="/en/blog/nunca-he-declarado-impuestos-que-hacer-new-jersey/">I Have Never Filed Taxes: What Happens and What You Can Do</a>.</p>
+        <p><em>This article is informational and is not personalized tax or legal advice. Rules and amounts change; confirm at irs.gov and consult a professional for your case.</em></p>
+`
+    }
+  },
+  {
+    slug: "nunca-he-declarado-impuestos-que-hacer-new-jersey",
+    title: {
+      es: "Nunca he declarado impuestos: qué pasa y qué puedes hacer si trabajas en New Jersey",
+      en: "I Have Never Filed Taxes: What Happens and What You Can Do If You Work in New Jersey"
+    },
+    excerpt: {
+      es: "Si llevas años trabajando sin presentar una declaración, no estás solo. Conoce qué consecuencias pueden existir, qué plazos importan y cómo ponerte al día paso a paso.",
+      en: "If you have worked for years without filing a return, you are not alone. Learn what consequences may exist, which deadlines matter and how to catch up step by step."
+    },
+    date: "2026-11-22",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & ITIN",
+      en: "Taxes & ITIN"
+    },
+    categoryKey: "itin",
+    image: "/images/blog/mujer-preocupada-correo-sin-abrir-impuestos-irs-new-jersey.webp",
+    readingTime: "6 min",
+    tip: {
+      es: "Si te deben un reembolso, no hay multa por presentar tarde, pero el plazo para reclamarlo es limitado. Por eso conviene empezar por el año más reciente y no esperar más.",
+      en: "If you are owed a refund there is no penalty for filing late, but the window to claim it is limited. That is why it is best to start with the most recent year and not wait longer."
+    },
+    content: {
+      es: `
+        <h2>Sentir miedo es normal; esconder el problema no ayuda</h2>
+        <p>Mucha gente en New Jersey llega a esta duda después de años de trabajo: <em>“nunca presenté una declaración, ¿ahora qué?”</em>. Algunos no sabían que debían hacerlo; otros tenían miedo o no tenían Seguro Social. La buena noticia es que normalmente <strong>sí se puede ponerse al día</strong>, aunque lo mejor es hacerlo con orden y sin dejarlo más tiempo.</p>
+
+        <h2>¿Qué puede pasar si no declaras?</h2>
+        <ul>
+          <li><strong>Si debes impuestos:</strong> el IRS puede cobrar multas por no presentar a tiempo y por no pagar a tiempo, además de intereses. La multa por no presentar suele ser mayor que la de pagar tarde, por lo que presentar cuanto antes reduce el costo.</li>
+          <li><strong>Si te deben un reembolso:</strong> no hay multa por presentar tarde, pero el derecho a reclamarlo vence normalmente a los <strong>tres años</strong> de la fecha límite original de esa declaración. Pasado ese tiempo, el dinero se pierde.</li>
+          <li><strong>Otros efectos:</strong> sin declaraciones es más difícil comprobar ingresos para préstamos, alquileres o un negocio.</li>
+        </ul>
+
+        <h2>Pasos para ponerte al día</h2>
+        <ol>
+          <li><strong>Haz la lista de años y empleadores.</strong> Anota en qué años trabajaste y para quién.</li>
+          <li><strong>Reúne tus documentos.</strong> Formularios W-2, 1099, recibos de pago y registros de ingresos por cuenta propia. Si perdiste alguno, el IRS ofrece transcripciones de ingresos y se puede pedir copia al empleador.</li>
+          <li><strong>Comienza por el año más reciente.</strong> Después sigue con los anteriores. Cada año se presenta por separado.</li>
+          <li><strong>Revisa tu número de identificación.</strong> Si no tienes Seguro Social, puede hacerse con un ITIN. Lee <a href="/blog/taxes-sin-numero-seguro-social-new-jersey/">cómo hacer tus taxes sin Seguro Social en New Jersey</a>.</li>
+          <li><strong>Presenta y guarda copias.</strong> Si resultas deber dinero, pregunta por planes de pago antes de que crezcan los intereses.</li>
+        </ol>
+
+        <h2>La pregunta que muchos no se atreven a hacer</h2>
+        <p>Varias personas temen que declarar las ponga en riesgo por su situación migratoria. La información fiscal está protegida por la ley, pero el intercambio de datos entre el IRS e inmigración ha sido objeto de disputas judiciales. Si tu caso migratorio es delicado, <strong>consulta primero con un abogado de inmigración</strong>. Nosotros preparamos documentos y declaraciones, pero no somos abogados ni damos asesoría migratoria.</p>
+
+        <h2>Qué hacer esta semana</h2>
+        <ul>
+          <li>Anota los años que faltan y los documentos que tienes.</li>
+          <li>No te dejes llevar por quien te prometa “borrar” el problema o un reembolso garantizado.</li>
+          <li>Busca ayuda para ordenar el caso. En la siguiente guía comparamos tus opciones: <a href="/blog/como-declarar-impuestos-new-jersey-opciones/">cómo declarar impuestos en New Jersey</a>.</li>
+        </ul>
+        <p><em>Este artículo es informativo y no constituye asesoría fiscal ni legal personalizada. Las reglas y los montos cambian; confirma en irs.gov y consulta con un profesional para tu caso.</em></p>
+`,
+      en: `
+        <h2>Feeling afraid is normal; hiding the problem does not help</h2>
+        <p>Many people in New Jersey reach this question after years of work: <em>“I never filed a return, now what?”</em>. Some did not know they had to; others were afraid or had no Social Security number. The good news is that you can usually <strong>catch up</strong>, although it is best to do it in an orderly way and not wait any longer.</p>
+
+        <h2>What can happen if you do not file?</h2>
+        <ul>
+          <li><strong>If you owe taxes:</strong> the IRS can charge penalties for filing late and for paying late, plus interest. The late-filing penalty is usually larger than the late-payment one, so filing sooner reduces the cost.</li>
+          <li><strong>If you are owed a refund:</strong> there is no penalty for filing late, but the right to claim it normally expires <strong>three years</strong> after that return's original due date. After that, the money is lost.</li>
+          <li><strong>Other effects:</strong> without returns it is harder to prove income for loans, rentals or a business.</li>
+        </ul>
+
+        <h2>Steps to catch up</h2>
+        <ol>
+          <li><strong>List the years and employers.</strong> Write down which years you worked and for whom.</li>
+          <li><strong>Gather your documents.</strong> W-2 and 1099 forms, pay stubs and records of self-employment income. If you lost any, the IRS offers income transcripts and you can ask the employer for a copy.</li>
+          <li><strong>Start with the most recent year.</strong> Then move to earlier ones. Each year is filed separately.</li>
+          <li><strong>Check your tax ID number.</strong> If you do not have a Social Security number, it can be done with an ITIN. Read <a href="/en/blog/taxes-sin-numero-seguro-social-new-jersey/">how to file your taxes without a Social Security number in New Jersey</a>.</li>
+          <li><strong>File and keep copies.</strong> If you owe money, ask about payment plans before interest grows.</li>
+        </ol>
+
+        <h2>The question many people are afraid to ask</h2>
+        <p>Several people fear that filing could put them at risk because of their immigration situation. Tax information is protected by law, but data sharing between the IRS and immigration authorities has been the subject of court disputes. If your immigration case is sensitive, <strong>consult an immigration attorney first</strong>. We prepare documents and returns, but we are not attorneys and do not give immigration advice.</p>
+
+        <h2>What to do this week</h2>
+        <ul>
+          <li>Write down the missing years and the documents you have.</li>
+          <li>Do not trust anyone who promises to “erase” the problem or a guaranteed refund.</li>
+          <li>Get help organizing your case. In the next guide we compare your options: <a href="/en/blog/como-declarar-impuestos-new-jersey-opciones/">how to file taxes in New Jersey</a>.</li>
+        </ul>
+        <p><em>This article is informational and is not personalized tax or legal advice. Rules and amounts change; confirm at irs.gov and consult a professional for your case.</em></p>
+`
+    }
+  },
+  {
+    slug: "como-declarar-impuestos-new-jersey-opciones",
+    title: {
+      es: "Cómo declarar impuestos en New Jersey: 4 opciones y cuándo conviene cada una",
+      en: "How to File Taxes in New Jersey: 4 Options and When Each One Makes Sense"
+    },
+    excerpt: {
+      es: "Software, ayuda gratuita, preparador o contador: compara las cuatro formas de presentar tu declaración y elige según tus ingresos, tu número de identificación y qué tan complicado es tu caso.",
+      en: "Software, free help, a preparer or an accountant: compare the four ways to file your return and choose based on your income, your ID number and how complicated your case is."
+    },
+    date: "2026-11-24",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & ITIN",
+      en: "Taxes & ITIN"
+    },
+    categoryKey: "itin",
+    image: "/images/blog/comparar-opciones-declarar-impuestos-new-jersey.webp",
+    readingTime: "6 min",
+    tip: {
+      es: "No existe una opción mejor para todos. Un caso simple con un solo W-2 es muy distinto de uno con trabajo por cuenta propia, ITIN o varios años pendientes.",
+      en: "There is no single best option for everyone. A simple case with one W-2 is very different from one with self-employment, an ITIN or several years pending."
+    },
+    content: {
+      es: `
+        <h2>Ya sabes que debes declarar. ¿Cómo lo haces?</h2>
+        <p>Si ya entendiste cómo funcionan los descuentos de tu cheque y que quizá te toca presentar una declaración, la siguiente pregunta es práctica: <strong>¿cómo la hago y con quién?</strong> En New Jersey hay cuatro caminos principales.</p>
+
+        <h2>Opción 1: Declarar tú mismo con software</h2>
+        <p>Programas en línea te guían con preguntas. El IRS ofrece también <strong>Free File</strong> para quienes ingresan por debajo de un límite que cambia cada año.</p>
+        <ul>
+          <li><strong>Conviene si:</strong> tienes un caso simple, por ejemplo un solo W-2 y sin ingresos extra.</li>
+          <li><strong>Cuidado si:</strong> no tienes Seguro Social (algunos programas no atienden ITIN), tienes trabajo por cuenta propia o varios años pendientes.</li>
+        </ul>
+
+        <h2>Opción 2: Ayuda gratuita (VITA/TCE)</h2>
+        <p>El programa <strong>VITA</strong> del IRS ofrece preparación gratuita a personas con ingresos moderados, con voluntarios certificados. Puedes buscar sitios cercanos en irs.gov.</p>
+        <ul>
+          <li><strong>Conviene si:</strong> tu ingreso califica y tu caso es sencillo.</li>
+          <li><strong>Cuidado si:</strong> hay cupos limitados en temporada alta y no todos los sitios atienden casos con negocio propio.</li>
+        </ul>
+
+        <h2>Opción 3: Un preparador de taxes</h2>
+        <p>Un preparador revisa tus documentos, prepara la declaración y la presenta contigo. Es frecuente entre personas con varios ingresos, ITIN o dudas sobre qué gastos pueden restar.</p>
+        <ul>
+          <li><strong>Conviene si:</strong> prefieres atención en español, tienes ingresos 1099 o necesitas tramitar un ITIN junto con tu declaración.</li>
+          <li><strong>Cuidado:</strong> no todos son iguales. Aquí importa elegir bien; te dejamos una guía para hacerlo.</li>
+        </ul>
+
+        <h2>Opción 4: Un contador (CPA) o agente inscrito</h2>
+        <p>Son profesionales con credenciales más amplias, útiles cuando hay situaciones complejas: negocio con empleados, múltiples estados, o una auditoría.</p>
+
+        <h2>Cómo decidir según tu situación</h2>
+        <ul>
+          <li><strong>Un solo W-2, caso simple:</strong> software o VITA.</li>
+          <li><strong>Trabajo por tu cuenta (1099), delivery, construcción, limpieza:</strong> preparador con experiencia en autoempleo.</li>
+          <li><strong>Sin Seguro Social (ITIN):</strong> preparador o agente que pueda ayudarte también con el ITIN.</li>
+          <li><strong>Años pendientes o carta del IRS:</strong> preparador experimentado y, si hay deuda grande, un profesional autorizado para representarte.</li>
+        </ul>
+
+        <h2>Siguiente paso</h2>
+        <p>Si ya te inclinas por un preparador, antes de elegir lee <a href="/blog/como-elegir-preparador-de-taxes-newark-nj/">cómo elegir un preparador de taxes en Newark: 8 preguntas</a>. También puedes conocer nuestro <a href="/servicios/taxes/">servicio de preparación de taxes</a>.</p>
+        <p><em>Este artículo es informativo y no constituye asesoría fiscal ni legal personalizada. Las reglas y los montos cambian; confirma en irs.gov y consulta con un profesional para tu caso.</em></p>
+`,
+      en: `
+        <h2>You know you must file. How do you do it?</h2>
+        <p>If you already understand how your paycheck deductions work and that you may need to file a return, the next question is practical: <strong>how do I do it and with whom?</strong> In New Jersey there are four main paths.</p>
+
+        <h2>Option 1: File yourself with software</h2>
+        <p>Online programs guide you with questions. The IRS also offers <strong>Free File</strong> for people whose income is below a limit that changes every year.</p>
+        <ul>
+          <li><strong>Makes sense if:</strong> your case is simple, for example one W-2 and no extra income.</li>
+          <li><strong>Be careful if:</strong> you do not have a Social Security number (some programs do not handle ITINs), you are self-employed or you have several years pending.</li>
+        </ul>
+
+        <h2>Option 2: Free help (VITA/TCE)</h2>
+        <p>The IRS <strong>VITA</strong> program offers free preparation to people with moderate income, with certified volunteers. You can find nearby sites at irs.gov.</p>
+        <ul>
+          <li><strong>Makes sense if:</strong> your income qualifies and your case is simple.</li>
+          <li><strong>Be careful if:</strong> slots are limited in peak season and not every site handles cases with a business of your own.</li>
+        </ul>
+
+        <h2>Option 3: A tax preparer</h2>
+        <p>A preparer reviews your documents, prepares the return and files it with you. It is common among people with several incomes, an ITIN or questions about which expenses they can deduct.</p>
+        <ul>
+          <li><strong>Makes sense if:</strong> you prefer service in Spanish, you have 1099 income or you need to apply for an ITIN together with your return.</li>
+          <li><strong>Be careful:</strong> they are not all the same. Choosing well matters; we have a guide for that.</li>
+        </ul>
+
+        <h2>Option 4: An accountant (CPA) or enrolled agent</h2>
+        <p>These are professionals with broader credentials, useful for complex situations: a business with employees, multiple states or an audit.</p>
+
+        <h2>How to decide based on your situation</h2>
+        <ul>
+          <li><strong>One W-2, simple case:</strong> software or VITA.</li>
+          <li><strong>Self-employed (1099), delivery, construction, cleaning:</strong> a preparer with self-employment experience.</li>
+          <li><strong>No Social Security number (ITIN):</strong> a preparer or agent who can also help with the ITIN.</li>
+          <li><strong>Pending years or an IRS letter:</strong> an experienced preparer and, if there is a large debt, a professional authorized to represent you.</li>
+        </ul>
+
+        <h2>Next step</h2>
+        <p>If you are leaning toward a preparer, before choosing read <a href="/en/blog/como-elegir-preparador-de-taxes-newark-nj/">how to choose a tax preparer in Newark: 8 questions</a>. You can also learn about our <a href="/en/services/taxes/">tax preparation service</a>.</p>
+        <p><em>This article is informational and is not personalized tax or legal advice. Rules and amounts change; confirm at irs.gov and consult a professional for your case.</em></p>
+`
+    }
+  },
+  {
+    slug: "como-elegir-preparador-de-taxes-newark-nj",
+    title: {
+      es: "Cómo elegir un preparador de taxes en Newark: 8 preguntas antes de contratar",
+      en: "How to Choose a Tax Preparer in Newark: 8 Questions Before You Hire"
+    },
+    excerpt: {
+      es: "No todos los preparadores son iguales. Estas 8 preguntas te ayudan a reconocer a un profesional confiable y a evitar promesas de reembolsos inflados y cobros escondidos.",
+      en: "Not all preparers are the same. These 8 questions help you recognize a trustworthy professional and avoid inflated refund promises and hidden fees."
+    },
+    date: "2026-11-26",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & ITIN",
+      en: "Taxes & ITIN"
+    },
+    categoryKey: "itin",
+    image: "/images/blog/elegir-preparador-de-taxes-newark-nj.webp",
+    readingTime: "6 min",
+    tip: {
+      es: "Un buen preparador firma la declaración, te explica lo que presenta y no te cobra un porcentaje de tu reembolso. Si algo de eso falta, busca otra opción.",
+      en: "A good preparer signs the return, explains what they file and does not charge you a percentage of your refund. If any of that is missing, look for another option."
+    },
+    content: {
+      es: `
+        <h2>Entregas tus documentos más personales. Elige con cuidado</h2>
+        <p>Para preparar tu declaración, un preparador conoce tus ingresos, tu domicilio y tus números de identificación. Por eso conviene hacer preguntas antes de contratar, sea con nosotros o con cualquier otra oficina de Newark. Estas son las 8 que más ayudan.</p>
+
+        <h2>Las 8 preguntas</h2>
+        <ol>
+          <li><strong>¿Tiene un PTIN y lo escribe en mi declaración?</strong> Quien cobra por preparar impuestos debe tener un número de preparador del IRS (PTIN) y firmar la declaración. Si no firma, desconfía.</li>
+          <li><strong>¿Cómo cobra?</strong> Pide el precio por escrito y antes de empezar. Desconfía de quien cobra un porcentaje de tu reembolso.</li>
+          <li><strong>¿Me explica lo que presenta?</strong> Debes poder entender las líneas principales antes de firmar.</li>
+          <li><strong>¿A qué cuenta va mi reembolso?</strong> El depósito debe ir a <em>tu</em> cuenta, no a la del preparador.</li>
+          <li><strong>¿Tiene experiencia con mi tipo de caso?</strong> Pregunta por trabajo por cuenta propia (1099), ITIN, varios años pendientes o negocio propio.</li>
+          <li><strong>¿Qué pasa si recibo una carta del IRS?</strong> Pregunta cómo te apoyan después de presentar y qué incluye el precio.</li>
+          <li><strong>¿Presenta de forma electrónica y me da copia?</strong> Debes recibir una copia completa de lo que se presentó.</li>
+          <li><strong>¿Cómo protege mis documentos?</strong> Pregunta cómo recibe y guarda tu información y por qué medio se envía.</li>
+        </ol>
+
+        <h2>Señales de alerta</h2>
+        <ul>
+          <li>Promete un reembolso grande sin ver tus documentos.</li>
+          <li>No quiere firmar la declaración o te pide firmar una en blanco.</li>
+          <li>Cobra en efectivo sin recibo.</li>
+          <li>Inventa gastos o dependientes para subir el reembolso. Eso puede generar problemas serios para ti.</li>
+        </ul>
+
+        <h2>Cómo trabajamos en MAPA Business</h2>
+        <p>Preguntarnos todo esto es parte del proceso. Esto es lo que puedes esperar de nuestra oficina en Newark:</p>
+        <ul>
+          <li><strong>Consulta inicial sin costo</strong> para revisar tu caso.</li>
+          <li><strong>Atención en español e inglés</strong>, por llamada o en línea; no necesitas venir a la oficina para la mayoría de los trámites.</li>
+          <li><strong>Agente tramitador certificado (CAA) del IRS</strong> para solicitar o renovar tu ITIN.</li>
+          <li>Primero hablamos por llamada y acordamos cómo enviar los documentos (por correo electrónico u otro medio).</li>
+        </ul>
+        <p>Si ya estás listo, lee cómo funciona el proceso y qué documentos reunir: <a href="/blog/taxes-newark-nj-documentos-y-como-agendar-cita/">Taxes en Newark: documentos y cómo agendar tu cita</a>.</p>
+        <p><em>Este artículo es informativo y no constituye asesoría fiscal ni legal personalizada. Las reglas y los montos cambian; confirma en irs.gov y consulta con un profesional para tu caso.</em></p>
+`,
+      en: `
+        <h2>You hand over your most personal documents. Choose carefully</h2>
+        <p>To prepare your return, a preparer learns your income, your address and your identification numbers. That is why it makes sense to ask questions before hiring, whether with us or with any other office in Newark. These are the 8 that help the most.</p>
+
+        <h2>The 8 questions</h2>
+        <ol>
+          <li><strong>Do you have a PTIN and do you put it on my return?</strong> Anyone who is paid to prepare taxes must have an IRS preparer number (PTIN) and sign the return. If they do not sign, be wary.</li>
+          <li><strong>How do you charge?</strong> Ask for the price in writing and before you start. Be wary of anyone who charges a percentage of your refund.</li>
+          <li><strong>Will you explain what you file?</strong> You must be able to understand the main lines before signing.</li>
+          <li><strong>Which account does my refund go to?</strong> The deposit must go to <em>your</em> account, not the preparer's.</li>
+          <li><strong>Do you have experience with my type of case?</strong> Ask about self-employment (1099), ITIN, several pending years or your own business.</li>
+          <li><strong>What happens if I get an IRS letter?</strong> Ask how they support you after filing and what the price includes.</li>
+          <li><strong>Do you file electronically and give me a copy?</strong> You must receive a complete copy of what was filed.</li>
+          <li><strong>How do you protect my documents?</strong> Ask how they receive and store your information and through which channel it is sent.</li>
+        </ol>
+
+        <h2>Warning signs</h2>
+        <ul>
+          <li>They promise a big refund without seeing your documents.</li>
+          <li>They refuse to sign the return or ask you to sign a blank one.</li>
+          <li>They charge in cash without a receipt.</li>
+          <li>They invent expenses or dependents to raise the refund. That can cause serious problems for you.</li>
+        </ul>
+
+        <h2>How we work at MAPA Business</h2>
+        <p>Asking us all of this is part of the process. This is what you can expect from our office in Newark:</p>
+        <ul>
+          <li><strong>A free initial consultation</strong> to review your case.</li>
+          <li><strong>Service in Spanish and English</strong>, by phone or online; you do not need to come to the office for most procedures.</li>
+          <li><strong>IRS Certified Acceptance Agent (CAA)</strong> to apply for or renew your ITIN.</li>
+          <li>We first talk by phone and agree on how to send your documents (by email or another channel).</li>
+        </ul>
+        <p>If you are ready, read how the process works and which documents to gather: <a href="/en/blog/taxes-newark-nj-documentos-y-como-agendar-cita/">Taxes in Newark: documents and how to book your appointment</a>.</p>
+        <p><em>This article is informational and is not personalized tax or legal advice. Rules and amounts change; confirm at irs.gov and consult a professional for your case.</em></p>
+`
+    }
+  },
+  {
+    slug: "taxes-newark-nj-documentos-y-como-agendar-cita",
+    title: {
+      es: "Taxes en Newark con MAPA Business: documentos que necesitas y cómo agendar tu cita",
+      en: "Taxes in Newark with MAPA Business: Documents You Need and How to Book Your Appointment"
+    },
+    excerpt: {
+      es: "Lista de documentos, pasos del proceso y cómo agendar tu cita de taxes en Newark. Llama primero, acordamos cómo enviar tus documentos y preparamos tu declaración.",
+      en: "Document checklist, process steps and how to book your tax appointment in Newark. Call first, we agree on how to send your documents and we prepare your return."
+    },
+    date: "2026-11-28",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & ITIN",
+      en: "Taxes & ITIN"
+    },
+    categoryKey: "itin",
+    image: "/images/blog/cita-de-taxes-newark-nj-documentos-listos.webp",
+    readingTime: "5 min",
+    tip: {
+      es: "Llegar con tus documentos organizados acelera todo. Si te falta alguno, llámanos primero: te decimos qué es indispensable y cómo conseguir el resto.",
+      en: "Arriving with your documents organized speeds everything up. If you are missing any, call us first: we tell you what is essential and how to get the rest."
+    },
+    content: {
+      es: `
+        <h2>Ya decidiste hacer tus taxes. Esto es lo que sigue</h2>
+        <p>Si estás leyendo esto, probablemente ya sabes que debes presentar tu declaración y quieres hacerlo con una oficina de confianza en Newark. Aquí tienes la lista de lo que necesitas y los pasos para agendar. La fecha límite general para la declaración del año fiscal 2026 es el <strong>15 de abril de 2027</strong>, salvo prórrogas oficiales.</p>
+
+        <h2>Documentos que normalmente necesitas</h2>
+        <ul>
+          <li><strong>Identificación:</strong> pasaporte, licencia de conducir o identificación estatal.</li>
+          <li><strong>Número de identificación fiscal</strong> de ti y de cada persona que incluyas: Seguro Social o ITIN.</li>
+          <li><strong>Ingresos:</strong> formularios W-2 de cada empleador, 1099-NEC, 1099-K u otros.</li>
+          <li><strong>Trabajo por cuenta propia:</strong> registro de ingresos y gastos, recibos, millas recorridas.</li>
+          <li><strong>Dependientes:</strong> nombre, fecha de nacimiento y número de identificación de cada uno.</li>
+          <li><strong>Datos bancarios</strong> para recibir un reembolso por depósito directo.</li>
+          <li><strong>Seguro médico del Marketplace:</strong> formulario 1095-A, si aplica.</li>
+          <li><strong>Declaración del año anterior</strong>, si la tienes.</li>
+        </ul>
+        <p>¿Te falta alguno? Llama igual. Te decimos cuáles son indispensables y cómo conseguir el resto.</p>
+
+        <h2>Cómo agendar y cómo es el proceso</h2>
+        <ol>
+          <li><strong>Llámanos o escríbenos por WhatsApp</strong> al (862) 622-8339. Atendemos de lunes a sábado, de 9:00 a. m. a 6:00 p. m.</li>
+          <li><strong>Hacemos una consulta inicial sin costo</strong> para entender tu caso: empleo, trabajo por cuenta propia, ITIN o años pendientes.</li>
+          <li><strong>Acordamos cómo enviar tus documentos</strong>, por correo electrónico u otro medio, y qué necesitamos exactamente.</li>
+          <li><strong>Preparamos tu declaración federal y de New Jersey</strong> y te la explicamos antes de presentarla.</li>
+          <li><strong>Presentamos y te entregamos copia</strong> de lo que se envió.</li>
+        </ol>
+
+        <h2>¿Tengo que ir a la oficina?</h2>
+        <p>Para la mayoría de los trámites de taxes, no. Se resuelven en línea o por llamada. Si necesitas notarización, la firma ante la notaria sí es presencial en nuestra oficina de <strong>20 Bloomfield Pl, Newark, NJ 07104</strong>.</p>
+
+        <h2>¿Sin Seguro Social?</h2>
+        <p>Si usas ITIN o necesitas tramitarlo, también podemos ayudarte como agentes tramitadores certificados (CAA) del IRS. Puedes leer más en <a href="/servicios/itin/">nuestro servicio de ITIN</a>.</p>
+
+        <h2>Agenda hoy</h2>
+        <p>Cuanto antes reúnas tus documentos, más tranquila será la temporada.</p>
+        <p><a href="/#contacto" style="display:inline-block;background:#cc0000;color:#ffffff;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;">Hablar con MAPA Business</a></p>
+        <p>Más información sobre el <a href="/servicios/taxes/">servicio de preparación de taxes en Newark</a>.</p>
+        <p><em>Este artículo es informativo y no constituye asesoría fiscal ni legal personalizada. Las reglas y los montos cambian; confirma en irs.gov y consulta con un profesional para tu caso.</em></p>
+`,
+      en: `
+        <h2>You decided to do your taxes. Here is what comes next</h2>
+        <p>If you are reading this, you probably already know you must file and want to do it with a trusted office in Newark. Here is the list of what you need and the steps to book. The general deadline for the 2026 tax year return is <strong>April 15, 2027</strong>, unless official extensions apply.</p>
+
+        <h2>Documents you normally need</h2>
+        <ul>
+          <li><strong>ID:</strong> passport, driver's license or state ID.</li>
+          <li><strong>Tax identification number</strong> for you and each person you include: Social Security number or ITIN.</li>
+          <li><strong>Income:</strong> W-2 forms from each employer, 1099-NEC, 1099-K or others.</li>
+          <li><strong>Self-employment:</strong> record of income and expenses, receipts, miles driven.</li>
+          <li><strong>Dependents:</strong> name, date of birth and ID number for each one.</li>
+          <li><strong>Bank details</strong> to receive a refund by direct deposit.</li>
+          <li><strong>Marketplace health insurance:</strong> Form 1095-A, if it applies.</li>
+          <li><strong>Prior-year return</strong>, if you have it.</li>
+        </ul>
+        <p>Missing something? Call anyway. We tell you which ones are essential and how to get the rest.</p>
+
+        <h2>How to book and how the process works</h2>
+        <ol>
+          <li><strong>Call or message us on WhatsApp</strong> at (862) 622-8339. We are open Monday to Saturday, 9:00 a.m. to 6:00 p.m.</li>
+          <li><strong>We do a free initial consultation</strong> to understand your case: employment, self-employment, ITIN or pending years.</li>
+          <li><strong>We agree on how you send your documents</strong>, by email or another channel, and exactly what we need.</li>
+          <li><strong>We prepare your federal and New Jersey return</strong> and explain it to you before filing.</li>
+          <li><strong>We file and give you a copy</strong> of what was sent.</li>
+        </ol>
+
+        <h2>Do I have to go to the office?</h2>
+        <p>For most tax procedures, no. They are handled online or by phone. If you need notarization, the signature before the notary is in person at our office at <strong>20 Bloomfield Pl, Newark, NJ 07104</strong>.</p>
+
+        <h2>No Social Security number?</h2>
+        <p>If you use an ITIN or need to apply for one, we can also help as IRS Certified Acceptance Agents (CAA). You can read more in <a href="/en/services/itin/">our ITIN service</a>.</p>
+
+        <h2>Book today</h2>
+        <p>The sooner you gather your documents, the calmer the season will be.</p>
+        <p><a href="/en/#contacto" style="display:inline-block;background:#cc0000;color:#ffffff;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;">Talk to MAPA Business</a></p>
+        <p>More about the <a href="/en/services/taxes/">tax preparation service in Newark</a>.</p>
+        <p><em>This article is informational and is not personalized tax or legal advice. Rules and amounts change; confirm at irs.gov and consult a professional for your case.</em></p>
+`
+    }
+  },
+  {
     slug: "itin-new-jersey-guia-solicitud-renovacion",
     title: {
       es: "Cómo Sacar o Renovar un ITIN en New Jersey | Guía Completa",
@@ -48,7 +538,7 @@ export const posts: Post[] = [
       en: "ITIN & Taxes"
     },
     categoryKey: "itin",
-    image: "/images/blog/itin-new-jersey-guia-solicitud-renovacion.png",
+    image: "/images/blog/itin-new-jersey-solicitud-renovacion.webp",
     readingTime: "8 min",
     tip: {
       es: "Un ITIN que no se use en una declaración federal de impuestos durante 3 años tributarios consecutivos expira el 31 de diciembre. Si planeas hacer taxes y tu número venció, renuévalo con anticipación para evitar retrasos en tus reembolsos.",
@@ -355,7 +845,7 @@ export const posts: Post[] = [
       en: "Immigration & Family"
     },
     categoryKey: "immigration",
-    image: "/images/blog/estatus-juvenil-new-jersey.png",
+    image: "/images/blog/estatus-juvenil-sijs-new-jersey.webp",
     readingTime: "6 min",
     tip: {
       es: "Si el joven tiene 17, 18, 19 o 20 años, la División de Familia de la Corte de New Jersey puede evaluar el caso antes de cumplir los 21. No esperes a tener 20 años y 11 meses para buscar información.",
@@ -579,7 +1069,7 @@ export const posts: Post[] = [
       en: "Insurance & Auto"
     },
     categoryKey: "transit",
-    image: "/images/blog/requisitos-cotizar-seguro-auto-newark-nj.png",
+    image: "/images/blog/cotizar-seguro-de-auto-newark-nj.webp",
     readingTime: "5 min",
     tip: {
       es: "Tener a la mano tu licencia de conducir, la tarjeta de registro (registration) y la información de tu seguro anterior agiliza tu cotización y te asegura el mejor precio posible. En nuestra oficina en Newark te atendemos de forma personalizada.",
@@ -709,11 +1199,11 @@ export const posts: Post[] = [
       en: "Taxes & ITIN"
     },
     categoryKey: "itin",
-    image: "/images/blog/itin-number-guide.jpg",
+    image: "/images/blog/que-es-un-itin-newark-nj.webp",
     readingTime: "5 min",
     tip: {
-      es: "El ITIN es estrictamente confidencial. Bajo la sección 6103 de la ley federal del IRS, tu información fiscal está protegida y no puede ser compartida con agencias de inmigración como el ICE. Tramitar tu ITIN y declarar impuestos es seguro y protege tu futuro legal.",
-      en: "The ITIN is strictly confidential. Under Section 6103 of the IRS federal tax code, your tax information is protected and cannot be shared with immigration agencies like ICE. Filing for your ITIN and reporting taxes is safe and protects your legal future."
+      es: "La sección 6103 de la ley federal protege tu información fiscal y limita cuándo el IRS puede compartirla. Aun así, el intercambio de datos entre el IRS e inmigración ha sido objeto de disputas judiciales, así que si tu situación migratoria es delicada, consulta antes con un abogado de inmigración.",
+      en: "Section 6103 of the federal tax code protects your tax information and limits when the IRS can share it. Even so, data sharing between the IRS and immigration authorities has been the subject of court disputes, so if your immigration situation is sensitive, consult an immigration attorney first."
     },
     content: {
       es: `
@@ -743,9 +1233,9 @@ export const posts: Post[] = [
         <p>Obtener y mantener activo tu ITIN te ofrece múltiples ventajas para consolidar tu estabilidad financiera y legal en New Jersey:</p>
         <ol>
           <li><strong>Declarar y Pagar tus Taxes:</strong> Te permite cumplir con tus obligaciones fiscales ante el IRS y el estado de New Jersey, demostrando que eres un miembro productivo y que cumple con la ley.</li>
-          <li><strong>Historial de Cumplimiento Fiscal:</strong> Tener tus declaraciones de taxes al día utilizando tu ITIN es una prueba de \"buen carácter moral\", un factor muy favorable en futuros procesos migratorios o de regularización en los Estados Unidos.</li>
+          <li><strong>Historial de Cumplimiento Fiscal:</strong> Tener tus declaraciones de taxes al día con tu ITIN puede servir como evidencia de cumplimiento fiscal en trámites migratorios futuros. Consulta con un abogado de inmigración sobre tu caso.</li>
           <li><strong>Abrir Cuentas Bancarias:</strong> Muchas instituciones financieras locales en Newark, Elizabeth y Harrison te permiten abrir cuentas de ahorros, solicitar tarjetas de crédito y obtener préstamos hipotecarios o comerciales usando tu ITIN.</li>
-          <li><strong>Reclamar Créditos Tributarios Familiares:</strong> Te permite declarar dependientes y cónyuges para reclamar deducciones y créditos fiscales autorizados por la ley (como el Child Tax Credit para dependientes con SSN).</li>
+          <li><strong>Reclamar Créditos Tributarios Familiares:</strong> Te permite declarar dependientes y cónyuges para reclamar los créditos que apliquen a tu caso. Algunos créditos, como el Child Tax Credit, tienen reglas estrictas de Seguro Social.</li>
         </ol>
 
         <h2>¿Qué documentos se necesitan para tramitar el Formulario W-7?</h2>
@@ -811,7 +1301,7 @@ export const posts: Post[] = [
         <p>Obtaining and keeping your ITIN active offers multiple advantages to consolidate your financial and legal stability in New Jersey:</p>
         <ol>
           <li><strong>Filing and Paying Your Taxes:</strong> It allows you to meet your tax obligations with the IRS and the State of New Jersey, demonstrating that you are a productive member of society who complies with the law.</li>
-          <li><strong>Tax Compliance History:</strong> Keeping your tax returns up-to-date using your ITIN is proof of <strong>good moral character</strong>, a highly favorable factor in future immigration processes or regularization in the United States.</li>
+          <li><strong>Tax Compliance History:</strong> Keeping your tax returns up to date with your ITIN can serve as evidence of tax compliance in future immigration processes. Consult an immigration attorney about your case.</li>
           <li><strong>Opening Bank Accounts:</strong> Many local financial institutions in Newark, Elizabeth, and Harrison allow you to open savings accounts, apply for credit cards, and obtain home or business loans using your ITIN.</li>
           <li><strong>Claiming Family Tax Credits:</strong> It allows you to claim dependents and spouses to benefit from tax deductions and credits authorized by law.</li>
         </ol>
@@ -871,7 +1361,7 @@ export const posts: Post[] = [
       en: "Immigration & Work"
     },
     categoryKey: "immigration",
-    image: "/images/blog/ead-guide.jpg",
+    image: "/images/blog/permiso-de-trabajo-ead-newark-nj-guia.webp",
     readingTime: "5 min",
     tip: {
       es: "Una vez que recibas tu EAD aprobado, no olvides solicitar tu tarjeta de Seguro Social si marcaste la opción en tu Formulario I-765. Si no te llega automáticamente en 7 a 14 días hábiles, puedes acudir a la oficina del Seguro Social en Newark o tu ciudad local en NJ con tu tarjeta EAD física para tramitarla.",
@@ -935,6 +1425,12 @@ export const posts: Post[] = [
 
         <h2>¿Cuánto tarda el proceso ante USCIS?</h2>
         <p>El tiempo que tarda en llegar la tarjeta física de permiso de trabajo varía constantemente dependiendo de la categoría migratoria bajo la cual solicites y del centro de servicios de USCIS que procese tu expediente. En general, los procesos pueden tomar desde unas pocas semanas (para ciertas solicitudes aceleradas o con pago premium) hasta varios meses. Presentar una solicitud impecable y sin errores previene demoras innecesarias causadas por solicitudes de evidencia adicional (RFE).</p>
+
+        <h2>¿Cómo presentar el Formulario I-765?</h2>
+        <p>El formulario I-765 se presenta por correo postal, enviando el paquete completo (formulario, fotos, documentos de respaldo y el pago que corresponda) a la dirección de presentación que USCIS indica en su página oficial del formulario según tu categoría. Algunas categorías también permiten presentarlo en línea desde tu cuenta en myUSCIS.gov. Antes de enviarlo, confirma en uscis.gov la dirección y la tarifa vigentes, porque cambian con frecuencia.</p>
+
+        <h2>¿Cómo renovar el permiso de trabajo?</h2>
+        <p>La renovación es muy similar a la solicitud inicial. Debes presentar un nuevo Formulario I-765 junto con una copia de tu EAD anterior (por ambos lados), documentos actualizados que demuestren que sigues siendo elegible en tu categoría, nuevas fotografías tipo pasaporte y el pago que corresponda. USCIS permite presentar la renovación hasta 180 días antes de que venza tu EAD, y se recomienda hacerlo con tiempo para evitar una pausa en tu autorización de trabajo.</p>
 
         <h2>¿Qué pasa después de recibir el permiso?</h2>
         <p>¡Felicidades! Una vez aprobada tu solicitud y recibida tu tarjeta física EAD, estarás listo para dar el siguiente paso. Si marcaste la casilla correspondiente en el Formulario I-765, el Seguro Social tramitará tu número y te enviará la tarjeta por correo. De lo contrario, podrás acudir con tu EAD físico a las oficinas del Seguro Social más cercanas en Newark u otras localidades de New Jersey para solicitarlo en persona.</p>
@@ -1023,6 +1519,12 @@ export const posts: Post[] = [
         <h2>How long does the USCIS process take?</h2>
         <p>The time it takes for the physical work permit card to arrive varies constantly depending on the immigration category under which you apply and the USCIS service center processing your file. Generally, processes can take from a few weeks (for certain expedited requests or premium processing) to several months. Filing an flawless application prevents unnecessary delays caused by Requests for Evidence (RFE).</p>
 
+        <h2>How do you file Form I-765?</h2>
+        <p>Form I-765 is filed by mail, sending the complete package (the form, photos, supporting documents and the payment that applies) to the filing address USCIS lists on the form's official page for your category. Some categories can also be filed online through your myUSCIS.gov account. Before sending it, confirm the current address and fee on uscis.gov, because they change often.</p>
+
+        <h2>How do you renew a work permit?</h2>
+        <p>Renewal is very similar to the initial application. You must file a new Form I-765 with a copy of your previous EAD (both sides), updated documents showing you are still eligible in your category, new passport-style photos and the payment that applies. USCIS allows you to file the renewal up to 180 days before your EAD expires, and it is recommended to do it early to avoid a gap in your work authorization.</p>
+
         <h2>What happens after receiving the permit?</h2>
         <p>Congratulations! Once your application is approved and you receive your physical EAD card, you are ready for the next step. If you checked the corresponding box on Form I-765, the Social Security Administration will process your number and mail you the card. Otherwise, you can take your physical EAD to the nearest Social Security offices in Newark or other locations in New Jersey to apply in person.</p>
 
@@ -1055,102 +1557,6 @@ export const posts: Post[] = [
     }
   },
   {
-    slug: "guia-itin-new-jersey",
-    title: {
-      es: "Cómo obtener o renovar tu número ITIN en New Jersey: Guía Completa",
-      en: "How to Obtain or Renew Your ITIN Number in New Jersey: Complete Guide"
-    },
-    excerpt: {
-      es: "Descubre el proceso paso a paso para solicitar o renovar tu número ITIN ante el IRS sin cometer errores que demoren tu trámite.",
-      en: "Discover the step-by-step process to apply for or renew your ITIN number with the IRS without mistakes that delay your process."
-    },
-    date: "2026-06-05",
-    author: "Marilyn Paladinez",
-    category: {
-      es: "Impuestos & ITIN",
-      en: "Taxes & ITIN"
-    },
-    categoryKey: "itin",
-    image: "/images/blog/itin-guide.png",
-    readingTime: "5 min",
-    tip: {
-      es: "Nunca envíes tus documentos originales por correo al IRS o agencias estatales si puedes evitarlo. Al acudir con un Agente CAA autorizado como nosotros, validamos tus documentos cara a cara y tú conservas tus originales intactos en tu bolsillo.",
-      en: "Never mail your original documents to the IRS or state agencies if you can avoid it. By consulting with a Certified Acceptance Agent (CAA) like us, we verify your identity documents in person, allowing you to keep your originals safe in your possession."
-    },
-    content: {
-      es: `
-        <h2>¿Qué es el número ITIN y para qué sirve?</h2>
-        <p>El <strong>Individual Taxpayer Identification Number (ITIN)</strong> es un número de tramitación de impuestos emitido por el Servicio de Impuestos Internos (IRS). Está diseñado específicamente para personas que deben declarar impuestos en los Estados Unidos pero no son elegibles para obtener un número de Seguro Social (SSN).</p>
-        <p>Tener un ITIN activo es fundamental por varias razones clave:</p>
-        <ul>
-          <li><strong>Declarar tus Taxes:</strong> Te permite cumplir con tus obligaciones tributarias federales.</li>
-          <li><strong>Créditos Fiscales:</strong> Te permite reclamar créditos tributarios, como el Crédito Tributario por Hijos (Child Tax Credit).</li>
-          <li><strong>Historial Crediticio:</strong> Muchas instituciones financieras te permiten abrir cuentas bancarias o solicitar tarjetas de crédito y préstamos usando tu ITIN.</li>
-          <li><strong>Comprar Vivienda:</strong> Es un requisito común al solicitar préstamos hipotecarios para ITIN.</li>
-        </ul>
-
-        <h2>¿Quiénes deben solicitar un ITIN?</h2>
-        <p>Debes solicitar un número ITIN si no tienes un Seguro Social y te encuentras en alguna de las siguientes situaciones:</p>
-        <ol>
-          <li>Eres un extranjero no residente que debe presentar una declaración de impuestos estadounidense.</li>
-          <li>Eres un extranjero residente que presenta una declaración de impuestos basándose en los días que estuviste en el país.</li>
-          <li>Eres dependiente o cónyuge de un ciudadano estadounidense o de un extranjero residente.</li>
-          <li>Eres cónyuge o dependiente de un extranjero no residente con visa.</li>
-        </ol>
-
-        <h2>Pasos para Solicitar el ITIN por Primera Vez</h2>
-        <p>Para obtener tu número ITIN, debes presentar tres elementos clave al IRS:</p>
-        <h3>1. El Formulario W-7</h3>
-        <p>Es la "Solicitud de Número de Identificación Personal del Contribuyente del Servicio de Impuestos Internos". Debes completarlo con tu información personal exacta tal como aparece en tus documentos oficiales.</p>
-        <h3>2. Tu Declaración de Impuestos Federales (Taxes)</h3>
-        <p>Generalmente, el IRS requiere que adjuntes una declaración de impuestos federales completada a tu formulario W-7. Existen excepciones muy específicas, pero la regla general es que el ITIN se tramita junto a la declaración anual de impuestos.</p>
-        <h3>3. Documentos de Identidad Originales</h3>
-        <p>Debes demostrar tu identidad y tu condición de extranjero. El documento más aceptado es tu <strong>pasaporte vigente</strong>, ya que es el único documento que el IRS acepta por sí solo para probar ambos criterios. Si no tienes pasaporte, deberás enviar una combinación de otros documentos (como acta de nacimiento y matrícula consular) certificados oficialmente.</p>
-
-        <h2>¿Cómo Renovar un ITIN Vencido?</h2>
-        <p>Los números de ITIN vencen si no se usan en una declaración de impuestos federales al menos una vez en tres años consecutivos. Si tu ITIN ha vencido y necesitas presentar una declaración, debes renovarlo presentando un formulario W-7 nuevo con tus documentos de identidad vigentes. La gran ventaja es que para las renovaciones <strong>no es obligatorio</strong> adjuntar una declaración de impuestos.</p>
-
-        <h2>La Importancia de un Agente de Aceptación Autorizado (CAA)</h2>
-        <p>Enviar tus documentos originales (como tu pasaporte) por correo al IRS puede ser arriesgado. Para evitar perder tu pasaporte, puedes acudir con un <strong>Certifying Acceptance Agent (CAA)</strong> como MAPA Business. Nosotros estamos autorizados por el IRS para verificar tus documentos de identidad originales en persona, hacer copias certificadas y enviarlas en tu nombre, permitiéndote conservar tu pasaporte original contigo en todo momento.</p>
-      `,
-      en: `
-        <h2>What is an ITIN number and what is it for?</h2>
-        <p>The <strong>Individual Taxpayer Identification Number (ITIN)</strong> is a tax processing number issued by the Internal Revenue Service (IRS). It is designed specifically for individuals who are required to file taxes in the United States but are not eligible for a Social Security Number (SSN).</p>
-        <p>Having an active ITIN is essential for several key reasons:</p>
-        <ul>
-          <li><strong>Filing Taxes:</strong> It allows you to comply with your federal tax obligations.</li>
-          <li><strong>Tax Credits:</strong> It enables you to claim tax credits, such as the Child Tax Credit.</li>
-          <li><strong>Credit History:</strong> Many financial institutions allow you to open bank accounts or apply for credit cards and loans using your ITIN.</li>
-          <li><strong>Buying a Home:</strong> It is a common requirement when applying for ITIN mortgage loans.</li>
-        </ul>
-
-        <h2>Who should apply for an ITIN?</h2>
-        <p>You must apply for an ITIN if you do not have a Social Security Number and fall into any of the following categories:</p>
-        <ol>
-          <li>Non-resident alien who must file a U.S. tax return.</li>
-          <li>Resident alien filing a tax return based on the number of days spent in the country.</li>
-          <li>Dependent or spouse of a U.S. citizen or resident alien.</li>
-          <li>Spouse or dependent of a non-resident alien visa holder.</li>
-        </ol>
-
-        <h2>Steps to Apply for an ITIN for the First Time</h2>
-        <p>To obtain your ITIN number, you must submit three key elements to the IRS:</p>
-        <h3>1. Form W-7</h3>
-        <p>This is the "Application for IRS Individual Taxpayer Identification Number". You must fill it out with your exact personal information as it appears on your official documents.</p>
-        <h3>2. Your Federal Tax Return</h3>
-        <p>Generally, the IRS requires that you attach a completed federal tax return to your Form W-7. There are very specific exceptions, but the general rule is that the ITIN is processed alongside the annual tax return.</p>
-        <h3>3. Original Identity Documents</h3>
-        <p>You must prove your identity and foreign status. The most widely accepted document is your <strong>valid passport</strong>, as it is the only document the IRS accepts on its own to prove both criteria. If you do not have a passport, you must send a combination of other officially certified documents (such as a birth certificate and consular card).</p>
-
-        <h2>How to Renew an Expired ITIN?</h2>
-        <p>ITIN numbers expire if they are not used on a federal tax return at least once in three consecutive years. If your ITIN has expired and you need to file a return, you must renew it by submitting a new Form W-7 with your current identity documents. The big advantage is that for renewals, <strong>it is not mandatory</strong> to attach a tax return.</p>
-
-        <h2>The Importance of a Certified Acceptance Agent (CAA)</h2>
-        <p>Mailing your original documents (such as your passport) to the IRS can be risky. To avoid losing your passport, you can visit a <strong>Certifying Acceptance Agent (CAA)</strong> like MAPA Business. We are authorized by the IRS to verify your original identity documents in person, make certified copies, and mail them on your behalf, allowing you to keep your original passport with you at all times.</p>
-      `
-    }
-  },
-  {
     slug: "como-abrir-llc-inmigrantes-new-jersey",
     title: {
       es: "Cómo abrir una LLC en New Jersey sin Seguro Social: Guía Completa",
@@ -1167,7 +1573,7 @@ export const posts: Post[] = [
       en: "Business & LLC"
     },
     categoryKey: "llc",
-    image: "/images/blog/llc-guide.png",
+    image: "/images/blog/abrir-llc-new-jersey-sin-seguro-social.webp",
     readingTime: "6 min",
     tip: {
       es: "Mantén tus finanzas 100% separadas. Nada rompe más rápido la protección de responsabilidad limitada de tu LLC que mezclar los gastos del negocio con tus cuentas personales. Paga todo lo de tu empresa desde su cuenta bancaria comercial.",
@@ -1261,7 +1667,7 @@ export const posts: Post[] = [
       en: "Transit Procedures"
     },
     categoryKey: "transit",
-    image: "/images/blog/license-guide.png",
+    image: "/images/blog/licencia-de-conducir-new-jersey-inmigrantes.webp",
     readingTime: "4 min",
     tip: {
       es: "Las traducciones de tus documentos de identidad deben estar certificadas oficialmente. Si presentas actas de nacimiento o licencias extranjeras sin una traducción jurada válida al inglés, la MVC de New Jersey rechazará tu solicitud de inmediato.",
@@ -1343,130 +1749,6 @@ export const posts: Post[] = [
     }
   },
   {
-    slug: "permiso-de-trabajo-i765-guia-completa",
-    title: {
-      es: "Permiso de Trabajo I-765: Cómo Solicitarlo y Renovarlo en New Jersey",
-      en: "I-765 Work Permit: How to Apply and Renew It in New Jersey"
-    },
-    excerpt: {
-      es: "Aprende paso a paso cómo solicitar o renovar tu Autorización de Empleo (EAD) ante USCIS usando el formulario I-765 sin cometer errores que demoren tu caso.",
-      en: "Learn step by step how to apply for or renew your Employment Authorization Document (EAD) with USCIS using Form I-765 without errors that delay your case."
-    },
-    date: "2026-07-10",
-    author: "Marilyn Paladinez",
-    category: {
-      es: "Inmigración & Trabajo",
-      en: "Immigration & Work"
-    },
-    categoryKey: "immigration",
-    image: "/images/blog/permiso-trabajo.png",
-    readingTime: "5 min",
-    tip: {
-      es: "Renueva tu permiso de trabajo al menos 6 meses antes de que venza. USCIS puede tardar entre 3 y 6 meses en procesar el formulario I-765. Si esperas hasta el último momento, podrías quedarte sin autorización para trabajar legalmente.",
-      en: "Renew your work permit at least 6 months before it expires. USCIS can take between 3 and 6 months to process Form I-765. If you wait until the last minute, you could be left without authorization to work legally."
-    },
-    content: {
-      es: `
-        <h2>¿Qué es el Permiso de Trabajo EAD (Employment Authorization Document)?</h2>
-        <p>El <strong>Documento de Autorización de Empleo (EAD)</strong>, conocido comúnmente como permiso de trabajo, es un documento emitido por el Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS) que autoriza a una persona a trabajar legalmente en el país por un período determinado.</p>
-        <p>Sin este documento, trabajar en los Estados Unidos sin tener residencia permanente o ciudadanía puede tener consecuencias legales graves tanto para el trabajador como para el empleador.</p>
-
-        <h2>¿Quiénes pueden solicitar el Formulario I-765?</h2>
-        <p>No todas las personas pueden solicitar un EAD. USCIS autoriza el permiso de trabajo a personas en categorías migratorias específicas, entre ellas:</p>
-        <ul>
-          <li><strong>Solicitantes de asilo:</strong> Personas que tienen una solicitud de asilo pendiente ante USCIS o un juez de inmigración.</li>
-          <li><strong>Personas con TPS (Estatus de Protección Temporal):</strong> Nacionales de países designados por el Gobierno de EE.UU.</li>
-          <li><strong>Cónyuge de ciertos titulares de visa:</strong> Como los cónyuges de titulares de visa H-1B con extensión aprobada o visa L-2.</li>
-          <li><strong>Personas con DACA:</strong> Jóvenes amparados bajo la acción diferida (Deferred Action for Childhood Arrivals).</li>
-          <li><strong>Solicitantes de ajuste de estatus (Green Card):</strong> Personas que han presentado el formulario I-485.</li>
-          <li><strong>Personas con libertad bajo palabra (Parole):</strong> Incluyendo ciertos programas humanitarios.</li>
-        </ul>
-
-        <h2>Documentos necesarios para presentar el I-765</h2>
-        <p>Para preparar correctamente tu solicitud necesitarás reunir los siguientes documentos:</p>
-        <ol>
-          <li><strong>Formulario I-765</strong> completado con letra clara y firmado.</li>
-          <li><strong>Fotografías tipo pasaporte:</strong> Dos fotos recientes a color con fondo blanco.</li>
-          <li><strong>Copia de tu documento de identidad:</strong> Pasaporte, matrícula consular u otro documento con foto.</li>
-          <li><strong>Copia del documento que prueba tu categoría migratoria:</strong> Por ejemplo, el aviso de recibo de tu solicitud de asilo, carta de aprobación de TPS, o aprobación de DACA.</li>
-          <li><strong>Pago de la tarifa:</strong> El costo del formulario I-765 varía según la categoría. Verifica el monto actual en el sitio oficial de USCIS en uscis.gov.</li>
-        </ol>
-
-        <h2>¿Cómo presentar el Formulario I-765?</h2>
-        <p>Puedes presentar el formulario I-765 de dos maneras:</p>
-        <ul>
-          <li><strong>Por correo postal:</strong> Envías el paquete completo (formulario, fotos, documentos y cheque o money order) al centro de servicio de USCIS que corresponde a tu estado. Para New Jersey, generalmente es el Centro de Servicio de Vermont o el Lockbox de Dallas.</li>
-          <li><strong>En línea (myUSCIS):</strong> Algunas categorías permiten presentar el I-765 electrónicamente en el portal myUSCIS.gov.</li>
-        </ul>
-
-        <h2>¿Cuánto tarda USCIS en procesar el I-765?</h2>
-        <p>El tiempo de procesamiento varía constantemente. Puedes consultar los tiempos actualizados en la <a href="https://egov.uscis.gov/processing-times/" target="_blank" rel="noopener noreferrer">página oficial de tiempos de procesamiento de USCIS</a>. Actualmente, los tiempos suelen oscilar entre 3 y 8 meses dependiendo de la categoría y la carga de trabajo del centro de servicio.</p>
-
-        <h2>¿Cómo renovar el permiso de trabajo?</h2>
-        <p>El proceso de renovación es muy similar al de la solicitud inicial. Debes presentar un nuevo formulario I-765 junto con:</p>
-        <ul>
-          <li>Copia del EAD anterior (por ambos lados).</li>
-          <li>Documentos actualizados que prueben que sigues siendo elegible en tu categoría migratoria.</li>
-          <li>Nuevas fotografías tipo pasaporte.</li>
-          <li>Pago de la tarifa correspondiente (si aplica).</li>
-        </ul>
-        <p>USCIS recomienda presentar la renovación <strong>al menos 180 días (6 meses)</strong> antes de que venza tu EAD actual para evitar una brecha en tu autorización de trabajo.</p>
-
-        <h2>¿Cómo puede ayudarte MAPA Business?</h2>
-        <p>En MAPA Business & Financial Services LLC te ayudamos con la preparación y organización de los documentos necesarios para presentar el formulario I-765 ante USCIS. No somos abogados de inmigración, pero podemos orientarte y ayudarte a reunir tu documentación correctamente para reducir errores que demoren tu caso. <a href="/#contacto">Contáctanos</a> para una consulta inicial sin costo.</p>
-      `,
-      en: `
-        <h2>What is the EAD (Employment Authorization Document) Work Permit?</h2>
-        <p>The <strong>Employment Authorization Document (EAD)</strong>, commonly known as a work permit, is a document issued by U.S. Citizenship and Immigration Services (USCIS) that authorizes a person to work legally in the country for a specified period.</p>
-        <p>Without this document, working in the United States without a green card or citizenship can have serious legal consequences for both the worker and the employer.</p>
-
-        <h2>Who can apply for Form I-765?</h2>
-        <p>Not everyone can apply for an EAD. USCIS grants work permits to people in specific immigration categories, including:</p>
-        <ul>
-          <li><strong>Asylum applicants:</strong> People with a pending asylum request before USCIS or an immigration judge.</li>
-          <li><strong>TPS holders (Temporary Protected Status):</strong> Nationals of countries designated by the U.S. Government.</li>
-          <li><strong>Spouses of certain visa holders:</strong> Such as spouses of H-1B holders with approved extensions or L-2 visas.</li>
-          <li><strong>DACA recipients:</strong> Young people covered under Deferred Action for Childhood Arrivals.</li>
-          <li><strong>Adjustment of status applicants (Green Card):</strong> People who have filed Form I-485.</li>
-          <li><strong>Parolees:</strong> Including certain humanitarian programs.</li>
-        </ul>
-
-        <h2>Documents needed to file the I-765</h2>
-        <p>To properly prepare your application you will need to gather the following documents:</p>
-        <ol>
-          <li><strong>Form I-765</strong> completed in clear handwriting and signed.</li>
-          <li><strong>Passport-style photos:</strong> Two recent color photos with a white background.</li>
-          <li><strong>Copy of your identity document:</strong> Passport, consular ID, or another photo ID.</li>
-          <li><strong>Copy of the document that proves your immigration category:</strong> For example, the receipt notice of your asylum application, TPS approval letter, or DACA approval.</li>
-          <li><strong>Filing fee payment:</strong> The cost of Form I-765 varies by category. Check the current amount on the official USCIS website at uscis.gov.</li>
-        </ol>
-
-        <h2>How to file Form I-765?</h2>
-        <p>You can file Form I-765 in two ways:</p>
-        <ul>
-          <li><strong>By mail:</strong> Send the complete package (form, photos, documents, and check or money order) to the USCIS service center corresponding to your state.</li>
-          <li><strong>Online (myUSCIS):</strong> Some categories allow you to file the I-765 electronically through the myUSCIS.gov portal.</li>
-        </ul>
-
-        <h2>How long does USCIS take to process the I-765?</h2>
-        <p>Processing times vary constantly. You can check updated times on the <a href="https://egov.uscis.gov/processing-times/" target="_blank" rel="noopener noreferrer">official USCIS processing times page</a>. Currently, times typically range from 3 to 8 months depending on the category and the service center's workload.</p>
-
-        <h2>How to renew the work permit?</h2>
-        <p>The renewal process is very similar to the initial application. You must file a new Form I-765 along with:</p>
-        <ul>
-          <li>Copy of your previous EAD (both sides).</li>
-          <li>Updated documents proving you are still eligible in your immigration category.</li>
-          <li>New passport-style photos.</li>
-          <li>Filing fee payment (if applicable).</li>
-        </ul>
-        <p>USCIS recommends filing the renewal <strong>at least 180 days (6 months)</strong> before your current EAD expires to avoid a gap in your work authorization.</p>
-
-        <h2>How can MAPA Business help you?</h2>
-        <p>At MAPA Business & Financial Services LLC we help you prepare and organize the documents needed to file Form I-765 with USCIS. We are not immigration attorneys, but we can guide you and help you gather your documentation correctly to reduce errors that delay your case. <a href="/en/#contacto">Contact us</a> for a free initial consultation.</p>
-      `
-    }
-  },
-  {
     slug: "taxes-sin-numero-seguro-social-new-jersey",
     title: {
       es: "¿Cómo hacer tus Taxes sin Número de Seguro Social en New Jersey?",
@@ -1483,17 +1765,17 @@ export const posts: Post[] = [
       en: "Taxes & ITIN"
     },
     categoryKey: "itin",
-    image: "/images/blog/taxes-itin.png",
+    image: "/images/blog/taxes-sin-seguro-social-itin-new-jersey.webp",
     readingTime: "6 min",
     tip: {
-      es: "Declarar tus impuestos aunque no tengas Seguro Social nunca te pone en riesgo de deportación. El IRS tiene estrictamente prohibido compartir tu información fiscal con agencias de inmigración como el ICE. Declarar es un derecho y una responsabilidad, no una trampa.",
-      en: "Filing your taxes even without a Social Security Number never puts you at risk of deportation. The IRS is strictly prohibited from sharing your tax information with immigration agencies like ICE. Filing is a right and a responsibility, not a trap."
+      es: "Declarar impuestos es una obligación para muchas personas, sin importar su estatus migratorio ni si tienen Seguro Social. La ley protege la información fiscal, pero ha habido disputas judiciales sobre su uso por parte de inmigración. Si tu situación te preocupa, consulta antes con un abogado de inmigración.",
+      en: "Filing taxes is an obligation for many people, regardless of immigration status or whether they have a Social Security Number. The law protects tax information, but there have been court disputes over its use by immigration authorities. If your situation worries you, consult an immigration attorney first."
     },
     content: {
       es: `
         <h2>¿Estoy obligado a pagar taxes si no tengo Seguro Social?</h2>
-        <p>Sí. Según la ley federal de los Estados Unidos, <strong>toda persona que genere ingresos en el país tiene la obligación de declarar impuestos</strong>, independientemente de su estatus migratorio o de si tiene o no un número de Seguro Social (SSN). Esta obligación aplica a trabajadores indocumentados, personas con visa de trabajo temporal, estudiantes y cualquier persona que haya recibido ingresos durante el año fiscal.</p>
-        <p>No declarar impuestos puede traer consecuencias negativas en el futuro, especialmente si en algún momento deseas regularizar tu situación migratoria, ya que las autoridades de inmigración revisan el historial de cumplimiento fiscal.</p>
+        <p>Depende de tus ingresos y tu situación, <strong>no de tu estatus migratorio ni de si tienes Seguro Social (SSN)</strong>. Si tus ingresos superan ciertos montos, debes presentar la declaración aunque uses un ITIN, y declarar también puede darte derecho a un reembolso de las retenciones. Revisamos tu caso para decirte si te corresponde presentar.</p>
+        <p>No declarar impuestos cuando estás obligado puede traer multas e intereses, y en algunos trámites migratorios futuros se pueden pedir comprobantes de cumplimiento fiscal.</p>
 
         <h2>¿Qué necesito para declarar sin Seguro Social?</h2>
         <p>La solución es simple: si no tienes SSN, puedes declarar tus impuestos usando tu <strong>número ITIN (Individual Taxpayer Identification Number)</strong>. El ITIN es emitido por el IRS específicamente para que las personas sin Seguro Social puedan cumplir con sus obligaciones fiscales.</p>
@@ -1516,18 +1798,18 @@ export const posts: Post[] = [
         <h2>¿Qué créditos fiscales puedo reclamar con ITIN?</h2>
         <p>Tener un ITIN en lugar de un SSN sí limita algunos créditos fiscales. Actualmente, los contribuyentes con ITIN <strong>no pueden reclamar</strong> el Crédito por Ingreso del Trabajo (Earned Income Tax Credit / EITC). Sin embargo, sí pueden beneficiarse de:</p>
         <ul>
-          <li><strong>Crédito Tributario por Hijos (Child Tax Credit):</strong> Hasta $2,000 por hijo que sí tenga SSN válido y sea menor de 17 años.</li>
+          <li><strong>Crédito Tributario por Hijos (Child Tax Credit):</strong> Tiene reglas estrictas de Seguro Social: el hijo debe tener un SSN válido y, desde 2025, también se exige SSN a al menos uno de los padres. Con ITIN, muchas familias no califican; revisamos tu caso.</li>
           <li><strong>Crédito por Cuidado de Hijos y Dependientes:</strong> Si pagaste guarderías u otros cuidados para trabajar.</li>
           <li><strong>Crédito de Oportunidad Americana:</strong> Para gastos de educación universitaria.</li>
           <li><strong>Deducciones estándar o detalladas:</strong> Puedes elegir la deducción estándar o detallar gastos específicos si son mayores.</li>
         </ul>
 
         <h2>¿Es peligroso declarar taxes sin Seguro Social?</h2>
-        <p>No. La información que proporcionas al IRS está <strong>estrictamente protegida</strong> por el Código de Rentas Internas (IRC). El IRS tiene prohibido por ley compartir tu información fiscal con agencias de inmigración como el ICE o el Departamento de Seguridad Nacional (DHS), salvo en casos muy excepcionales relacionados con terrorismo o crimen organizado.</p>
-        <p>Declarar tus impuestos es una señal positiva de cumplimiento legal que puede beneficiarte en procesos migratorios futuros.</p>
+        <p>La información fiscal está protegida por el Código de Rentas Internas (IRC), que limita cuándo el IRS puede compartirla. Sin embargo, hubo un acuerdo entre el IRS e ICE para compartir direcciones de algunos contribuyentes, y en septiembre de 2026 un tribunal de apelaciones confirmó una orden que bloquea ese intercambio mientras continúa el litigio. La situación puede cambiar. Si tu situación migratoria es delicada, consulta primero con un abogado de inmigración; nosotros no somos abogados ni damos asesoría migratoria.</p>
+        <p>Declarar tus impuestos demuestra cumplimiento fiscal, algo que en algunos procesos migratorios puede pedirse como evidencia. Cada caso es distinto, por lo que conviene consultar a un abogado de inmigración.</p>
 
         <h2>¿Cuándo es el plazo para presentar mis taxes?</h2>
-        <p>El plazo general para presentar la declaración de impuestos federales es el <strong>15 de abril</strong> de cada año. Para el año fiscal 2025, el plazo es el 15 de abril de 2026. Si necesitas más tiempo, puedes solicitar una extensión automática hasta el 15 de octubre, aunque la extensión solo aplica para la fecha de presentación, no para el pago.</p>
+        <p>El plazo general para presentar la declaración de impuestos federales es el <strong>15 de abril</strong> de cada año. Para el año fiscal 2026, el plazo es el 15 de abril de 2027. Si necesitas más tiempo, puedes solicitar una extensión automática hasta el 15 de octubre, aunque la extensión solo aplica para la fecha de presentación, no para el pago.</p>
 
         <h2>¿Cómo puede ayudarte MAPA Business?</h2>
         <p>En MAPA Business & Financial Services LLC preparamos tu declaración de impuestos federales y estatales de New Jersey de forma profesional. Si aún no tienes ITIN, también te ayudamos a tramitarlo como Acceptance Agents certificados por el IRS. <a href="/#contacto">Contáctanos</a> para una consulta inicial gratuita.</p>
@@ -1535,8 +1817,8 @@ export const posts: Post[] = [
       `,
       en: `
         <h2>Am I required to pay taxes if I don't have a Social Security Number?</h2>
-        <p>Yes. Under U.S. federal law, <strong>every person who earns income in the country is required to file taxes</strong>, regardless of immigration status or whether they have a Social Security Number (SSN). This obligation applies to undocumented workers, people with temporary work visas, students, and anyone who received income during the tax year.</p>
-        <p>Not filing taxes can have negative consequences in the future, especially if you ever want to regularize your immigration situation, since immigration authorities review tax compliance history.</p>
+        <p>It depends on your income and situation, <strong>not on your immigration status or whether you have a Social Security Number (SSN)</strong>. If your income is above certain amounts, you must file even if you use an ITIN, and filing may also entitle you to a refund of withholding. We review your case to tell you whether you need to file.</p>
+        <p>Not filing taxes when required can bring penalties and interest, and some future immigration processes may ask for proof of tax compliance.</p>
 
         <h2>What do I need to file taxes without a Social Security Number?</h2>
         <p>The solution is simple: if you don't have an SSN, you can file your taxes using your <strong>ITIN (Individual Taxpayer Identification Number)</strong>. The ITIN is issued by the IRS specifically so that people without a Social Security Number can meet their tax obligations.</p>
@@ -1559,15 +1841,15 @@ export const posts: Post[] = [
         <h2>What tax credits can I claim with an ITIN?</h2>
         <p>Having an ITIN instead of an SSN does limit some tax credits. Currently, taxpayers with an ITIN <strong>cannot claim</strong> the Earned Income Tax Credit (EITC). However, they can still benefit from:</p>
         <ul>
-          <li><strong>Child Tax Credit:</strong> Up to $2,000 per child who has a valid SSN and is under 17 years old.</li>
+          <li><strong>Child Tax Credit:</strong> It has strict Social Security number rules: the child must have a valid SSN and, since 2025, at least one parent must also have one. With an ITIN, many families do not qualify; we review your case.</li>
           <li><strong>Child and Dependent Care Credit:</strong> If you paid for daycare or other care in order to work.</li>
           <li><strong>American Opportunity Credit:</strong> For college education expenses.</li>
           <li><strong>Standard or itemized deductions:</strong> You can choose the standard deduction or itemize specific expenses if they are higher.</li>
         </ul>
 
         <h2>Is it dangerous to file taxes without a Social Security Number?</h2>
-        <p>No. The information you provide to the IRS is <strong>strictly protected</strong> by the Internal Revenue Code (IRC). The IRS is legally prohibited from sharing your tax information with immigration agencies like ICE or the Department of Homeland Security (DHS), except in very exceptional cases related to terrorism or organized crime.</p>
-        <p>Filing your taxes is a positive sign of legal compliance that can benefit you in future immigration processes.</p>
+        <p>Tax information is protected by the Internal Revenue Code (IRC), which limits when the IRS can share it. However, there was an agreement between the IRS and ICE to share the addresses of some taxpayers, and in September 2026 an appeals court upheld an order blocking that exchange while the litigation continues. The situation may change. If your immigration situation is sensitive, consult an immigration attorney first; we are not attorneys and do not provide immigration advice.</p>
+        <p>Filing your taxes shows tax compliance, which some immigration processes may request as evidence. Every case is different, so it is advisable to consult an immigration attorney.</p>
 
         <h2>When is the deadline to file my taxes?</h2>
         <p>The general deadline for filing federal income taxes is <strong>April 15</strong> of each year. If you need more time, you can request an automatic extension until October 15, although the extension only applies to the filing date, not to the payment.</p>
@@ -1595,7 +1877,7 @@ export const posts: Post[] = [
       en: "Taxes & IRS"
     },
     categoryKey: "taxes",
-    image: "/images/blog/taxes-2027-guia-irs.png",
+    image: "/images/blog/taxes-2027-new-jersey-guia.webp",
     readingTime: "6 min",
     tip: {
       es: "Si trabajas por cuenta propia (1099, Uber, Construcción, Limpieza, etc.) o recibes ingresos en efectivo, debes declarar impuestos. Cumplir a tiempo con el IRS antes del 15 de abril de 2027 no solo evita multas e intereses, sino que construye un historial financiero y moral impecable en New Jersey.",
@@ -1610,7 +1892,7 @@ export const posts: Post[] = [
           <li>¿Debo declarar si gané poco dinero o me pagaron en efectivo ("cash")?</li>
           <li>¿Qué sucede si nunca he presentado impuestos en años anteriores?</li>
         </ul>
-        <p>La realidad es que planificar y presentar sus impuestos correctamente puede abrirle muchas puertas financieras, proteger su estatus migratorio y evitar problemas graves con el <strong>IRS (Internal Revenue Service)</strong>. En esta guía preparada por <strong>MAPA Business & Financial Services</strong> le explicamos todo de manera clara y directa.</p>
+        <p>La realidad es que planificar y presentar sus impuestos correctamente puede abrirle muchas puertas financieras, construir su historial financiero y evitar problemas graves con el <strong>IRS (Internal Revenue Service)</strong>. En esta guía preparada por <strong>MAPA Business & Financial Services</strong> le explicamos todo de manera clara y directa.</p>
 
         <h2>¿Qué son los taxes y para qué sirven?</h2>
         <p>Los taxes son la declaración anual que las personas, empleados y dueños de negocio presentan ante el <strong>IRS</strong> y el Departamento del Tesoro de New Jersey para reportar los ingresos obtenidos durante el año fiscal y determinar si:</p>
@@ -1671,7 +1953,7 @@ export const posts: Post[] = [
         <p>Ignorar la obligación de declarar taxes o retrasarse sin justificación ante el IRS puede generarle serias complicaciones:</p>
         <ul>
           <li><strong>Multas e intereses acumulativos:</strong> Penalizaciones por no presentar (Failure to File) y por no pagar a tiempo (Failure to Pay).</li>
-          <li><strong>Problemas en trámites migratorios:</strong> Las autoridades de inmigración (USCIS) solicitan copias de las declaraciones de taxes para demostrar buen carácter moral y solvencia económica en procesos de residencia o ciudadanía.</li>
+          <li><strong>Problemas en trámites migratorios:</strong> USCIS puede solicitar comprobantes de cumplimiento fiscal en algunos procesos de residencia o ciudadanía.</li>
           <li><strong>Bloqueo para créditos y financiamiento:</strong> Imposibilidad de calificar para préstamos de auto, crédito de negocio o hipotecas de vivienda en New Jersey.</li>
           <li><strong>Pérdida de reembolsos:</strong> Si pasan más de 3 años sin declarar, pierde el derecho legal a reclamar sus reembolsos o créditos tributarios.</li>
         </ul>
@@ -1681,9 +1963,9 @@ export const posts: Post[] = [
         <p>Hacer sus impuestos correctamente le brinda tranquilidad y múltiples ventajas:</p>
         <ol>
           <li>Garantiza el cumplimiento estricto de las leyes federales y estatales de New Jersey.</li>
-          <li>Maximiza sus reembolsos legítimos reclamando las deducciones aplicables a su sector.</li>
+          <li>Ayuda a reclamar las deducciones y créditos que le corresponden según su caso y su sector.</li>
           <li>Mantiene un registro financiero sólido y organizado para respaldar su crecimiento económico.</li>
-          <li>Evita auditorías y cartas de requerimiento por errores de transcripción o cálculo.</li>
+          <li>Reduce el riesgo de cartas de requerimiento del IRS por errores de transcripción o cálculo.</li>
         </ol>
 
         <h2>Errores comunes que debe evitar al declarar impuestos</h2>
@@ -1719,7 +2001,7 @@ export const posts: Post[] = [
           <li>Do I need to file if I earned modest income or got paid in cash?</li>
           <li>What happens if I have never filed taxes in previous years?</li>
         </ul>
-        <p>The reality is that planning and filing your taxes correctly can unlock financial opportunities, protect your background, and prevent serious complications with the <strong>IRS (Internal Revenue Service)</strong>. In this guide prepared by <strong>MAPA Business & Financial Services</strong>, we explain everything clearly and directly.</p>
+        <p>The reality is that planning and filing your taxes correctly can unlock financial opportunities, build your financial record, and prevent serious complications with the <strong>IRS (Internal Revenue Service)</strong>. In this guide prepared by <strong>MAPA Business & Financial Services</strong>, we explain everything clearly and directly.</p>
 
         <h2>What are taxes and why are they important?</h2>
         <p>Taxes represent the annual return filed by individuals, workers, and business owners with the <strong>IRS</strong> and the New Jersey Department of the Treasury to report annual income and determine whether:</p>
@@ -1780,7 +2062,7 @@ export const posts: Post[] = [
         <p>Failing to file taxes when required can trigger significant complications:</p>
         <ul>
           <li><strong>Penalties and interest:</strong> Cumulative fines for Failure to File and Failure to Pay.</li>
-          <li><strong>Immigration hurdles:</strong> USCIS requires tax returns to demonstrate good moral character and financial stability in residency or citizenship applications.</li>
+          <li><strong>Immigration hurdles:</strong> USCIS may request proof of tax compliance in some residency or citizenship applications.</li>
           <li><strong>Credit & loan blocks:</strong> Difficulty qualifying for auto loans, business credit, or home mortgages in New Jersey.</li>
           <li><strong>Loss of refunds:</strong> Unclaimed refunds expire after 3 years under IRS rules.</li>
         </ul>
@@ -1789,9 +2071,9 @@ export const posts: Post[] = [
         <p>Filing your taxes correctly provides peace of mind and distinct advantages:</p>
         <ol>
           <li>Ensures full compliance with federal and New Jersey state tax laws.</li>
-          <li>Maximizes legitimate refunds by applying industry-specific business deductions.</li>
+          <li>Helps claim the deductions and credits that apply to your case and your industry.</li>
           <li>Maintains a solid financial track record for future growth.</li>
-          <li>Prevents IRS audits and notice letters caused by clerical errors.</li>
+          <li>Reduces the risk of IRS notice letters caused by clerical errors.</li>
         </ol>
 
         <h2>Need expert tax help in New Jersey?</h2>
@@ -1825,7 +2107,7 @@ export const posts: Post[] = [
       en: "Notary & Services"
     },
     categoryKey: "notary",
-    image: "/images/blog/notaria-cerca-de-mi-newark-nj.png",
+    image: "/images/blog/notaria-publica-cerca-de-mi-newark-nj.webp",
     readingTime: "4 min",
     tip: {
       es: "Recuerda que en New Jersey un Notary Public no es un abogado. Trae siempre tu identificación vigente y no firmes el documento antes de tu cita.",

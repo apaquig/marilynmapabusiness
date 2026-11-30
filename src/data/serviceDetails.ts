@@ -90,7 +90,7 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
       </ul>
 
       <h3>¿Cómo te ayudamos en New Jersey?</h3>
-      <p>Redactamos la carta de poder utilizando la terminología legal correcta y requerida por los consulados o entidades bancarias en tu país de origen (México, Colombia, Ecuador, Perú, etc.). Posteriormente, realizamos la notarización en nuestra oficina de Newark, NJ, para que el documento sea plenamente legal.</p>
+      <p>Preparamos tu poder con la información y las instrucciones que tú nos das, y realizamos la notarización en nuestra oficina de Newark, NJ. Si el poder se usará en el extranjero, también te ayudamos con la apostilla, que se tramita ante la entidad oficial: en New Jersey, la División de Ingresos y Servicios Empresariales (DORES) del Departamento del Tesoro. No sustituimos a un abogado ni decidimos por ti qué tipo de poder te conviene. Antes de firmar, confirma con el consulado o el banco que lo recibirá qué formato exigen.</p>
     `,
     en: `
       <h3>What is a Power of Attorney and what is it for?</h3>
@@ -104,7 +104,7 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
       </ul>
 
       <h3>How we help you in New Jersey?</h3>
-      <p>We draft the power of attorney letter using the correct legal terminology required by consulates or banking institutions in your country of origin. Afterward, we perform the notarization in our Newark, NJ office so that the document is fully legal.</p>
+      <p>We prepare your power of attorney from the information and instructions you give us, and perform the notarization at our Newark, NJ office. If the document will be used abroad, we also help with the apostille, which is processed by the official agency: in New Jersey, the Department of the Treasury's Division of Revenue and Enterprise Services (DORES). We do not replace an attorney or decide for you which type of power suits you. Before signing, confirm with the consulate or bank that will receive it which format they require.</p>
     `
   },
   "permisos-de-trabajo": {
@@ -183,8 +183,8 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
       <h3>¿Cuáles son los principales beneficios de obtener un ITIN?</h3>
       <ul>
         <li><strong>Declaración de Impuestos:</strong> Te permite reportar tus ingresos, cumplir con las leyes fiscales y calificar para reembolsos o créditos tributarios.</li>
-        <li><strong>Apertura de Negocios y Cuentas Bancarias:</strong> Es un requisito indispensable para crear una LLC y abrir cuentas bancarias comerciales a nombre de tu empresa.</li>
-        <li><strong>Historial de Impuestos para Inmigración:</strong> Demostrar que has pagado tus impuestos cada año es una de las pruebas de buen carácter moral más valiosas si decides regularizar tu estatus en el futuro.</li>
+        <li><strong>Cuentas Bancarias y Negocios:</strong> Algunos bancos aceptan el ITIN como número de identificación para abrir cuentas. Para formar una LLC se necesita un EIN, que se tramita por separado.</li>
+        <li><strong>Historial de Impuestos:</strong> Haber presentado tus impuestos cada año puede servir como evidencia de cumplimiento fiscal en trámites migratorios futuros. Consulta con un abogado de inmigración sobre tu caso.</li>
       </ul>
 
       <h3>¿Por qué tramitar tu ITIN con nosotros (Agentes CAA)?</h3>
@@ -197,8 +197,8 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
       <h3>What are the main benefits of obtaining an ITIN?</h3>
       <ul>
         <li><strong>Filing Taxes:</strong> It allows you to report your income, comply with tax laws, and qualify for tax refunds or credits.</li>
-        <li><strong>Business and Bank Accounts:</strong> It is a fundamental requirement to register an LLC and open business bank accounts in your company name.</li>
-        <li><strong>Tax History for Immigration:</strong> Showing that you have paid taxes every year is one of the most valuable proofs of good moral character if you regularize your status in the future.</li>
+        <li><strong>Bank Accounts and Businesses:</strong> Some banks accept the ITIN as an identification number to open accounts. To form an LLC you need an EIN, which is obtained separately.</li>
+        <li><strong>Tax History:</strong> Having filed your taxes each year can serve as evidence of tax compliance in future immigration processes. Consult an immigration attorney about your case.</li>
       </ul>
 
       <h3>Why process your ITIN with us (CAA Agents)?</h3>
@@ -212,14 +212,14 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
 
       <h3>¿Qué servicios de preparación de impuestos ofrecemos?</h3>
       <ul>
-        <li><strong>Declaración de Impuestos Personales:</strong> Preparamos tu Formulario 1040 y nos aseguramos de reclamar los créditos fiscales a los que tienes derecho, como el Crédito por Hijos.</li>
+        <li><strong>Declaración de Impuestos Personales:</strong> Preparamos tu Formulario 1040 y revisamos qué créditos fiscales aplican a tu caso. Algunos, como el Crédito por Hijos, tienen reglas estrictas de Seguro Social.</li>
         <li><strong>Taxes con Número ITIN:</strong> Si no tienes Seguro Social, preparamos tu declaración anual y anexos de manera correcta usando tu ITIN para que cumplas con la ley fiscal.</li>
         <li><strong>Trabajadores Independientes (1099):</strong> Si trabajas por tu cuenta (construcción, limpieza, entregas, consultoría), deducimos tus gastos legítimos de negocio para reducir legalmente el monto a pagar.</li>
         <li><strong>Taxes para Negocios (LLC):</strong> Declaraciones comerciales y contabilidad integrada para pequeños negocios.</li>
       </ul>
 
-      <h3>Garantía de Confidencialidad y Soporte</h3>
-      <p>El IRS tiene estrictamente prohibido compartir tu información fiscal con agencias de inmigración como el ICE. Realizar tus impuestos con nosotros es completamente seguro y confidencial. Te ayudamos a maximizar tu reembolso legal de manera ética y profesional.</p>
+      <h3>Confidencialidad y Soporte</h3>
+      <p>Tu información fiscal está protegida por el Código de Rentas Internas y la manejamos con confidencialidad. Si tu situación migratoria te preocupa, consulta antes con un abogado de inmigración, porque el intercambio de datos entre el IRS e inmigración ha sido objeto de disputas judiciales. Revisamos tu declaración para reclamar las deducciones y créditos que te corresponden, sin prometer un reembolso específico.</p>
     `,
     en: `
       <h3>Professional Federal and State Tax Preparation</h3>
@@ -227,20 +227,20 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
 
       <h3>What tax preparation services do we offer?</h3>
       <ul>
-        <li><strong>Personal Tax Returns:</strong> We prepare your Form 1040 and ensure you claim all eligible tax credits, such as the Child Tax Credit.</li>
+        <li><strong>Personal Tax Returns:</strong> We prepare your Form 1040 and review which tax credits apply to your case. Some, such as the Child Tax Credit, have strict Social Security number rules.</li>
         <li><strong>Taxes with an ITIN:</strong> If you don't have a Social Security Number, we prepare your annual return correctly using your ITIN to comply with tax laws.</li>
         <li><strong>Independent Contractors (1099):</strong> If you work for yourself (construction, cleaning, delivery, consulting), we deduct legitimate business expenses to legally reduce your tax liability.</li>
         <li><strong>Business Taxes (LLC):</strong> Commercial tax filing and integrated bookkeeping for small businesses.</li>
       </ul>
 
-      <h3>Guaranteed Confidentiality and Support</h3>
-      <p>The IRS is strictly prohibited from sharing your tax information with immigration agencies like ICE. Filing your taxes with us is completely safe and confidential. We help you maximize your legal refund ethically and professionally.</p>
+      <h3>Confidentiality and Support</h3>
+      <p>Your tax information is protected by the Internal Revenue Code and we handle it confidentially. If your immigration situation worries you, consult an immigration attorney first, because data sharing between the IRS and immigration authorities has been the subject of court disputes. We review your return to claim the deductions and credits that apply to you, without promising a specific refund.</p>
     `
   },
   "bookkeeping": {
     es: `
       <h3>Mantén la Contabilidad de tu Negocio al Día</h3>
-      <p>El <strong>Bookkeeping</strong> es el proceso diario y mensual de registrar de manera organizada todos los ingresos y gastos de tu negocio. Mantener tus libros contables limpios es crucial para tomar buenas decisiones, aplicar a préstamos comerciales y evitar auditorías del IRS.</p>
+      <p>El <strong>Bookkeeping</strong> es el proceso diario y mensual de registrar de manera organizada todos los ingresos y gastos de tu negocio. Mantener tus libros contables limpios es crucial para tomar buenas decisiones, aplicar a préstamos comerciales y reducir errores que pueden generar cartas del IRS.</p>
 
       <h3>¿Qué incluye nuestro servicio de Bookkeeping mensual?</h3>
       <ul>
@@ -255,7 +255,7 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
     `,
     en: `
       <h3>Keep Your Business Accounting Up to Date</h3>
-      <p><strong>Bookkeeping</strong> is the daily and monthly process of organizing and recording all income and expenses of your business. Keeping clean financial books is crucial for making informed decisions, applying for business loans, and avoiding IRS audits.</p>
+      <p><strong>Bookkeeping</strong> is the daily and monthly process of organizing and recording all income and expenses of your business. Keeping clean financial books is crucial for making informed decisions, applying for business loans, and reducing errors that can trigger IRS notices.</p>
 
       <h3>What does our monthly Bookkeeping service include?</h3>
       <ul>
@@ -365,7 +365,7 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
       <h3>¿En qué consiste nuestra orientación?</h3>
       <ul>
         <li><strong>Revisión de Requisitos:</strong> Te indicamos qué documentos específicos exige el consulado de tu país de origen (actas de nacimiento de EE. UU., identificaciones, actas de matrimonio de los padres).</li>
-        <li><strong>Apostilla de Documentos:</strong> Gestionamos la apostilla oficial del estado de New Jersey para tus actas americanas, ya que ningún documento de EE. UU. es válido en el extranjero sin este sello internacional.</li>
+        <li><strong>Apostilla de Documentos:</strong> Te ayudamos a tramitar la apostilla oficial del estado de New Jersey para tus actas americanas, ya que ningún documento de EE. UU. es válido en el extranjero sin este sello internacional.</li>
         <li><strong>Preparación de Carpeta y Citas:</strong> Organizamos toda la documentación de forma impecable y te orientamos sobre cómo presentarte ante el consulado correspondiente.</li>
       </ul>
     `,
@@ -379,34 +379,6 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
         <li><strong>Apostille of Documents:</strong> We process the official State of New Jersey apostille for your American certificates, as no U.S. document is valid abroad without this international seal.</li>
         <li><strong>Folder Preparation and Appointments:</strong> We organize all documentation flawlessly and guide you on how to present yourself before the corresponding consulate.</li>
       </ul>
-    `
-  },
-  "divorcios": {
-    es: `
-      <h3>Asistencia en Divorcios Sin Disputa en New Jersey</h3>
-      <p>Un divorcio sin disputa (o divorcio de mutuo acuerdo) es aquel donde ambos cónyuges están de acuerdo en finalizar el matrimonio y han llegado a una resolución amistosa sobre la división de bienes, deudas y la custodia de los hijos, si corresponde.</p>
-
-      <h3>¿Cómo te apoyamos en la preparación de documentos?</h3>
-      <p>Para divorciarse de mutuo acuerdo en New Jersey no es estrictamente obligatorio contratar un abogado costoso, ya que puedes representarte a ti mismo (Pro Se). Nosotros te ayudamos con:</p>
-      <ul>
-        <li><strong>Preparación de Formularios de la Corte:</strong> Completamos la demanda de divorcio, formularios financieros y documentos de notificación obligatorios exigidos por la Corte Superior de NJ.</li>
-        <li><strong>Acuerdos de Separación:</strong> Redactamos de forma clara el acuerdo de resolución de matrimonio firmado por ambas partes.</li>
-        <li><strong>Organización y Radicación:</strong> Armamos la carpeta judicial y te explicamos paso a paso cómo presentar los documentos y pagar la tarifa de radicación ante el condado correspondiente.</li>
-      </ul>
-      <p><em>Nota: No somos abogados y no brindamos asesoría legal ni representación ante el juez. Si tu divorcio es conflictivo o requiere litigio de bienes, te sugerimos contratar un abogado especialista.</em></p>
-    `,
-    en: `
-      <h3>Assistance for Uncontested Divorces in New Jersey</h3>
-      <p>An uncontested divorce (or mutual agreement divorce) is one where both spouses agree to end the marriage and have reached an amicable resolution regarding the division of assets, debts, and child custody, if applicable.</p>
-
-      <h3>How do we support you in document preparation?</h3>
-      <p>To divorce by mutual agreement in New Jersey, it is not strictly mandatory to hire an expensive attorney, as you can represent yourself (Pro Se). We help you with:</p>
-      <ul>
-        <li><strong>Court Form Preparation:</strong> We complete the divorce complaint, financial forms, and court filing requirements.</li>
-        <li><strong>Separation Agreements:</strong> We draft the marital settlement agreement signed by both parties.</li>
-        <li><strong>Organization and Filing:</strong> We assemble the judicial folder and explain step-by-step how to submit the documents and pay the filing fee to the corresponding county.</li>
-      </ul>
-      <p><em>Note: We are not attorneys and do not provide legal advice or representation in court. If your divorce is contested or requires asset litigation, we suggest hiring a specialized attorney.</em></p>
     `
   },
   "matrimonios": {

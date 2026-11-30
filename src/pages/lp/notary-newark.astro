@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import portrait from '../../../public/marilin.webp';
+import portrait from '../../../public/marilyn-paladinez-notaria-publica-newark-nj.webp';
 import LandingLayout from '../../layouts/LandingLayout.astro';
 import Actions from '../../components/lp/Actions.astro';
 import HeroReview from '../../components/lp/HeroReview.astro';
@@ -8,11 +8,11 @@ import Reviews from '../../components/lp/Reviews.astro';
 import LandingContactForm from '../../components/lp/LandingContactForm.astro';
 import { BRAND, MAPS } from '../../components/lp/config';
 const services = [
-  { number: '01', name: 'Notarización de documentos', benefit: 'Atención en español e inglés para sus documentos.', image: '/images/services/notary-autorizaciones.jpg', alt: 'Firma y notarización de documentos' },
-  { number: '02', name: 'Poderes notariales (notarización)', benefit: 'Notarización de la firma en su poder previamente preparado.', image: '/images/services/notary-poderes-marilyn.jpg', alt: 'Marilyn Paladinez explicando un poder notarial a un cliente' },
-  { number: '03', name: 'Apostillas', benefit: 'Asistencia con el trámite y sus requisitos.', image: '/images/services/notary-internacional.jpg', alt: 'Documento internacional para trámite de apostilla' },
-  { number: '04', name: 'Traducciones certificadas', benefit: 'Traducciones certificadas aceptadas por USCIS.', image: '/images/services/traducciones-certificadas-nj.jpg', alt: 'Documentos para traducción certificada' },
-  { number: '05', name: 'Cartas y declaraciones juradas', benefit: 'Notarización de firmas en cartas y declaraciones.', image: '/images/services/notary-declaraciones.jpg', alt: 'Firma de una declaración jurada ante notario' }
+  { number: '01', name: 'Notarización de documentos', benefit: 'Atención en español e inglés para sus documentos.', image: '/images/services/notaria-autorizaciones-de-viaje-newark-nj.webp', alt: 'Firma y notarización de documentos en Newark, NJ' },
+  { number: '02', name: 'Poderes notariales (notarización)', benefit: 'Notarización de la firma en su poder previamente preparado.', image: '/images/services/marilyn-paladinez-notaria-poderes-newark-nj.webp', alt: 'Notarización de poderes notariales en Newark, NJ' },
+  { number: '03', name: 'Apostillas', benefit: 'Asistencia con el trámite y sus requisitos.', image: '/images/services/notaria-documentos-uso-internacional-newark-nj.webp', alt: 'Documentos para uso internacional y apostilla, Newark, NJ' },
+  { number: '04', name: 'Traducciones certificadas', benefit: 'Traducciones certificadas aceptadas por USCIS.', image: '/images/services/traducciones-certificadas-newark-nj.webp', alt: 'Traducciones certificadas aceptadas por USCIS, Newark, NJ' },
+  { number: '05', name: 'Cartas y declaraciones juradas', benefit: 'Notarización de firmas en cartas y declaraciones.', image: '/images/services/notaria-declaraciones-juradas-newark-nj.webp', alt: 'Notarización de declaraciones juradas en Newark, NJ' }
 ];
 const shippingWhatsapp = `https://wa.me/18626228339?text=${encodeURIComponent('Hola, quiero consultar sobre un envío a Ecuador.')}`;
 const faqs = [
@@ -23,7 +23,7 @@ const faqs = [
   ['¿Hacen apostillas?', 'Ofrecemos asistencia con el trámite de apostillas. Llame para confirmar los requisitos para su documento y país de destino.'],
   ['¿Dan asesoría legal?', 'No. Somos Notary Public, no abogados. No damos asesoría legal ni prometemos resultados legales o migratorios.']
 ];
-const schema = {'@context':'https://schema.org','@type':'LocalBusiness',name:BRAND,url:'https://marilynmapabusiness.com/lp/notary-newark',telephone:'+18626228339',image:'https://marilynmapabusiness.com/marilin.webp',address:{'@type':'PostalAddress',streetAddress:'20 Bloomfield Pl',addressLocality:'Newark',addressRegion:'NJ',postalCode:'07104',addressCountry:'US'},geo:{'@type':'GeoCoordinates',latitude:40.7534611,longitude:-74.1696199},openingHoursSpecification:[{'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],opens:'09:00',closes:'18:00'}]};
+const schema = {'@context':'https://schema.org','@type':'LocalBusiness',name:BRAND,url:'https://marilynmapabusiness.com/lp/notary-newark',telephone:'+18626228339',image:'https://marilynmapabusiness.com/marilyn-paladinez-notaria-publica-newark-nj.webp',address:{'@type':'PostalAddress',streetAddress:'20 Bloomfield Pl',addressLocality:'Newark',addressRegion:'NJ',postalCode:'07104',addressCountry:'US'},geo:{'@type':'GeoCoordinates',latitude:40.7534611,longitude:-74.1696199},openingHoursSpecification:[{'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],opens:'09:00',closes:'18:00'}]};
 ---
 <LandingLayout contactForm title={`Notary Public en Newark — Atención en Español | ${BRAND}`} description="Notary Public en Newark. Notarización de documentos, poderes, cartas, asistencia con apostillas y traducciones certificadas. Llame al (862) 622-8339." path="/lp/notary-newark" schema={schema}>
   <section class="hero">

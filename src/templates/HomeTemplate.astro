@@ -67,8 +67,8 @@ const schema = {
       "@id": `${WEBSITE}/#organization`,
       "name": "MAPA Business & Financial Services LLC",
       "url": WEBSITE,
-      "logo": `${WEBSITE}/logo-mapa.png`,
-      "image": `${WEBSITE}/marilin2.webp`,
+      "logo": `${WEBSITE}/mapa-business-newark-nj-logo.png`,
+      "image": `${WEBSITE}/marilyn-paladinez-mapa-business-newark-nj.webp`,
       "telephone": "+18626228339",
       "priceRange": "$$",
       "foundingDate": "2014",
@@ -98,8 +98,16 @@ const schema = {
       "areaServed": [
         "Newark", "Elizabeth", "Paterson", "Jersey City", "Passaic",
         "Clifton", "Union City", "Plainfield", "East Orange", "Perth Amboy",
-        "West New York", "New Jersey"
+        "West New York", "Trenton", "Camden", "New Jersey"
       ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=20+Bloomfield+Pl+Newark+NJ+07104",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+18626228339",
+        "contactType": "customer service",
+        "availableLanguage": ["Spanish", "English"],
+        "areaServed": "US-NJ"
+      },
       "knowsAbout": [
         "ITIN Number Application",
         "IRS Certified Acceptance Agent (CAA)",
@@ -140,7 +148,7 @@ const schema = {
       "jobTitle": lang === 'es' ? "Estratega Financiera para Migrantes" : "Financial Strategist for Immigrants",
       "worksFor": { "@id": `${WEBSITE}/#organization` },
       "url": lang === 'es' ? `${WEBSITE}/marilyn-paladinez/` : `${WEBSITE}/en/marilyn-paladinez/`,
-      "image": `${WEBSITE}/marilin2.webp`,
+      "image": `${WEBSITE}/marilyn-paladinez-mapa-business-newark-nj.webp`,
       "knowsAbout": [
         "IRS Certified Acceptance Agent (CAA)",
         "Financial Strategy for Immigrants",
@@ -261,7 +269,7 @@ const getSlideKey = (slug: string) => {
         <div class="hero-ecosystem">
           <!-- Central Portrait of Marilyn -->
           <div class="portrait-frame">
-            <img src="/marilin2.webp" alt="Marilyn Paladinez — MAPA Business" class="portrait-img" />
+            <img src="/marilyn-paladinez-mapa-business-newark-nj.webp" alt={lang === 'es' ? 'Marilyn Paladinez, notaria pública y estratega financiera en Newark, NJ' : 'Marilyn Paladinez, notary public and financial strategist in Newark, NJ'} class="portrait-img" />
 
             <!-- Mobile Dynamic Services Stream (Floating & Scaling Carousel in Hero) -->
             <div class="hero-stream-mobile" aria-label="Servicios destacados">
@@ -336,7 +344,7 @@ const getSlideKey = (slug: string) => {
             <div class="card-icon-box">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="svg-icon">
                 <path d="M5 8l6 6"></path>
-                <path d="M4 14e1 0 0 1 0-1.4L11 4"></path>
+                <path d="M4 14l6-6 2-3"></path>
                 <path d="M2 5h12"></path>
                 <path d="M7 2h1"></path>
                 <path d="M22 22l-5-10-5 10"></path>
@@ -430,7 +438,7 @@ const getSlideKey = (slug: string) => {
           return (
             <a href={`${serviceLinkPrefix}${service.slug}/`} class={`service-card reveal ${delayClass}`}>
               <div class="service-card-img-wrap">
-                <img src={service.image} alt={t(`services.${service.slug}.title`)} class="service-card-img" loading="lazy" />
+                <img src={service.image} alt={t(`services.${service.slug}.title`) + (lang === 'es' ? ' en Newark, NJ — MAPA Business' : ' in Newark, NJ — MAPA Business')} class="service-card-img" loading="lazy" />
                 <span class="service-icon-badge">{service.icon}</span>
               </div>
               <div class="service-card-body">
@@ -452,7 +460,7 @@ const getSlideKey = (slug: string) => {
         <div class="about-img-wrap reveal">
           <!-- Organic Blob Portrait Frame -->
           <div class="about-portrait-frame">
-            <img src="/marilin.webp" alt="Marilyn Paladinez — MAPA Business" class="about-portrait-img" />
+            <img src="/marilyn-paladinez-notaria-publica-newark-nj.webp" alt={lang === 'es' ? 'Marilyn Paladinez, fundadora de MAPA Business & Financial Services en Newark, NJ' : 'Marilyn Paladinez, founder of MAPA Business & Financial Services in Newark, NJ'} class="about-portrait-img" />
           </div>
 
           <!-- Floating Badge 1 (Top Right): Atención personalizada -->
@@ -538,7 +546,7 @@ const getSlideKey = (slug: string) => {
       <div class="process-steps">
         <div class="step-card reveal rv1">
           <div class="step-img-wrap">
-            <img src="/images/process/paso-1-consulta.jpg" alt={t("process.step1_title")} class="step-img" loading="lazy" />
+            <img src="/images/process/consulta-inicial-mapa-business-newark-nj.webp" alt={t("process.step1_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
             <span class="step-badge">{lang === 'es' ? 'Paso 1' : 'Step 1'}</span>
           </div>
           <div class="step-body">
@@ -549,7 +557,7 @@ const getSlideKey = (slug: string) => {
 
         <div class="step-card reveal rv2">
           <div class="step-img-wrap">
-            <img src="/images/process/paso-2-plan.jpg" alt={t("process.step2_title")} class="step-img" loading="lazy" />
+            <img src="/images/process/plan-personalizado-mapa-business-newark-nj.webp" alt={t("process.step2_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
             <span class="step-badge">{lang === 'es' ? 'Paso 2' : 'Step 2'}</span>
           </div>
           <div class="step-body">
@@ -560,7 +568,7 @@ const getSlideKey = (slug: string) => {
 
         <div class="step-card reveal rv3">
           <div class="step-img-wrap">
-            <img src="/images/process/paso-3-ejecucion.jpg" alt={t("process.step3_title")} class="step-img" loading="lazy" />
+            <img src="/images/process/ejecucion-de-tramites-mapa-business-newark-nj.webp" alt={t("process.step3_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
             <span class="step-badge">{lang === 'es' ? 'Paso 3' : 'Step 3'}</span>
           </div>
           <div class="step-body">
@@ -571,7 +579,7 @@ const getSlideKey = (slug: string) => {
 
         <div class="step-card reveal rv4">
           <div class="step-img-wrap">
-            <img src="/images/process/paso-4-resultados.jpg" alt={t("process.step4_title")} class="step-img" loading="lazy" />
+            <img src="/images/process/resultados-clientes-mapa-business-newark-nj.webp" alt={t("process.step4_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
             <span class="step-badge">{lang === 'es' ? 'Paso 4' : 'Step 4'}</span>
           </div>
           <div class="step-body">

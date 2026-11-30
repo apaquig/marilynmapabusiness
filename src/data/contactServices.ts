@@ -10,7 +10,6 @@ export const contactServices = [
   { value: 'Seguros de salud', en: 'Health Insurance' },
   { value: 'Seguros de vida', en: 'Life Insurance' },
   { value: 'Doble nacionalidad', en: 'Dual Citizenship' },
-  { value: 'Divorcios', en: 'Divorce Document Preparation' },
   { value: 'Matrimonios', en: 'Marriage Services' },
   { value: 'ITIN', en: 'ITIN' },
   { value: 'LLC', en: 'Business Formation (LLC)' },

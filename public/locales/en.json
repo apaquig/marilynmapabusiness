@@ -24,11 +24,11 @@
     },
     "slide_poderes": {
       "title": "Powers of Attorney",
-      "desc": "Drafting and notarization of powers of attorney for legal representation, banking, real estate, and more."
+      "desc": "Preparation and notarization of powers of attorney, with help for the apostille at the official agency, for banking, real estate, and more."
     },
     "slide_permisos": {
       "title": "Work Permits",
-      "desc": "Complete management of work permit applications (I-765), tracking, and renewals for migrants in New Jersey."
+      "desc": "Help filling out and organizing documents for work permit applications (I-765), tracking, and renewals. We are not attorneys."
     },
     "slide_licencias": {
       "title": "Driver's Licenses",
@@ -60,11 +60,7 @@
     },
     "slide_doble_nacionalidad": {
       "title": "Dual Citizenship",
-      "desc": "Comprehensive guidance for the dual citizenship process, required documentation, and consulate/embassy coordination."
-    },
-    "slide_divorcios": {
-      "title": "Divorces",
-      "desc": "Assistance in uncontested divorce processes, document preparation, and guidance on required legal steps in New Jersey."
+      "desc": "Help gathering and organizing the documents consulates require for dual citizenship: certificates, apostilles, and translations."
     },
     "slide_matrimonios": {
       "title": "Marriages",
@@ -130,7 +126,7 @@
     },
     "poderes-notariales": {
       "title": "Powers of Attorney",
-      "desc": "Drafting and notarization of powers of attorney for legal representation, banking, real estate, and more.",
+      "desc": "Preparation and notarization of powers of attorney, with help for the apostille at the official agency, for banking, real estate, and more.",
       "spoke_title": "Powers of Attorney in",
       "faqs": [
         {
@@ -145,7 +141,7 @@
     },
     "permisos-de-trabajo": {
       "title": "Work Permits",
-      "desc": "Complete management of work permit applications (I-765), tracking, and renewals for migrants in New Jersey.",
+      "desc": "Help filling out and organizing documents for work permit applications (I-765), tracking, and renewals. We are not attorneys.",
       "spoke_title": "Work Permits in",
       "faqs": [
         {
@@ -180,7 +176,7 @@
       "faqs": [
         {
           "q": "What is the ITIN used for?",
-          "a": "It is used to file taxes, open bank accounts, build credit, apply for ITINs for dependents, and apply for certain loans."
+          "a": "It is used to file your tax return when you do not have a Social Security number. Some banks and lenders also accept it as identification, depending on the institution. An ITIN does not authorize work or change your immigration status."
         },
         {
           "q": "How do I get my ITIN in {city}, NJ?",
@@ -195,7 +191,7 @@
       "faqs": [
         {
           "q": "Can a migrant file their tax return in NJ?",
-          "a": "Yes. Everyone working in the US must file taxes, regardless of immigration status. You can do it with an ITIN if you don't have a Social Security number."
+          "a": "Yes. Migrants with income can file a tax return regardless of immigration status, and if you do not have a Social Security number it is done with an ITIN. Whether you must file depends on your income and situation; we review it with you."
         },
         {
           "q": "How much does it cost to prepare taxes in New Jersey?",
@@ -265,31 +261,16 @@
     },
     "doble-nacionalidad": {
       "title": "Dual Citizenship",
-      "desc": "Comprehensive guidance for the dual citizenship process, required documentation, and consulate/embassy coordination.",
+      "desc": "Help gathering and organizing the documents consulates require for dual citizenship: certificates, apostilles, and translations.",
       "spoke_title": "Dual Citizenship in",
       "faqs": [
         {
           "q": "How do I obtain dual citizenship from New Jersey?",
-          "a": "The process varies by country of origin. We help you identify the requirements and process the necessary paperwork at the corresponding consulate."
+          "a": "The process varies by country of origin. We help you gather and organize the documents the corresponding consulate requires. Always confirm the requirements with your consulate."
         },
         {
           "q": "How long does the dual citizenship process take?",
           "a": "It depends on the country of origin. We guide you on estimated times and the steps to follow for your specific case."
-        }
-      ]
-    },
-    "divorcios": {
-      "title": "Divorces",
-      "desc": "Assistance in uncontested divorce processes, document preparation, and guidance on required legal steps in New Jersey.",
-      "spoke_title": "Divorces in",
-      "faqs": [
-        {
-          "q": "How long does a divorce take in New Jersey?",
-          "a": "An uncontested divorce can be resolved in 3-6 months in NJ. We help you prepare all documents correctly to speed up the process."
-        },
-        {
-          "q": "Do I need a lawyer to get a divorce in NJ?",
-          "a": "For uncontested divorces, you can file without a lawyer. We help you prepare and organize all the required documentation."
         }
       ]
     },
@@ -438,7 +419,7 @@
     "services_sub_prefix": "Select the service you need to see detailed information and how we help you in",
     "info_title_prefix": "Service in",
     "info_text_1": "We serve the entire Hispanic community of",
-    "info_text_2": "and its surroundings. Our goal is that you never have to go far to solve your procedures — we advise you in Spanish with the confidence and experience of over 10 years helping families in New Jersey.",
+    "info_text_2": "and its surroundings. Our goal is that you never have to go far to solve your procedures — we assist you in Spanish with the confidence and experience of over 10 years helping families in New Jersey.",
     "zip_codes_prefix": "Zip codes we serve in",
     "nearby_title": "We also serve <span>nearby areas</span>",
     "nearby_desc_prefix": "In addition to",
@@ -459,7 +440,7 @@
       "desc": "In Elizabeth, Union County, we provide direct support to one of the most active Hispanic communities in New Jersey. We specialize in the creation of LLCs, bookkeeping, and auto insurance tailored for Colombian, Peruvian, and Cuban entrepreneurs in the area."
     },
     "paterson": {
-      "desc": "Paterson, historically known as the Silk City in Passaic County, is home to one of the largest concentrations of families of Dominican and Peruvian origin. We confidently advise you on public notary, ITIN, and tax preparation without leaving your community."
+      "desc": "Paterson, historically known as the Silk City in Passaic County, is home to one of the largest concentrations of families of Dominican and Peruvian origin. We confidently assist you on public notary, ITIN, and tax preparation without leaving your community."
     },
     "jersey-city": {
       "desc": "We serve the multicultural and growing Hispanic population of Jersey City, Hudson County. We offer agile solutions in health insurance, document translation, and credit assistance to professionals and families residing in front of the Hudson River."
@@ -468,7 +449,7 @@
       "desc": "Union City, affectionately known as the 'Habana on the Hudson' in Hudson County, has a rich Hispanic tradition. Marilyn Paladinez guides you step-by-step through dual citizenship, work permits, and driver's licenses for the local Latino community."
     },
     "trenton": {
-      "desc": "As the capital of the state of New Jersey in Mercer County, Trenton has a key public administration and a constantly growing migrant community. We provide affordable business accounting services and legal assistance for uncontested divorces."
+      "desc": "As the capital of the state of New Jersey in Mercer County, Trenton has a key public administration and a constantly growing migrant community. We provide affordable business accounting services."
     },
     "camden": {
       "desc": "We dedicatedly serve Hispanic families and small businesses in Camden and throughout southern New Jersey. We offer comprehensive advice in Spanish for ITIN applications, life insurance, and credit plans to buy a home in Camden County."

@@ -62,7 +62,7 @@ const schema = {
         "@type": "Organization",
         "name": "MAPA Business & Financial Services LLC",
         "url": WEBSITE,
-        "logo": `${WEBSITE}/logo-mapa.png`
+        "logo": `${WEBSITE}/mapa-business-newark-nj-logo.png`
       }
     }
   ]
@@ -133,7 +133,7 @@ const sortedPosts = [...posts].sort((a, b) => new Date(b.date).getTime() - new D
                 </div>
                 <div class="card-meta-item">
                   <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                  <span>{post.readingTime} {minutesLabel}</span>
+                  <span>{post.readingTime.replace(/\s*min\s*$/i, '')} {minutesLabel}</span>
                 </div>
               </div>
               <h2 class="card-title">{postTitle}</h2>

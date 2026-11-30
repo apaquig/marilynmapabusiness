@@ -1606,6 +1606,8 @@
     .contact-grid { grid-template-columns: 1fr; }
     .process-steps::before { display: none; }
     footer { flex-direction: column; text-align: center; }
+    .footer-social-row { justify-content: center; }
+    .footer-col-title::after { left: 50%; transform: translateX(-50%); }
     .stats-bar { gap: 30px; }
   }
 
@@ -4403,7 +4405,7 @@ html.light-mode .cta-section p span {
 }
 
 html.light-mode .hero-slide {
-  background-image: url('/marilin2.webp') !important;
+  background-image: url('/marilyn-paladinez-mapa-business-newark-nj.webp') !important;
   background-size: cover !important;
   background-position: center top !important;
 }
@@ -5313,5 +5315,14 @@ html.light-mode .conversion-banner-text p {
   }
   .city-hero-direct-hook {
     font-size: 1.15rem;
+  }
+}
+
+
+/* Rejillas de dos columnas escritas en línea: se apilan en tablet y móvil */
+@media (max-width: 768px) {
+  .split-2 {
+    grid-template-columns: 1fr !important;
+    gap: 28px !important;
   }
 }

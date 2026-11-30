@@ -25,7 +25,7 @@ export const cities: City[] = [
     zipCodes: ["07101", "07102", "07103", "07104", "07105"],
     nearbyAreas: ["Irvington", "East Orange", "Belleville"],
     wikidataId: "Q25395",
-    localCommunityDescription: "Atendemos con orgullo a la diversa comunidad hispana y lusófona en Newark, especialmente en el vibrante distrito de Ironbound. Como el centro económico de Essex County, ofrecemos asesoramiento cercano en trámites migratorios y financieros en español a familias y pequeños empresarios locales.",
+    localCommunityDescription: "Atendemos con orgullo a la diversa comunidad hispana y lusófona en Newark, especialmente en el vibrante distrito de Ironbound. Como el centro económico de Essex County, ofrecemos ayuda cercana con documentos y trámites financieros y migratorios en español a familias y pequeños empresarios locales.",
   },
   {
     slug: "elizabeth",
@@ -49,7 +49,7 @@ export const cities: City[] = [
     zipCodes: ["07501", "07502", "07503", "07504", "07505"],
     nearbyAreas: ["Clifton", "Passaic", "Haledon"],
     wikidataId: "Q138391",
-    localCommunityDescription: "Paterson, conocida históricamente como la Ciudad de la Seda en Passaic County, alberga una de las mayores concentraciones de familias de origen dominicano y peruano. Te asesoramos con confianza en notaría pública, ITIN y preparación de taxes sin salir de tu comunidad.",
+    localCommunityDescription: "Paterson, conocida históricamente como la Ciudad de la Seda en Passaic County, alberga una de las mayores concentraciones de familias de origen dominicano y peruano. Te atendemos con confianza en notaría pública, ITIN y preparación de taxes sin salir de tu comunidad.",
   },
   {
     slug: "jersey-city",
@@ -85,7 +85,7 @@ export const cities: City[] = [
     zipCodes: ["08601", "08602", "08603", "08604", "08605"],
     nearbyAreas: ["Hamilton", "Ewing", "Lawrence"],
     wikidataId: "Q25330",
-    localCommunityDescription: "Como la capital del estado de New Jersey en Mercer County, Trenton cuenta con una administración pública clave y una comunidad migrante en constante crecimiento. Brindamos servicios accesibles de contabilidad de negocios y asistencia legal de divorcios sin disputas.",
+    localCommunityDescription: "Como la capital del estado de New Jersey en Mercer County, Trenton cuenta con una administración pública clave y una comunidad migrante en constante crecimiento. Brindamos servicios accesibles de contabilidad de negocios.",
   },
   {
     slug: "camden",
@@ -97,7 +97,7 @@ export const cities: City[] = [
     zipCodes: ["08101", "08102", "08103", "08104", "08105"],
     nearbyAreas: ["Cherry Hill", "Pennsauken", "Gloucester City"],
     wikidataId: "Q138367",
-    localCommunityDescription: "Servimos con dedicación a las familias y pequeños comercios hispanos en Camden y todo el sur de New Jersey. Ofrecemos asesoramiento integral en español para la solicitud del número ITIN, seguros de vida y planes de crédito para comprar vivienda en Camden County.",
+    localCommunityDescription: "Servimos con dedicación a las familias y pequeños comercios hispanos en Camden y todo el sur de New Jersey. Ofrecemos ayuda en español para la solicitud del número ITIN, seguros de vida y planes de crédito para comprar vivienda en Camden County.",
   },
   {
     slug: "clifton",

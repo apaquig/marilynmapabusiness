@@ -4,6 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { cities, type City } from '../data/cities';
 import { services, type Service } from '../data/services';
 import { serviceDetails } from '../data/serviceDetails';
+import { cityLocal } from '../data/cityLocal';
 import esDict from '../../public/locales/es.json';
 import enDict from '../../public/locales/en.json';
 
@@ -39,6 +40,29 @@ function t(key: string, variables?: Record<string, string>) {
     }
   }
   return val || key;
+}
+
+const local = cityLocal[city.slug]?.[lang];
+const serviceGroup =
+  ['taxes', 'itin', 'bookkeeping'].includes(service.slug) ? 'taxes'
+  : ['notaria', 'poderes-notariales', 'traducciones'].includes(service.slug) ? 'notary'
+  : service.slug === 'matrimonios' ? 'marriage'
+  : 'other';
+
+const localParagraphs: string[] = [];
+if (local) {
+  localParagraphs.push(local.anchor);
+  if (serviceGroup === 'taxes' || serviceGroup === 'other') localParagraphs.push(local.work);
+  if (serviceGroup === 'notary') {
+    localParagraphs.push(lang === 'es'
+      ? `Si vives en ${city.name} y necesitas ${service.name.toLowerCase()}, primero nos llamas y acordamos cómo enviarnos tus documentos, por correo electrónico u otro medio. Así preparamos todo y solo vienes a nuestra oficina en Newark a firmar ante la notaria, porque la firma notarial es presencial.`
+      : `If you live in ${city.name} and need ${service.name.toLowerCase()}, you first call us and we agree on how to send your documents, by email or another channel. We prepare everything so you only come to our Newark office to sign before the notary, since the notarial signature is done in person.`);
+  }
+  if (serviceGroup === 'marriage') {
+    localParagraphs.push(lang === 'es'
+      ? `Si vives en ${city.name}, la licencia de matrimonio se solicita en la oficina del registrador local (Registrar of Vital Statistics) de la ciudad donde vive alguno de los dos. Es válida en todo New Jersey y normalmente se entrega después de un período de espera de 72 horas. Muchas oficinas piden cita, así que confirma horario, tarifa y documentos con la oficina antes de ir.`
+      : `If you live in ${city.name}, the marriage license is requested at the local registrar office (Registrar of Vital Statistics) of the city where either of you lives. It is valid throughout New Jersey and is normally issued after a 72-hour waiting period. Many offices require an appointment, so confirm hours, fee and documents with the office before going.`);
+  }
 }
 
 const cityName = city.name;
@@ -90,8 +114,8 @@ const schema = {
         "@id": `${WEBSITE}/#organization`,
         "name": "MAPA Business & Financial Services LLC",
         "telephone": PHONE_HREF,
-        "logo": `${WEBSITE}/logo-mapa.png`,
-        "image": `${WEBSITE}/marilin2.webp`,
+        "logo": `${WEBSITE}/mapa-business-newark-nj-logo.png`,
+        "image": `${WEBSITE}/marilyn-paladinez-mapa-business-newark-nj.webp`,
         "priceRange": "$$",
         "address": {
           "@type": "PostalAddress",
@@ -173,7 +197,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Seccion 1: Cerca de ti -->
     <section class="city-info" style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 1100px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+      <div class="split-2" style="max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px); display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
         <div>
           <h2 class="info-title" style="font-size: 1.8rem; margin-bottom: 25px;">
             ¿Buscas una Notaría Cerca de Ti en Newark?
@@ -213,7 +237,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Qué hace un Notary Public -->
     <section style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 900px; margin: 0 auto; padding: 0 40px; text-align: center;">
+      <div style="max-width: 900px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px); text-align: center;">
         <h2 class="section-title" style="margin-bottom: 30px;">
           ¿Qué Hace un <span>Notary Public</span> en New Jersey?
         </h2>
@@ -234,7 +258,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Documentos que requieren notarización -->
     <section class="city-info" style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 1100px; margin: 0 auto; padding: 0 40px;">
+      <div style="max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px);">
         <h2 class="section-title" style="margin-bottom: 50px;">
           Documentos que Pueden Requerir <span>Notarización</span>
         </h2>
@@ -244,7 +268,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
         <div class="notary-doc-grid">
           <div class="notary-doc-card">
             <div class="notary-doc-img-wrap">
-              <img src="/images/services/notary-declaraciones.jpg" alt="Declaraciones juradas" class="notary-doc-img" loading="lazy" />
+              <img src="/images/services/notaria-declaraciones-juradas-newark-nj.webp" alt="Notarización de declaraciones juradas en Newark, NJ" class="notary-doc-img" loading="lazy" />
             </div>
             <div class="notary-doc-body">
               <h3>Declaraciones juradas</h3>
@@ -253,7 +277,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
           </div>
           <div class="notary-doc-card">
             <div class="notary-doc-img-wrap">
-              <img src="/images/services/notary-poderes.jpg" alt="Poderes Notariales" class="notary-doc-img" loading="lazy" />
+              <img src="/images/services/notaria-poderes-notariales-newark-nj.webp" alt="Notarización de poderes notariales en Newark, NJ" class="notary-doc-img" loading="lazy" />
             </div>
             <div class="notary-doc-body">
               <h3>Poderes</h3>
@@ -263,7 +287,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
           </div>
           <div class="notary-doc-card">
             <div class="notary-doc-img-wrap">
-              <img src="/images/services/notary-autorizaciones.jpg" alt="Autorizaciones Notarizadas" class="notary-doc-img" loading="lazy" />
+              <img src="/images/services/notaria-autorizaciones-de-viaje-newark-nj.webp" alt="Autorizaciones de viaje y otras autorizaciones notarizadas en Newark, NJ" class="notary-doc-img" loading="lazy" />
             </div>
             <div class="notary-doc-body">
               <h3>Autorizaciones</h3>
@@ -272,7 +296,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
           </div>
           <div class="notary-doc-card">
             <div class="notary-doc-img-wrap">
-              <img src="/images/services/notary-contratos.jpg" alt="Contratos y acuerdos" class="notary-doc-img" loading="lazy" />
+              <img src="/images/services/notaria-contratos-y-acuerdos-newark-nj.webp" alt="Notarización de contratos y acuerdos en Newark, NJ" class="notary-doc-img" loading="lazy" />
             </div>
             <div class="notary-doc-body">
               <h3>Contratos y acuerdos</h3>
@@ -281,7 +305,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
           </div>
           <div class="notary-doc-card">
             <div class="notary-doc-img-wrap">
-              <img src="/images/services/notary-comerciales.jpg" alt="Documentos comerciales" class="notary-doc-img" loading="lazy" />
+              <img src="/images/services/notaria-documentos-comerciales-newark-nj.webp" alt="Notarización de documentos comerciales en Newark, NJ" class="notary-doc-img" loading="lazy" />
             </div>
             <div class="notary-doc-body">
               <h3>Documentos comerciales</h3>
@@ -290,7 +314,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
           </div>
           <div class="notary-doc-card">
             <div class="notary-doc-img-wrap">
-              <img src="/images/services/notary-internacional.jpg" alt="Notarización para uso internacional" class="notary-doc-img" loading="lazy" />
+              <img src="/images/services/notaria-documentos-uso-internacional-newark-nj.webp" alt="Notarización de documentos para uso internacional en Newark, NJ" class="notary-doc-img" loading="lazy" />
             </div>
             <div class="notary-doc-body">
               <h3>Uso internacional</h3>
@@ -303,7 +327,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Notary en espanol -->
     <section class="city-info" style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 1100px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+      <div class="split-2" style="max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px); display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
         <div style="border: 1px solid rgba(128,128,128,0.15); padding: 35px; border-radius: 12px;">
           <h3 class="info-title" style="font-size: 1.25rem; margin-bottom: 20px;">En nuestra oficina te explicamos:</h3>
           <ul style="list-style-type: none; padding-left: 0; display: flex; flex-direction: column; gap: 12px;">
@@ -340,11 +364,11 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Qué necesito -->
     <section class="city-info" style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 1100px; margin: 0 auto; padding: 0 40px;">
+      <div style="max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px);">
         <h2 class="section-title" style="margin-bottom: 50px;">
           ¿Qué Necesito para <span>Notarizar un Documento</span> en Newark?
         </h2>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 30px;">
           <div style="border: 1px solid rgba(128,128,128,0.15); padding: 25px; border-radius: 8px;">
             <h3 style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1rem; margin-bottom: 10px; color: var(--red);">1. Traer el documento completo</h3>
             <p style="font-size: 0.85rem; line-height: 1.5; opacity: 0.85;">Trae todas las páginas correspondientes al documento, incluso si solamente una sección requiere una firma.</p>
@@ -371,11 +395,11 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Cómo funciona -->
     <section style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 1100px; margin: 0 auto; padding: 0 40px;">
+      <div style="max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px);">
         <h2 class="section-title" style="margin-bottom: 50px;">
           ¿Cómo Funciona Nuestro Servicio de <span>Notary Public</span> en Newark?
         </h2>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 20px;">
           <div style="text-align: center; padding: 15px;">
             <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--red); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; margin: 0 auto 15px;">1</div>
             <h4 style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.95rem; margin-bottom: 8px;">Contáctanos</h4>
@@ -407,7 +431,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Comunidad y pequeños negocios -->
     <section class="city-info" style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 1100px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px;">
+      <div class="split-2" style="max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px); display: grid; grid-template-columns: 1fr 1fr; gap: 50px;">
         <div>
           <h2 class="info-title" style="font-size: 1.4rem; margin-bottom: 20px;">
             Notary Public para la Comunidad Hispana
@@ -440,7 +464,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Notaría y traducción, Notary vs Notario -->
     <section class="city-info" style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 1100px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px;">
+      <div class="split-2" style="max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px); display: grid; grid-template-columns: 1fr 1fr; gap: 50px;">
         <div>
           <h2 class="info-title" style="font-size: 1.4rem; margin-bottom: 20px;">
             Notaría y Traducción de Documentos
@@ -474,11 +498,11 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Por que elegir MAPA Business -->
     <section class="city-info" style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 1100px; margin: 0 auto; padding: 0 40px;">
+      <div style="max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px);">
         <h2 class="section-title" style="margin-bottom: 50px;">
           ¿Por Qué Elegir <span>MAPA Business</span> para tu Notarización en Newark?
         </h2>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 30px;">
           <div style="border: 1px solid rgba(128,128,128,0.15); padding: 30px; border-radius: 8px;">
             <h3 style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.1rem; margin-bottom: 12px; color: var(--red);">Atención en español</h3>
             <p style="font-size: 0.9rem; line-height: 1.6; opacity: 0.85;">Puedes comunicarte con nosotros y hacer preguntas sobre nuestro servicio en español.</p>
@@ -501,7 +525,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Mapa e Ubicación -->
     <section style="padding: 80px 0;">
-      <div style="max-width: 1100px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+      <div class="split-2" style="max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px); display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
         <div>
           <h2 class="info-title" style="font-size: 1.6rem; margin-bottom: 25px;">
             Nuestra Ubicación en Newark, New Jersey
@@ -544,7 +568,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
 
     <!-- Preguntas frecuentes -->
     <section class="city-info" style="padding: 80px 0; border-top: 1px solid rgba(128,128,128,0.15);">
-      <div style="max-width: 850px; margin: 0 auto; padding: 0 40px;">
+      <div style="max-width: 850px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px);">
         <h2 class="section-title" style="margin-bottom: 50px;">
           Preguntas Frecuentes sobre <span>Notary Public en Newark</span>
         </h2>
@@ -692,7 +716,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
         </p>
         <div style="border:1px solid rgba(128,128,128,0.15); padding:30px; border-radius:8px; line-height:1.75;">
           <p style="margin-bottom:14px;">
-            <strong>{lang === 'es' ? 'Modalidad de atención:' : 'Service Type:'}</strong> {lang === 'es' ? 'Presencial con cita en nuestra oficina principal o atención telefónica/digital.' : 'In-person with an appointment at our main office, or telephone/digital support.'}
+            <strong>{lang === 'es' ? 'Modalidad de atención:' : 'Service Type:'}</strong> {lang === 'es' ? `La mayoría de los trámites se resuelven en línea desde ${cityName}, sin ir a la oficina. Primero nos llamas y acordamos cómo enviarnos tus documentos, por correo electrónico u otro medio. La notaría requiere firma presencial en Newark (20 Bloomfield Pl), pero así solo vienes a firmar.` : `Most procedures are handled online from ${cityName}, without going to the office. You first call us and we agree on how to send your documents, by email or another channel. Notary services require an in-person signature in Newark (20 Bloomfield Pl), but this way you only come to sign.`}
           </p>
           <p style="margin-bottom:14px;">
             <strong>{lang === 'es' ? 'Condado:' : 'County:'}</strong> {countyName}
@@ -701,6 +725,16 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
             <strong>{lang === 'es' ? 'Comunidad atendida:' : 'Community Served:'}</strong> {t(`cities.${city.slug}.desc`)}
           </p>
         </div>
+        {local && (
+          <div style="margin-top:28px; line-height:1.75;">
+            <h3 style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.2rem; margin-bottom: 14px;">
+              {lang === 'es' ? `Atención desde ${cityName}` : `Service from ${cityName}`}
+            </h3>
+            {localParagraphs.map((text) => (
+              <p style="margin-bottom:14px;">{text}</p>
+            ))}
+          </div>
+        )}
       </div>
     </div>
 
@@ -717,6 +751,12 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
     <div class="faq-section">
       <h2><span>{t("services.faq_title_prefix")}</span> &mdash; {serviceName} {lang === 'es' ? 'en' : 'in'} {cityName}</h2>
       <dl>
+        {local && serviceGroup === 'taxes' && (
+          <div class="faq-item">
+            <dt>{local.taxFaq.q}</dt>
+            <dd>{local.taxFaq.a}</dd>
+          </div>
+        )}
         {service.faqs.map((faq, index) => {
           const question = t(`services.${service.slug}.faqs.${index}.q`, { city: cityName });
           const answer = t(`services.${service.slug}.faqs.${index}.a`, { city: cityName });
@@ -743,7 +783,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
           {otherServices.map((s) => (
             <a href={`${cityServiceLinkPrefix}${city.slug}/${s.slug}/`} class="service-card">
               <div class="service-card-img-wrap">
-                <img src={s.image} alt={t(`services.${s.slug}.title`)} class="service-card-img" loading="lazy" />
+                <img src={s.image} alt={t(`services.${s.slug}.title`) + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ'} class="service-card-img" loading="lazy" />
                 <span class="service-icon-badge">{s.icon}</span>
               </div>
               <div class="service-card-body">

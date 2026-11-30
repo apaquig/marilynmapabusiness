@@ -6,6 +6,13 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://marilynmapabusiness.com',
+  // Artículos duplicados que ahora apuntan al artículo principal de cada tema
+  redirects: {
+    '/blog/guia-itin-new-jersey': '/blog/itin-new-jersey-guia-solicitud-renovacion/',
+    '/en/blog/guia-itin-new-jersey': '/en/blog/itin-new-jersey-guia-solicitud-renovacion/',
+    '/blog/permiso-de-trabajo-i765-guia-completa': '/blog/permiso-de-trabajo-ead-usa/',
+    '/en/blog/permiso-de-trabajo-i765-guia-completa': '/en/blog/permiso-de-trabajo-ead-usa/'
+  },
   integrations: [
     sitemap({
       filter: (page) => {
