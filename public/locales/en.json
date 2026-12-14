@@ -73,7 +73,9 @@
     "clients": "Clients Served",
     "experience": "Years of Experience",
     "coverage": "Service Areas",
-    "satisfaction": "Satisfaction"
+    "satisfaction": "Satisfaction",
+    "reviews": "Google Reviews",
+    "rating": "Google Rating"
   },
   "services": {
     "tag": "Our Services",
