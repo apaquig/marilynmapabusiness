@@ -41,7 +41,7 @@ export const services: Service[] = [
     slug: "traducciones",
     name: "Traducciones Certificadas",
     icon: "🌐",
-    image: "/images/services/traducciones-certificadas-newark-nj.webp",
+    image: "/images/services/traducciones-certificadas-newark-nj-mapa-business.webp",
     metaTitle: (city) => `Traducciones Certificadas en ${city}, NJ | MAPA Business`,
     metaDescription: (city) => `Traducciones certificadas español-inglés en ${city}, New Jersey. Documentos oficiales aceptados por instituciones y agencias gubernamentales. ☎ (862) 622-8339.`,
     h1: (city) => `Traducciones Certificadas en ${city}, New Jersey`,
