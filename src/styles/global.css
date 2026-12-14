@@ -3862,6 +3862,23 @@
 .article-body strong { color: #0f0f0f; }
 .article-body blockquote { border-left: 3px solid var(--red); padding-left: 20px; margin: 24px 0; color: #555555; font-style: italic; }
 .article-body img { display: block; width: 100%; height: auto; margin: 24px 0; border-radius: 8px; border: 1px solid #e5e5e5; }
+.wa-cta-btn { display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: #fff !important; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1rem; padding: 14px 24px; border-radius: 999px; text-decoration: none !important; box-shadow: 0 6px 18px rgba(37,211,102,0.35); transition: transform .15s ease, background .15s ease; }
+.wa-cta-btn:hover { background: #1ebe5b; transform: translateY(-2px); }
+.wa-cta-btn .wa-ico { flex: 0 0 auto; }
+.wa-cta-box .wa-cta-btn { white-space: nowrap; flex: 0 0 auto; }
+.wa-cta-top { margin: 0 0 24px; }
+.wa-cta-big { font-size: 1.08rem; padding: 16px 28px; }
+.wa-cta-box { display: flex; align-items: center; justify-content: space-between; gap: 20px; background: #121212; border-left: 6px solid #25D366; border-radius: 14px; padding: 22px 26px; margin: 32px 0; }
+.wa-cta-box-text strong { display: block; color: #fff; font-family: 'Montserrat', sans-serif; font-size: 1.15rem; margin-bottom: 4px; }
+.wa-cta-box-text span { color: #d8d8d8; font-size: 0.98rem; line-height: 1.5; }
+.article-cta-buttons { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; }
+.article-cta-phone { margin: 18px 0 0 !important; font-size: 0.95rem; }
+.wa-sticky-mobile { display: none; }
+@media (max-width: 768px) {
+  .wa-cta-box { flex-direction: column; align-items: flex-start; }
+  .wa-cta-top { width: 100%; justify-content: center; }
+  .wa-sticky-mobile { display: inline-flex; position: fixed; left: 16px; bottom: 18px; z-index: 998; align-items: center; gap: 8px; background: #25D366; color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.95rem; padding: 13px 20px; border-radius: 999px; text-decoration: none; box-shadow: 0 8px 22px rgba(0,0,0,0.3); }
+}
 .quick-answer { background: #121212; color: #fff; border-left: 6px solid var(--red); border-radius: 12px; padding: 22px 26px; margin: 0 0 32px; }
 .quick-answer-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.85rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
 .quick-answer p { color: #fff; font-size: 1.05rem; line-height: 1.7; margin: 0; }
