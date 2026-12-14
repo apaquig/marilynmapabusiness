@@ -97,7 +97,7 @@ export const posts: Post[] = [
         <h3>María y José, casados, él con ITIN y ella con Seguro Social</h3>
         <p>Pueden declarar juntos. Ganaron $45,000 entre los dos, así que están obligados.</p>
 
-        <h2>Preguntas frecuentes</h2>
+        <h2>Otras dudas comunes</h2>
         <h3>¿El dinero que recibo en efectivo cuenta?</h3>
         <p>Sí. Todo ingreso cuenta, aunque no recibas W-2 ni 1099.</p>
         <h3>¿La manutención de mis hijos cuenta como ingreso?</h3>
@@ -142,7 +142,7 @@ export const posts: Post[] = [
         <h3>María and José, married, he has an ITIN and she has a Social Security number</h3>
         <p>They can file jointly. Together they earned $45,000, so they must file.</p>
 
-        <h2>Frequently asked questions</h2>
+        <h2>Other common questions</h2>
         <h3>Does cash income count?</h3>
         <p>Yes. All income counts, even without a W-2 or 1099.</p>
         <h3>Does child support count as income?</h3>
