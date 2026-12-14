@@ -4,6 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { cities } from '../data/cities';
 import { services, type Service } from '../data/services';
 import { serviceDetails } from '../data/serviceDetails';
+import { serviceLongContent } from '../data/serviceLongContent';
 import esDict from '../../public/locales/es.json';
 import enDict from '../../public/locales/en.json';
 
@@ -14,7 +15,9 @@ interface Props {
 
 const { lang, service } = Astro.props;
 
-const details = serviceDetails[service.slug]?.[lang] || '';
+// Long content only lives on the main service page; city pages keep using serviceDetails.
+const long = serviceLongContent[service.slug]?.[lang];
+const details = long?.html || serviceDetails[service.slug]?.[lang] || '';
 
 const WEBSITE = "https://marilynmapabusiness.com";
 const canonical = lang === 'es' 
@@ -41,7 +44,14 @@ function t(key: string, variables?: Record<string, string>) {
 }
 
 const serviceName = t(`services.${service.slug}.title`);
-const serviceDesc = t(`services.${service.slug}.desc`);
+const serviceDesc = long?.intro || t(`services.${service.slug}.desc`);
+
+// FAQs: long-form list when the service has one, otherwise the locale dictionary.
+const faqList = long?.faqs || service.faqs.map((_, index) => ({
+  q: t(`services.${service.slug}.faqs.${index}.q`, { city: 'New Jersey' }),
+  a: t(`services.${service.slug}.faqs.${index}.a`, { city: 'New Jersey' }),
+}));
+const bookingHref = lang === 'es' ? '/citas/' : '/en/appointments/';
 
 // High-CTR title & description hooks for core services
 const customServiceTitles: Record<string, { es: string; en: string }> = {
@@ -50,16 +60,20 @@ const customServiceTitles: Record<string, { es: string; en: string }> = {
     en: 'USCIS Certified Translations in New Jersey | MAPA Business'
   },
   'itin': {
-    es: 'Trámite de ITIN Number (Agente Autorizado CAA IRS) | MAPA Business',
+    es: 'ITIN en Newark NJ con Agente CAA del IRS | MAPA Business',
     en: 'ITIN Number Application (IRS Certified CAA Agent) | MAPA Business'
   },
   'notaria': {
-    es: 'Notaría Pública en Newark y New Jersey | MAPA Business',
+    es: 'Notaría Pública en Newark NJ en Español | Lunes a Sábado',
     en: 'Certified Notary Public in Newark NJ | MAPA Business'
   },
   'taxes': {
-    es: 'Preparación de Taxes e Impuestos en NJ | MAPA Business',
-    en: 'Tax Preparation & Filing Services NJ | MAPA Business'
+    es: 'Taxes en Español Cerca de Ti en Newark NJ | Con ITIN o SSN',
+    en: 'Tax Preparer in Newark NJ | ITIN & Spanish-Speaking | MAPA'
+  },
+  'seguros-de-salud': {
+    es: 'Seguros Médicos en NJ 2027 en Español | Hasta el 31 de Enero',
+    en: 'Health Insurance in NJ 2027 | Enroll by Jan 31 | MAPA Business'
   },
   'poderes-notariales': {
     es: 'Poderes Notariales en New Jersey (Cartas Poder y Apostillas) | MAPA',
@@ -89,16 +103,20 @@ const customServiceDescs: Record<string, { es: string; en: string }> = {
     en: 'Official certified translations accepted by USCIS, courts, and institutions in NJ. Accurate and fast. Call (862) 622-8339.'
   },
   'itin': {
-    es: 'Obtén o renueva tu ITIN Number sin enviar tu pasaporte original por correo. Agente Tramitador Certificado CAA ante el IRS en Newark NJ. Llama al (862) 622-8339.',
+    es: 'Saca o renueva tu ITIN en Newark sin enviar tu pasaporte por correo. Agente CAA del IRS, atención en español. Agenda hoy: (862) 622-8339.',
     en: 'Apply or renew your ITIN without mailing your original passport. IRS Certified Acceptance Agent (CAA) in Newark NJ. Call (862) 622-8339.'
   },
   'notaria': {
-    es: 'Notaría Pública oficial en Newark, NJ. Notarización de cartas poder, autorizaciones de viaje, contratos y affidávits. ¡Atención inmediata en Español!',
+    es: 'Notarizamos poderes, cartas, contratos y declaraciones juradas en Newark. Atención en español, lunes a sábado de 9 a 6. Llama al (862) 622-8339.',
     en: 'Certified Notary Public in Newark, NJ. Quick notarization of affidavits, powers of attorney, travel authorizations, and contracts. Call (862) 622-8339.'
   },
   'taxes': {
-    es: 'Preparación de impuestos personales y de negocios en New Jersey con Marilyn Paladinez. Atención en español. Llama al (862) 622-8339.',
-    en: 'Personal and small business tax preparation in New Jersey with Marilyn Paladinez. Bilingual assistance at (862) 622-8339.'
+    es: 'Taxes en español en Newark, NJ: personal, 1099, LLC y con ITIN, a minutos del Ironbound. Sábados con cita. Llama al (862) 622-8339.',
+    en: 'Personal, 1099 and small business tax preparation in Newark, NJ. IRS Certifying Acceptance Agent for ITIN. Open Mon–Sat. Call (862) 622-8339.'
+  },
+  'seguros-de-salud': {
+    es: 'Compara seguros médicos privados y del mercado en NJ con ayuda en español. La inscripción 2027 cierra el 31 de enero. Cotiza gratis: (862) 622-8339.',
+    en: 'Compare marketplace and private health plans in NJ with bilingual help. 2027 open enrollment ends January 31. Free quote: (862) 622-8339.'
   }
 };
 
@@ -173,18 +191,14 @@ const schema = {
     {
       "@type": "FAQPage",
       "@id": `${canonical}#faq`,
-      "mainEntity": service.faqs.map((faq, index) => {
-        const question = t(`services.${service.slug}.faqs.${index}.q`, { city: lang === 'es' ? 'New Jersey' : 'New Jersey' });
-        const answer = t(`services.${service.slug}.faqs.${index}.a`, { city: lang === 'es' ? 'New Jersey' : 'New Jersey' });
-        return {
-          "@type": "Question",
-          "name": question,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": answer
-          }
-        };
-      })
+      "mainEntity": faqList.map((faq) => ({
+        "@type": "Question",
+        "name": faq.q,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": faq.a
+        }
+      }))
     }
   ]
 };
@@ -214,13 +228,18 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
   <div class="page-hero">
     <div class="page-tag">MAPA Business & Financial Services LLC</div>
     <div class="page-icon">{service.icon}</div>
-    <h1>
-      <span>{t("services.service_of")}</span> <span>{serviceName}</span> <span>{t("services.in_nj")}</span>
-    </h1>
+    {long ? (
+      <h1>{long.h1}</h1>
+    ) : (
+      <h1>
+        <span>{t("services.service_of")}</span> <span>{serviceName}</span> <span>{t("services.in_nj")}</span>
+      </h1>
+    )}
     <p class="page-intro">
       {serviceDesc}
     </p>
     <div class="btn-group">
+      {long?.ctaLabel && <a href={bookingHref} class="btn btn-red">{long.ctaLabel}</a>}
       <a href={`tel:${PHONE_HREF}`} class="btn btn-red"><span>{t("contact.btn_call")}</span> {PHONE}</a>
       <a href={`https://wa.me/${PHONE_HREF}?text=Hola%20Marilyn%2C%20necesito%20${encodeURIComponent(serviceName)}.`} target="_blank" class="btn btn-wa">💬 WhatsApp</a>
     </div>
@@ -262,17 +281,14 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
   <div class="faq-section">
     <h2><span>{t("services.faq_title_prefix")}</span> &mdash; {serviceName}</h2>
     <dl>
-      {service.faqs.map((faq, index) => {
-        const question = t(`services.${service.slug}.faqs.${index}.q`, { city: lang === 'es' ? 'New Jersey' : 'New Jersey' });
-        const answer = t(`services.${service.slug}.faqs.${index}.a`, { city: lang === 'es' ? 'New Jersey' : 'New Jersey' });
-        return (
-          <div class="faq-item">
-            <dt>{question}</dt>
-            <dd>{answer}</dd>
-          </div>
-        );
-      })}
+      {faqList.map((faq) => (
+        <div class="faq-item">
+          <dt>{faq.q}</dt>
+          <dd>{faq.a}</dd>
+        </div>
+      ))}
     </dl>
+    {long?.disclaimer && <p class="service-disclaimer">{long.disclaimer}</p>}
   </div>
 
   <!-- CTA Box -->

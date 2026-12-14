@@ -2,6 +2,7 @@
 // src/templates/BiographyTemplate.astro
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { services } from '../data/services';
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../data/trust';
 
 interface Props {
   lang: 'es' | 'en';
@@ -224,8 +225,8 @@ const schema = {
         <span class="stat-lbl">{lang === 'es' ? 'Años de Experiencia' : 'Years Experience'}</span>
       </div>
       <div class="bio-stat-card">
-        <span class="stat-num">500+</span>
-        <span class="stat-lbl">{lang === 'es' ? 'Familias Atendidas' : 'Families Served'}</span>
+        <span class="stat-num">{GOOGLE_RATING}★</span>
+        <span class="stat-lbl">{lang === 'es' ? `${GOOGLE_REVIEW_COUNT} Opiniones en Google` : `${GOOGLE_REVIEW_COUNT} Google Reviews`}</span>
       </div>
       <div class="bio-stat-card">
         <span class="stat-num">100%</span>

@@ -3,6 +3,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { cities } from '../data/cities';
 import { services } from '../data/services';
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../data/trust';
 import GoogleReviews from '../components/GoogleReviews.astro';
 import ContactForm from '../components/ContactForm.astro';
 import esDict from '../../public/locales/es.json';
@@ -248,8 +249,8 @@ const getSlideKey = (slug: string) => {
         <div class="hero-trust-block">
           <div class="trust-stat-box">
             <div class="trust-stars-row">
-              <span class="trust-count">500+</span>
-              <span class="trust-label">{lang === 'es' ? 'clientes atendidos' : 'clients served'}</span>
+              <span class="trust-count">{GOOGLE_RATING}</span>
+              <span class="trust-label">{lang === 'es' ? `en Google · ${GOOGLE_REVIEW_COUNT} opiniones` : `on Google · ${GOOGLE_REVIEW_COUNT} reviews`}</span>
               <div class="stars-group">
                 {[1, 2, 3, 4, 5].map(() => (
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#cc0000" width="14" height="14">
@@ -420,10 +421,10 @@ const getSlideKey = (slug: string) => {
 
   <!-- STATS -->
   <div class="stats-bar">
-    <div class="stat-item reveal rv1"><span class="stat-num">500+</span><span class="stat-label">{t("stats.clients")}</span></div>
+    <div class="stat-item reveal rv1"><span class="stat-num">{GOOGLE_REVIEW_COUNT}</span><span class="stat-label">{t("stats.reviews")}</span></div>
     <div class="stat-item reveal rv2"><span class="stat-num">10+</span><span class="stat-label">{t("stats.experience")}</span></div>
     <div class="stat-item reveal rv3"><span class="stat-num">{cities.length}</span><span class="stat-label">{t("stats.coverage")}</span></div>
-    <div class="stat-item reveal rv4"><span class="stat-num">98%</span><span class="stat-label">{t("stats.satisfaction")}</span></div>
+    <div class="stat-item reveal rv4"><span class="stat-num">{GOOGLE_RATING}★</span><span class="stat-label">{t("stats.rating")}</span></div>
   </div>
 
   <!-- SERVICES -->
@@ -474,7 +475,7 @@ const getSlideKey = (slug: string) => {
             <span class="badge-text-bold">{lang === 'es' ? 'Atención personalizada' : 'Personalized Attention'}</span>
           </div>
 
-          <!-- Floating Badge 2 (Bottom Left): 500+ CLIENTES ATENDIDOS -->
+          <!-- Floating Badge 2 (Bottom Left): Google rating (verifiable) -->
           <div class="about-float-badge badge-bottom-left">
             <div class="badge-icon-pink">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#cc0000" width="20" height="20">
@@ -482,8 +483,8 @@ const getSlideKey = (slug: string) => {
               </svg>
             </div>
             <div class="badge-stat-box">
-              <span class="badge-stat-num">500+</span>
-              <span class="badge-stat-label">{lang === 'es' ? 'CLIENTES ATENDIDOS' : 'CLIENTS SERVED'}</span>
+              <span class="badge-stat-num">{GOOGLE_RATING}★</span>
+              <span class="badge-stat-label">{lang === 'es' ? `${GOOGLE_REVIEW_COUNT} OPINIONES EN GOOGLE` : `${GOOGLE_REVIEW_COUNT} GOOGLE REVIEWS`}</span>
             </div>
           </div>
 

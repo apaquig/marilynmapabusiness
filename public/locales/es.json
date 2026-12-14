@@ -73,7 +73,9 @@
     "clients": "Clientes Atendidos",
     "experience": "Años de Experiencia",
     "coverage": "Áreas de Cobertura",
-    "satisfaction": "Satisfacción"
+    "satisfaction": "Satisfacción",
+    "reviews": "Opiniones en Google",
+    "rating": "Calificación en Google"
   },
   "services": {
     "tag": "Nuestros Servicios",

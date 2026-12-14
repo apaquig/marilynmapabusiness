@@ -32,6 +32,110 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "seguros-medicos-baratos-new-jersey-2027",
+    title: {
+      es: "Seguros médicos baratos en NJ 2027: cómo pagar menos",
+      en: "Affordable Health Insurance in NJ 2027: How to Pay Less"
+    },
+    excerpt: {
+      es: "Quién puede recibir ayuda para pagar el seguro médico en New Jersey en 2027, qué cambió y cómo inscribirte en Get Covered New Jersey antes del 31 de enero.",
+      en: "Who can get help paying for health insurance in New Jersey in 2027, what changed, and how to enroll through Get Covered New Jersey before January 31."
+    },
+    date: "2026-12-14",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Seguros",
+      en: "Insurance"
+    },
+    categoryKey: "transit",
+    image: "/images/blog/seguros-medicos-baratos-new-jersey-2027.webp",
+    readingTime: "4 min",
+    tip: {
+      es: "La ayuda para pagar tu seguro depende de tu ingreso del año. Tu declaración de taxes es la base para calcularla bien, así que tenla a la mano cuando compares planes.",
+      en: "The help you get with your premium depends on your yearly income. Your tax return is the basis for that estimate, so keep it handy when you compare plans."
+    },
+    content: {
+      es: `
+        <p>Si estás buscando un <strong>seguro médico barato en New Jersey</strong>, tienes hasta el <strong>31 de enero de 2027</strong> para inscribirte en un plan de <strong>Get Covered New Jersey</strong>, el mercado de seguros del estado. Después de esa fecha solo puedes entrar si tienes un cambio de vida, como casarte, tener un bebé o perder tu seguro del trabajo.</p>
+
+        <h2>Qué cambió para 2027</h2>
+        <ul>
+          <li>La ayuda federal extra para pagar las primas no se extendió, así que muchos planes subieron de precio.</li>
+          <li>New Jersey mantiene su propia ayuda (<strong>New Jersey Health Plan Savings</strong>) para hogares con ingresos de hasta el 600% del nivel federal de pobreza.</li>
+          <li>Desde el 1 de enero de 2027, para recibir ayuda financiera los no ciudadanos deben tener un estatus migratorio que califique. Según el Departamento de Banca y Seguros de New Jersey, siguen calificando los residentes permanentes (green card), los entrantes cubanos y haitianos y los migrantes del Compact of Free Association.</li>
+        </ul>
+
+        <h2>Si no calificas para ayuda</h2>
+        <p>Puedes comprar un plan del mercado al precio completo o un seguro privado. También hay clínicas comunitarias que cobran según tus ingresos. Lo importante es comparar tres cosas: el <strong>precio mensual</strong>, el <strong>deducible</strong> y qué <strong>médicos y hospitales cercanos</strong> aceptan el plan.</p>
+
+        <h2>Cómo pagar menos por tu seguro médico</h2>
+        <ol>
+          <li><strong>Calcula bien tu ingreso del año.</strong> La ayuda depende de eso, y tu declaración de taxes es la base.</li>
+          <li><strong>Elige el nivel correcto.</strong> Compara un plan Bronce con deducible alto si casi no vas al médico, y un Plata si vas seguido.</li>
+          <li><strong>Revisa a tus hijos.</strong> Pueden calificar para NJ FamilyCare aunque tú no califiques.</li>
+          <li><strong>No te pases de la fecha.</strong> Inscríbete antes del 31 de enero de 2027.</li>
+        </ol>
+
+        <h2>Preguntas frecuentes</h2>
+        <h3>¿Hasta cuándo puedo inscribirme en un seguro médico en New Jersey para 2027?</h3>
+        <p>La inscripción abierta de Get Covered New Jersey va del 1 de noviembre de 2026 al 31 de enero de 2027. Después solo puedes entrar con un cambio de vida que califique.</p>
+        <h3>¿Por qué subió mi seguro médico en 2027?</h3>
+        <p>Porque la ayuda federal extra para pagar las primas no se extendió. New Jersey mantiene su propia ayuda para hogares con ingresos de hasta el 600% del nivel federal de pobreza.</p>
+        <h3>¿Qué tiene que ver mi declaración de taxes con mi seguro?</h3>
+        <p>La ayuda se calcula con tu ingreso del año. Si lo estimas mal, puedes recibir menos ayuda de la que te toca o tener que devolver parte al declarar.</p>
+
+        <h2>Te ayudamos a comparar planes en español</h2>
+        <p>En MAPA Business te ayudamos a comparar <a href="/servicios/seguros-de-salud/">seguros médicos en New Jersey</a> en español y, de paso, preparamos tus <a href="/servicios/taxes/">taxes en español en Newark</a>, que te sirven para calcular la ayuda. Atendemos a clientes de Newark, Elizabeth, Harrison, Jersey City, Paterson, Passaic, Clifton, Union City y todo el condado de Essex.</p>
+        <ul>
+          <li>👩‍💼 <strong>Marilyn Paladinez</strong>, MAPA Business & Financial Services LLC</li>
+          <li>📍 <strong>Dirección:</strong> 20 Bloomfield Place, Newark, NJ 07104</li>
+          <li>📞 <strong>Teléfono:</strong> <a href="tel:+18626228339">(862) 622-8339</a></li>
+          <li>💬 <strong>WhatsApp:</strong> <a href="https://wa.me/18626228339?text=Hola%20Marilyn%2C%20quiero%20cotizar%20un%20seguro%20m%C3%A9dico." target="_blank" rel="noopener">Cotizar mi seguro médico por WhatsApp</a></li>
+        </ul>
+        <p><em>Fuente: NJ Department of Banking and Insurance, comunicado del 28 de octubre de 2026. MAPA Business no es una firma de abogados.</em></p>
+      `,
+      en: `
+        <p>If you are looking for <strong>affordable health insurance in New Jersey</strong>, you have until <strong>January 31, 2027</strong> to enroll in a plan through <strong>Get Covered New Jersey</strong>, the state's health insurance marketplace. After that date you can only enroll if you have a qualifying life event, such as getting married, having a baby or losing your job-based coverage.</p>
+
+        <h2>What changed for 2027</h2>
+        <ul>
+          <li>The extra federal help with premiums was not extended, so many plans went up in price.</li>
+          <li>New Jersey keeps its own help (<strong>New Jersey Health Plan Savings</strong>) for households with incomes up to 600% of the Federal Poverty Level.</li>
+          <li>Starting January 1, 2027, non-citizens must have a qualifying immigration status to receive financial help. According to the New Jersey Department of Banking and Insurance, lawful permanent residents (green card holders), Cuban and Haitian entrants and Compact of Free Association migrants still qualify.</li>
+        </ul>
+
+        <h2>If you do not qualify for help</h2>
+        <p>You can buy a marketplace plan at full price or a private plan. Community health centers also charge based on income. Compare three things: the <strong>monthly premium</strong>, the <strong>deductible</strong> and which <strong>nearby doctors and hospitals</strong> accept the plan.</p>
+
+        <h2>How to pay less for health insurance</h2>
+        <ol>
+          <li><strong>Estimate your yearly income carefully.</strong> Your financial help depends on it, and your tax return is the starting point.</li>
+          <li><strong>Pick the right metal level.</strong> A high-deductible Bronze plan if you rarely see a doctor, a Silver plan if you go often.</li>
+          <li><strong>Check your children.</strong> They may qualify for NJ FamilyCare even if you do not.</li>
+          <li><strong>Do not miss the deadline.</strong> Enroll before January 31, 2027.</li>
+        </ol>
+
+        <h2>Frequently asked questions</h2>
+        <h3>When is the deadline to enroll in New Jersey health insurance for 2027?</h3>
+        <p>Get Covered New Jersey open enrollment runs from November 1, 2026 to January 31, 2027. After that you need a qualifying life event.</p>
+        <h3>Why did my health insurance go up in 2027?</h3>
+        <p>Because the extra federal premium help was not extended. New Jersey still offers its own help for households with incomes up to 600% of the Federal Poverty Level.</p>
+        <h3>What does my tax return have to do with my health insurance?</h3>
+        <p>Financial help is based on your yearly income. If you estimate it wrong, you may get less help than you should or have to pay some back when you file.</p>
+
+        <h2>We help you compare plans</h2>
+        <p>At MAPA Business we help you compare <a href="/en/services/seguros-de-salud/">health insurance plans in New Jersey</a> in English or Spanish, and we can also prepare your <a href="/en/services/taxes/">taxes in Newark</a>, which you need to estimate your financial help. We serve Newark, Elizabeth, Harrison, Jersey City, Paterson, Passaic, Clifton, Union City and all of Essex County.</p>
+        <ul>
+          <li>👩‍💼 <strong>Marilyn Paladinez</strong>, MAPA Business & Financial Services LLC</li>
+          <li>📍 <strong>Address:</strong> 20 Bloomfield Place, Newark, NJ 07104</li>
+          <li>📞 <strong>Phone:</strong> <a href="tel:+18626228339">(862) 622-8339</a></li>
+          <li>💬 <strong>WhatsApp:</strong> <a href="https://wa.me/18626228339?text=Hi%20Marilyn%2C%20I%20would%20like%20a%20health%20insurance%20quote." target="_blank" rel="noopener">Get a health insurance quote on WhatsApp</a></li>
+        </ul>
+        <p><em>Source: NJ Department of Banking and Insurance, press release of October 28, 2026. MAPA Business is not a law firm.</em></p>
+      `
+    }
+  },
+  {
     slug: "por-que-descuentan-impuestos-de-tu-cheque-new-jersey",
     title: {
       es: "¿Por qué te descuentan dinero de tu cheque? Lo que casi nadie te explica sobre tu pago en EE. UU.",
@@ -146,7 +250,7 @@ export const posts: Post[] = [
       en: "Taxes & ITIN"
     },
     categoryKey: "itin",
-    image: "/images/blog/mujer-preocupada-correo-sin-abrir-impuestos-irs-new-jersey.webp",
+    image: "/images/blog/carta-del-irs-impuestos-newark-nj.webp",
     readingTime: "6 min",
     tip: {
       es: "Si te deben un reembolso, no hay multa por presentar tarde, pero el plazo para reclamarlo es limitado. Por eso conviene empezar por el año más reciente y no esperar más.",
@@ -234,7 +338,7 @@ export const posts: Post[] = [
       en: "Taxes & ITIN"
     },
     categoryKey: "itin",
-    image: "/images/blog/comparar-opciones-declarar-impuestos-new-jersey.webp",
+    image: "/images/blog/comparar-opciones-declarar-impuestos-newark-nj.webp",
     readingTime: "6 min",
     tip: {
       es: "No existe una opción mejor para todos. Un caso simple con un solo W-2 es muy distinto de uno con trabajo por cuenta propia, ITIN o varios años pendientes.",
@@ -538,7 +642,7 @@ export const posts: Post[] = [
       en: "ITIN & Taxes"
     },
     categoryKey: "itin",
-    image: "/images/blog/itin-new-jersey-solicitud-renovacion.webp",
+    image: "/images/blog/itin-newark-nj-solicitud-renovacion.webp",
     readingTime: "8 min",
     tip: {
       es: "Un ITIN que no se use en una declaración federal de impuestos durante 3 años tributarios consecutivos expira el 31 de diciembre. Si planeas hacer taxes y tu número venció, renuévalo con anticipación para evitar retrasos en tus reembolsos.",
@@ -845,7 +949,7 @@ export const posts: Post[] = [
       en: "Immigration & Family"
     },
     categoryKey: "immigration",
-    image: "/images/blog/estatus-juvenil-sijs-new-jersey.webp",
+    image: "/images/blog/estatus-juvenil-sijs-newark-nj.webp",
     readingTime: "6 min",
     tip: {
       es: "Si el joven tiene 17, 18, 19 o 20 años, la División de Familia de la Corte de New Jersey puede evaluar el caso antes de cumplir los 21. No esperes a tener 20 años y 11 meses para buscar información.",
@@ -1573,7 +1677,7 @@ export const posts: Post[] = [
       en: "Business & LLC"
     },
     categoryKey: "llc",
-    image: "/images/blog/abrir-llc-new-jersey-sin-seguro-social.webp",
+    image: "/images/blog/abrir-llc-newark-nj-sin-seguro-social.webp",
     readingTime: "6 min",
     tip: {
       es: "Mantén tus finanzas 100% separadas. Nada rompe más rápido la protección de responsabilidad limitada de tu LLC que mezclar los gastos del negocio con tus cuentas personales. Paga todo lo de tu empresa desde su cuenta bancaria comercial.",
@@ -1667,7 +1771,7 @@ export const posts: Post[] = [
       en: "Transit Procedures"
     },
     categoryKey: "transit",
-    image: "/images/blog/licencia-de-conducir-new-jersey-inmigrantes.webp",
+    image: "/images/blog/licencia-de-conducir-newark-nj-inmigrantes.webp",
     readingTime: "4 min",
     tip: {
       es: "Las traducciones de tus documentos de identidad deben estar certificadas oficialmente. Si presentas actas de nacimiento o licencias extranjeras sin una traducción jurada válida al inglés, la MVC de New Jersey rechazará tu solicitud de inmediato.",
@@ -1765,7 +1869,7 @@ export const posts: Post[] = [
       en: "Taxes & ITIN"
     },
     categoryKey: "itin",
-    image: "/images/blog/taxes-sin-seguro-social-itin-new-jersey.webp",
+    image: "/images/blog/taxes-sin-seguro-social-itin-newark-nj.webp",
     readingTime: "6 min",
     tip: {
       es: "Declarar impuestos es una obligación para muchas personas, sin importar su estatus migratorio ni si tienen Seguro Social. La ley protege la información fiscal, pero ha habido disputas judiciales sobre su uso por parte de inmigración. Si tu situación te preocupa, consulta antes con un abogado de inmigración.",
@@ -1877,7 +1981,7 @@ export const posts: Post[] = [
       en: "Taxes & IRS"
     },
     categoryKey: "taxes",
-    image: "/images/blog/taxes-2027-new-jersey-guia.webp",
+    image: "/images/blog/taxes-2027-newark-nj-guia.webp",
     readingTime: "6 min",
     tip: {
       es: "Si trabajas por cuenta propia (1099, Uber, Construcción, Limpieza, etc.) o recibes ingresos en efectivo, debes declarar impuestos. Cumplir a tiempo con el IRS antes del 15 de abril de 2027 no solo evita multas e intereses, sino que construye un historial financiero y moral impecable en New Jersey.",
