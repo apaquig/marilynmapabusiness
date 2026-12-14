@@ -250,7 +250,7 @@ export const posts: Post[] = [
       en: "Taxes & ITIN"
     },
     categoryKey: "itin",
-    image: "/images/blog/mujer-preocupada-correo-sin-abrir-impuestos-irs-new-jersey.webp",
+    image: "/images/blog/carta-del-irs-impuestos-newark-nj.webp",
     readingTime: "6 min",
     tip: {
       es: "Si te deben un reembolso, no hay multa por presentar tarde, pero el plazo para reclamarlo es limitado. Por eso conviene empezar por el año más reciente y no esperar más.",
@@ -338,7 +338,7 @@ export const posts: Post[] = [
       en: "Taxes & ITIN"
     },
     categoryKey: "itin",
-    image: "/images/blog/comparar-opciones-declarar-impuestos-new-jersey.webp",
+    image: "/images/blog/comparar-opciones-declarar-impuestos-newark-nj.webp",
     readingTime: "6 min",
     tip: {
       es: "No existe una opción mejor para todos. Un caso simple con un solo W-2 es muy distinto de uno con trabajo por cuenta propia, ITIN o varios años pendientes.",
@@ -642,7 +642,7 @@ export const posts: Post[] = [
       en: "ITIN & Taxes"
     },
     categoryKey: "itin",
-    image: "/images/blog/itin-new-jersey-solicitud-renovacion.webp",
+    image: "/images/blog/itin-newark-nj-solicitud-renovacion.webp",
     readingTime: "8 min",
     tip: {
       es: "Un ITIN que no se use en una declaración federal de impuestos durante 3 años tributarios consecutivos expira el 31 de diciembre. Si planeas hacer taxes y tu número venció, renuévalo con anticipación para evitar retrasos en tus reembolsos.",
@@ -949,7 +949,7 @@ export const posts: Post[] = [
       en: "Immigration & Family"
     },
     categoryKey: "immigration",
-    image: "/images/blog/estatus-juvenil-sijs-new-jersey.webp",
+    image: "/images/blog/estatus-juvenil-sijs-newark-nj.webp",
     readingTime: "6 min",
     tip: {
       es: "Si el joven tiene 17, 18, 19 o 20 años, la División de Familia de la Corte de New Jersey puede evaluar el caso antes de cumplir los 21. No esperes a tener 20 años y 11 meses para buscar información.",
@@ -1677,7 +1677,7 @@ export const posts: Post[] = [
       en: "Business & LLC"
     },
     categoryKey: "llc",
-    image: "/images/blog/abrir-llc-new-jersey-sin-seguro-social.webp",
+    image: "/images/blog/abrir-llc-newark-nj-sin-seguro-social.webp",
     readingTime: "6 min",
     tip: {
       es: "Mantén tus finanzas 100% separadas. Nada rompe más rápido la protección de responsabilidad limitada de tu LLC que mezclar los gastos del negocio con tus cuentas personales. Paga todo lo de tu empresa desde su cuenta bancaria comercial.",
@@ -1771,7 +1771,7 @@ export const posts: Post[] = [
       en: "Transit Procedures"
     },
     categoryKey: "transit",
-    image: "/images/blog/licencia-de-conducir-new-jersey-inmigrantes.webp",
+    image: "/images/blog/licencia-de-conducir-newark-nj-inmigrantes.webp",
     readingTime: "4 min",
     tip: {
       es: "Las traducciones de tus documentos de identidad deben estar certificadas oficialmente. Si presentas actas de nacimiento o licencias extranjeras sin una traducción jurada válida al inglés, la MVC de New Jersey rechazará tu solicitud de inmediato.",
@@ -1869,7 +1869,7 @@ export const posts: Post[] = [
       en: "Taxes & ITIN"
     },
     categoryKey: "itin",
-    image: "/images/blog/taxes-sin-seguro-social-itin-new-jersey.webp",
+    image: "/images/blog/taxes-sin-seguro-social-itin-newark-nj.webp",
     readingTime: "6 min",
     tip: {
       es: "Declarar impuestos es una obligación para muchas personas, sin importar su estatus migratorio ni si tienen Seguro Social. La ley protege la información fiscal, pero ha habido disputas judiciales sobre su uso por parte de inmigración. Si tu situación te preocupa, consulta antes con un abogado de inmigración.",
@@ -1981,7 +1981,7 @@ export const posts: Post[] = [
       en: "Taxes & IRS"
     },
     categoryKey: "taxes",
-    image: "/images/blog/taxes-2027-new-jersey-guia.webp",
+    image: "/images/blog/taxes-2027-newark-nj-guia.webp",
     readingTime: "6 min",
     tip: {
       es: "Si trabajas por cuenta propia (1099, Uber, Construcción, Limpieza, etc.) o recibes ingresos en efectivo, debes declarar impuestos. Cumplir a tiempo con el IRS antes del 15 de abril de 2027 no solo evita multas e intereses, sino que construye un historial financiero y moral impecable en New Jersey.",
