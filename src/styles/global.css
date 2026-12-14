@@ -3861,6 +3861,12 @@
 .article-body a:hover { color: var(--dark-red); }
 .article-body strong { color: #0f0f0f; }
 .article-body blockquote { border-left: 3px solid var(--red); padding-left: 20px; margin: 24px 0; color: #555555; font-style: italic; }
+.article-body img { display: block; width: 100%; height: auto; margin: 24px 0; border-radius: 8px; border: 1px solid #e5e5e5; }
+.quick-answer { background: #121212; color: #fff; border-left: 6px solid var(--red); border-radius: 12px; padding: 22px 26px; margin: 0 0 32px; }
+.quick-answer-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.85rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
+.quick-answer p { color: #fff; font-size: 1.05rem; line-height: 1.7; margin: 0; }
+.article-faq .faq-item { border-bottom: 1px solid #eeeeee; padding-bottom: 6px; }
+.article-sources li { font-size: 0.95rem; }
 .tip-box { background: #fff5f5; border: 1px solid rgba(204,0,0,0.25); border-radius: 12px; padding: 24px 28px; margin: 40px 0; }
 .tip-box-title { display: flex; align-items: center; gap: 10px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.88rem; color: var(--red); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px; }
 .tip-box-content p { color: #333333; font-size: 0.98rem; line-height: 1.7; margin: 0; }

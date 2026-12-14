@@ -122,7 +122,7 @@ const sortedPosts = [...posts].sort((a, b) => new Date(b.date).getTime() - new D
         return (
           <a href={`${blogPostLinkPrefix}${post.slug}/`} class="blog-card" data-category={post.categoryKey} data-title={postTitle.toLowerCase()} data-excerpt={postExcerpt.toLowerCase()}>
             <div class="card-image-wrap">
-              <img class="card-image" src={post.image} alt={postTitle} loading="lazy" />
+              <img class="card-image" src={post.image} alt={post.imageAlt ? post.imageAlt[lang] : postTitle} loading="lazy" />
               <span class="card-badge">{postCategory}</span>
             </div>
             <div class="card-content">

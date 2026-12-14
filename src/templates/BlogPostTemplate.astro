@@ -2,6 +2,7 @@
 // src/templates/BlogPostTemplate.astro
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { posts, type Post } from '../data/posts';
+import { postAnswers } from '../data/postAnswers';
 import esDict from '../../public/locales/es.json';
 import enDict from '../../public/locales/en.json';
 
@@ -37,6 +38,10 @@ const postExcerpt = lang === 'es' ? post.excerpt.es : post.excerpt.en;
 const postCategory = lang === 'es' ? post.category.es : post.category.en;
 const postContent = lang === 'es' ? post.content.es : post.content.en;
 const postTip = post.tip ? (lang === 'es' ? post.tip.es : post.tip.en) : null;
+const answers = postAnswers[post.slug];
+const quickAnswer = answers ? answers.summary[lang] : null;
+const faqItems = answers ? answers.faq[lang] : [];
+const sources = answers?.sources ?? [];
 
 // Filter related posts (exclude current, newest first)
 const sortedPosts = [...posts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
@@ -74,16 +79,49 @@ const schema = {
       "author": {
         "@type": "Person",
         "name": post.author,
-        "jobTitle": lang === 'es' ? "Estratega Financiera para Inmigrantes" : "Financial Strategist for Immigrants",
-        "url": lang === 'es' ? `${WEBSITE}/marilyn-paladinez/` : `${WEBSITE}/en/marilyn-paladinez/`
+        "jobTitle": lang === 'es' ? "Agente Certificador (CAA) del IRS y Notaria Pública de New Jersey" : "IRS Certifying Acceptance Agent (CAA) and New Jersey Notary Public",
+        "url": lang === 'es' ? `${WEBSITE}/marilyn-paladinez/` : `${WEBSITE}/en/marilyn-paladinez/`,
+        "knowsAbout": ["Taxes", "ITIN", "IRS", "New Jersey taxes"],
+        "worksFor": { "@id": `${WEBSITE}/#localbusiness` }
       },
+      "inLanguage": lang === 'es' ? "es" : "en",
+      "mainEntityOfPage": { "@id": `${canonical}#webpage` },
+      ...(sources.length ? { "citation": sources.map((src) => src.url) } : {}),
       "publisher": {
         "@type": "Organization",
         "name": "MAPA Business & Financial Services LLC",
         "url": WEBSITE,
         "logo": `${WEBSITE}/mapa-business-newark-nj-logo.png`
       }
-    }
+    },
+    {
+      "@type": ["LocalBusiness", "AccountingService"],
+      "@id": `${WEBSITE}/#localbusiness`,
+      "name": "MAPA Business & Financial Services LLC",
+      "url": WEBSITE,
+      "telephone": "+1-862-622-8339",
+      "image": `${WEBSITE}/mapa-business-newark-nj-logo.png`,
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "20 Bloomfield Pl",
+        "addressLocality": "Newark",
+        "addressRegion": "NJ",
+        "postalCode": "07104",
+        "addressCountry": "US"
+      },
+      "founder": { "@type": "Person", "name": "Marilyn Paladinez" },
+      "areaServed": ["Newark", "Elizabeth", "Harrison", "Kearny", "Jersey City", "Paterson", "Essex County"]
+    },
+    ...(faqItems.length ? [{
+      "@type": "FAQPage",
+      "@id": `${canonical}#faq`,
+      "inLanguage": lang === 'es' ? "es" : "en",
+      "mainEntity": faqItems.map((item) => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": { "@type": "Answer", "text": item.a }
+      }))
+    }] : [])
   ]
 };
 
@@ -138,11 +176,39 @@ const blogPostLinkPrefix = lang === 'es' ? '/blog/' : '/en/blog/';
     </header>
 
     <div class="article-image-wrap">
-      <img class="article-image" src={post.image} alt={postTitle} />
+      <img class="article-image" src={post.image} alt={post.imageAlt ? post.imageAlt[lang] : postTitle} />
     </div>
+
+    {quickAnswer && (
+      <div class="quick-answer">
+        <div class="quick-answer-title">{lang === 'es' ? 'Respuesta rápida' : 'Quick answer'}</div>
+        <p>{quickAnswer}</p>
+      </div>
+    )}
 
     <!-- Pre-rendered body content based on language -->
     <div class="article-body" set:html={postContent} />
+
+    {faqItems.length > 0 && (
+      <section class="article-body article-faq">
+        <h2>{lang === 'es' ? 'Preguntas frecuentes' : 'Frequently asked questions'}</h2>
+        {faqItems.map((item) => (
+          <div class="faq-item">
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </div>
+        ))}
+      </section>
+    )}
+
+    {sources.length > 0 && (
+      <div class="article-body article-sources">
+        <h2>{lang === 'es' ? 'Fuentes oficiales' : 'Official sources'}</h2>
+        <ul>
+          {sources.map((src) => <li><a href={src.url} target="_blank" rel="noopener">{src.name}</a></li>)}
+        </ul>
+      </div>
+    )}
 
     <!-- Legal Disclaimer -->
     <div class="blog-disclaimer">
@@ -195,8 +261,8 @@ const blogPostLinkPrefix = lang === 'es' ? '/blog/' : '/en/blog/';
         <div class="author-name">{post.author}</div>
         <p class="author-desc-es">
           {lang === 'es'
-            ? 'Escrito y revisado por Marilyn Paladinez, fundadora de MAPA Business & Financial Services LLC. Marilyn es estratega financiera y especialista en taxes e ITIN.'
-            : 'Written and reviewed by Marilyn Paladinez, founder of MAPA Business & Financial Services LLC. Marilyn is a financial strategist and specialist in taxes and ITIN.'}
+            ? 'Escrito y revisado por Marilyn Paladinez, fundadora de MAPA Business & Financial Services LLC. Marilyn es Agente Certificador (CAA) del IRS, Notaria Pública de New Jersey y especialista en taxes e ITIN.'
+            : 'Written and reviewed by Marilyn Paladinez, founder of MAPA Business & Financial Services LLC. Marilyn is an IRS Certifying Acceptance Agent (CAA), a New Jersey Notary Public and a specialist in taxes and ITIN.'}
         </p>
       </div>
     </div>
