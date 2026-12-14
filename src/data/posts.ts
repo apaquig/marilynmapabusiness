@@ -19,6 +19,10 @@ export interface Post {
   };
   categoryKey: string;
   image: string;
+  imageAlt?: {
+    es: string;
+    en: string;
+  };
   readingTime: string;
   tip?: {
     es: string;
@@ -31,6 +35,554 @@ export interface Post {
 }
 
 export const posts: Post[] = [
+  {
+    slug: "cuanto-tengo-que-ganar-para-declarar-taxes-2027-newark-nj",
+    title: {
+      es: "¿Cuánto tienes que ganar para declarar taxes en 2027? Límites del IRS y cuándo te conviene declarar",
+      en: "How Much Do You Have to Earn to File Taxes in 2027? IRS Limits and When Filing Pays Off"
+    },
+    excerpt: {
+      es: "Límites de ingreso del IRS para el año fiscal 2026, la regla de los $400 para quien trabaja por su cuenta y por qué te conviene declarar aunque ganes poco. Ayuda en español en Newark, NJ.",
+      en: "IRS income limits for tax year 2026, the $400 rule for the self-employed, and why filing pays off even if you earned little. Spanish-speaking help in Newark, NJ."
+    },
+    date: "2026-12-14",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & Taxes",
+      en: "Taxes & IRS"
+    },
+    categoryKey: "taxes",
+    image: "/images/blog/cuanto-tengo-que-ganar-para-declarar-taxes-2027-newark-nj.webp",
+    imageAlt: {
+      es: "Marilyn Paladinez, preparadora de taxes en Newark NJ, explica cuánto hay que ganar para declarar taxes en 2027",
+      en: "Marilyn Paladinez, tax preparer in Newark NJ, explains how much you must earn to file taxes in 2027"
+    },
+    readingTime: "5 min",
+    tip: {
+      es: "Si te retuvieron impuestos de tu cheque (casilla 2 del W-2), declara aunque no estés obligado: es la única forma de recuperar ese dinero.",
+      en: "If federal tax was withheld from your paycheck (W-2 box 2), file even if you are not required to: it is the only way to get that money back."
+    },
+    content: {
+      es: `
+        <p>Cada enero en nuestra oficina de Newark escuchamos la misma pregunta: <strong>"Gané poquito este año, ¿tengo que declarar?"</strong>. La respuesta depende de cuánto ganaste, tu estado civil y tu edad. Y hay un dato que casi nadie sabe: aunque no estés obligado, declarar puede devolverte dinero.</p>
+
+        <h2>¿Cuándo hay que declarar los taxes del año 2026?</h2>
+        <p>La declaración del año fiscal 2026 se presenta en 2027. La fecha límite es el <strong>jueves 15 de abril de 2027</strong>. Puedes pedir una extensión de 6 meses con el Form 4868, pero la extensión es para presentar, no para pagar: si debes, los intereses corren desde el 15 de abril.</p>
+
+        <h2>¿Cuánto tienes que ganar para estar obligado a declarar?</h2>
+        <p>Si tu ingreso bruto de 2026 llega a la cantidad de la tabla, estás obligado a declarar al IRS:</p>
+        <img src="/images/blog/limites-para-declarar-taxes-2026-newark-nj.webp" alt="Tabla del IRS 2026: cuánto tienes que ganar para estar obligado a declarar taxes, según estado civil y edad" loading="lazy" />
+        <ul>
+          <li><strong>Soltero:</strong> $16,100 (menor de 65) o $18,150 (65 o más).</li>
+          <li><strong>Cabeza de familia:</strong> $24,150 (menor de 65) o $26,200 (65 o más).</li>
+          <li><strong>Casados declarando juntos:</strong> $32,200 (ambos menores de 65), $33,850 (uno de 65 o más) o $35,500 (ambos de 65 o más).</li>
+          <li><strong>Casados declarando por separado:</strong> $5, a cualquier edad.</li>
+        </ul>
+        <p><strong>Ojo si trabajas por tu cuenta:</strong> si trabajas en construcción, limpieza, Uber, DoorDash o ventas y ganaste <strong>$400 o más netos</strong>, tienes que declarar aunque no llegues a la tabla. Es por el impuesto de self-employment.</p>
+        <p><strong>En New Jersey</strong> el estado tiene sus propios límites, más bajos que los federales. Por eso hay personas que no deben declarar al IRS pero sí al estado.</p>
+
+        <h2>Declara aunque no estés obligado si…</h2>
+        <ul>
+          <li>Te retuvieron impuestos federales de tu cheque. Si no declaras, ese dinero se queda con el gobierno.</li>
+          <li>Calificas para el Crédito por Ingreso del Trabajo (EITC), que en 2026 llega hasta <strong>$8,231</strong> con tres hijos o más.</li>
+          <li>Calificas para la parte reembolsable del crédito por hijos (hasta $1,700 por hijo).</li>
+          <li>Tuviste seguro médico del Marketplace (Form 1095-A).</li>
+        </ul>
+
+        <h2>Casos tipo</h2>
+        <h3>Rosa, limpieza de casas, cobra $14,000 en efectivo</h3>
+        <p>Rosa cree que no debe declarar porque está debajo de $16,100. Pero como trabaja por su cuenta y ganó más de $400 netos, <strong>sí está obligada</strong>.</p>
+        <h3>Kevin, 19 años, trabajó en verano y ganó $6,500 con W-2</h3>
+        <p>Sus papás lo reclaman como dependiente. No está obligado a declarar, pero le retuvieron $380 de impuesto federal. <strong>Le conviene declarar</strong> para recuperarlos.</p>
+        <h3>María y José, casados, él con ITIN y ella con Seguro Social</h3>
+        <p>Pueden declarar juntos. Ganaron $45,000 entre los dos, así que están obligados.</p>
+
+        <h2>Preguntas frecuentes</h2>
+        <h3>¿El dinero que recibo en efectivo cuenta?</h3>
+        <p>Sí. Todo ingreso cuenta, aunque no recibas W-2 ni 1099.</p>
+        <h3>¿La manutención de mis hijos cuenta como ingreso?</h3>
+        <p>No. La manutención no se suma para saber si debes declarar. Lee <a href="/blog/manutencion-child-support-taxes-newark-nj/">la manutención y tus taxes</a>.</p>
+        <p>Para ver qué documentos traer y quién más debe declarar, lee nuestra <a href="/blog/taxes-estados-unidos-2027-quien-debe-presentar-impuestos-y-cuando/">guía de taxes 2027</a>.</p>
+
+        <h2>¿No sabes si te toca? Te ayudamos en español</h2>
+        <p>Marilyn Paladinez y el equipo de MAPA Business & Financial Services LLC revisan tu caso. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Atendemos a familias de Newark, Elizabeth, Harrison, Kearny, Jersey City y todo Essex County.</p>
+        <p><em>Fuente: IRS, Instrucciones del Form 1040 de 2026 (Tabla A), Publicación 501 y ajustes por inflación del año fiscal 2026. Este artículo es informativo y no constituye asesoría fiscal personalizada.</em></p>
+`,
+      en: `
+        <p>Every January our Newark office hears the same question: <strong>"I earned very little this year, do I have to file?"</strong>. The answer depends on how much you earned, your filing status and your age. And almost nobody knows this: even if you are not required to file, filing can put money back in your pocket.</p>
+
+        <h2>When are 2026 taxes due?</h2>
+        <p>The tax year 2026 return is filed in 2027. The deadline is <strong>Thursday, April 15, 2027</strong>. You can request a 6-month extension with Form 4868, but it extends the time to file, not to pay: if you owe, interest runs from April 15.</p>
+
+        <h2>How much do you have to earn to be required to file?</h2>
+        <p>If your 2026 gross income reaches the amount below, you must file with the IRS:</p>
+        <img src="/images/blog/limites-para-declarar-taxes-2026-newark-nj.webp" alt="IRS 2026 table: how much you must earn to be required to file taxes, by filing status and age" loading="lazy" />
+        <ul>
+          <li><strong>Single:</strong> $16,100 (under 65) or $18,150 (65 or older).</li>
+          <li><strong>Head of household:</strong> $24,150 (under 65) or $26,200 (65 or older).</li>
+          <li><strong>Married filing jointly:</strong> $32,200 (both under 65), $33,850 (one 65 or older) or $35,500 (both 65 or older).</li>
+          <li><strong>Married filing separately:</strong> $5, at any age.</li>
+        </ul>
+        <p><strong>Self-employed?</strong> If you work in construction, cleaning, Uber, DoorDash or sales and earned <strong>$400 or more net</strong>, you must file even if you are below the table. That is because of self-employment tax.</p>
+        <p><strong>New Jersey</strong> has its own, lower filing limits. Some people do not have to file with the IRS but do have to file with the state.</p>
+
+        <h2>File even if you are not required to if…</h2>
+        <ul>
+          <li>Federal tax was withheld from your paycheck. If you do not file, the government keeps it.</li>
+          <li>You qualify for the Earned Income Tax Credit (EITC), up to <strong>$8,231</strong> in 2026 with three or more children.</li>
+          <li>You qualify for the refundable part of the child tax credit (up to $1,700 per child).</li>
+          <li>You had Marketplace health insurance (Form 1095-A).</li>
+        </ul>
+
+        <h2>Sample cases</h2>
+        <h3>Rosa, house cleaner, earns $14,000 in cash</h3>
+        <p>Rosa thinks she does not have to file because she is below $16,100. But she is self-employed and earned more than $400 net, so <strong>she must file</strong>.</p>
+        <h3>Kevin, 19, worked a summer job and earned $6,500 on a W-2</h3>
+        <p>His parents claim him as a dependent. He is not required to file, but $380 of federal tax was withheld. <strong>He should file</strong> to get it back.</p>
+        <h3>María and José, married, he has an ITIN and she has a Social Security number</h3>
+        <p>They can file jointly. Together they earned $45,000, so they must file.</p>
+
+        <h2>Frequently asked questions</h2>
+        <h3>Does cash income count?</h3>
+        <p>Yes. All income counts, even without a W-2 or 1099.</p>
+        <h3>Does child support count as income?</h3>
+        <p>No. Child support is not counted to decide whether you must file. Read <a href="/en/blog/manutencion-child-support-taxes-newark-nj/">child support and your taxes</a>.</p>
+        <p>For the documents to bring and who else must file, read our <a href="/en/blog/taxes-estados-unidos-2027-quien-debe-presentar-impuestos-y-cuando/">2027 tax guide</a>.</p>
+
+        <h2>Not sure if you have to file? We help in Spanish and English</h2>
+        <p>Marilyn Paladinez and the team at MAPA Business & Financial Services LLC will review your case. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Serving families in Newark, Elizabeth, Harrison, Kearny, Jersey City and all of Essex County.</p>
+        <p><em>Source: IRS, 2026 Form 1040 Instructions (Chart A), Publication 501 and tax year 2026 inflation adjustments. This article is for information only and is not personalized tax advice.</em></p>
+`
+    }
+  },
+  {
+    slug: "padres-separados-quien-reclama-hijo-taxes-newark-nj",
+    title: {
+      es: "Padres separados: ¿quién reclama al hijo en los taxes? Custodia, Form 8332 y qué pasa si los dos lo reclaman",
+      en: "Separated Parents: Who Claims the Child on Taxes? Custody, Form 8332 and What Happens If Both Claim"
+    },
+    excerpt: {
+      es: "Solo un padre puede reclamar al niño. Te explicamos la regla de las noches del IRS, el Form 8332, las reglas de desempate y qué pasa si los dos padres lo reclaman. Ayuda en español en Newark, NJ.",
+      en: "Only one parent can claim the child. We explain the IRS overnight rule, Form 8332, the tie-breaker rules and what happens if both parents claim. Help in Newark, NJ."
+    },
+    date: "2026-12-14",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & Taxes",
+      en: "Taxes & IRS"
+    },
+    categoryKey: "taxes",
+    image: "/images/blog/padres-separados-quien-reclama-hijo-taxes-newark-nj.webp",
+    imageAlt: {
+      es: "Marilyn Paladinez de MAPA Business en Newark NJ explica qué padre separado reclama al hijo en los taxes",
+      en: "Marilyn Paladinez of MAPA Business in Newark NJ explains which separated parent claims the child on taxes"
+    },
+    readingTime: "6 min",
+    tip: {
+      es: "Lleva un calendario de las noches que el niño duerme con cada padre y guárdalo. Es la prueba que pide el IRS si los dos lo reclaman.",
+      en: "Keep a calendar of the nights the child sleeps at each parent's home. It is the proof the IRS asks for if both parents claim."
+    },
+    content: {
+      es: `
+        <p>Es la pelea más común de cada temporada de taxes: los dos papás reclaman al mismo niño. Uno recibe una carta del IRS, el reembolso se congela y a veces hay que devolver dinero. La regla del IRS es más simple de lo que parece.</p>
+        <img src="/images/blog/padres-separados-quien-reclama-hijo-diagrama-newark-nj.webp" alt="Diagrama: qué padre separado reclama al hijo en los taxes según el IRS, regla de las noches y Form 8332" loading="lazy" />
+
+        <h2>Regla 1: solo un padre puede reclamar al niño</h2>
+        <p>Los beneficios por un mismo hijo no se reparten a la mitad. Si los dos lo reclaman, el IRS detiene el proceso hasta decidir quién tiene derecho.</p>
+
+        <h2>Regla 2: gana el padre con quien el niño durmió más noches</h2>
+        <p>Para el IRS, el <strong>padre con custodia</strong> es aquel con quien el niño vivió <strong>más noches durante el año</strong>. No importa quién paga más ni quién lo lleva a la escuela. Si las noches quedan exactamente iguales, gana el padre con el <strong>ingreso bruto ajustado (AGI) más alto</strong>.</p>
+
+        <h2>Regla 3: el padre con custodia puede ceder al hijo con el Form 8332</h2>
+        <p>El padre con custodia puede firmar el <strong>Form 8332</strong> para que el otro padre reclame al niño, por ejemplo en años alternos. Con ese formulario el otro padre puede pedir <strong>solo</strong> el crédito por hijos, el crédito adicional por hijos y el crédito por otros dependientes. <strong>No</strong> puede pedir:</p>
+        <ul>
+          <li>El Crédito por Ingreso del Trabajo (EITC).</li>
+          <li>El crédito por cuidado de niños.</li>
+          <li>El estado civil de cabeza de familia.</li>
+        </ul>
+        <p>Esos tres se quedan con el padre con quien vive el niño. Esta regla aplica si los padres están divorciados, separados legalmente o vivieron aparte los últimos 6 meses del año.</p>
+
+        <h2>¿Y si el juez dice otra cosa?</h2>
+        <p>Si el decreto de divorcio o custodia es de <strong>2009 en adelante</strong>, el IRS no lo acepta como permiso: el padre con custodia tiene que firmar el Form 8332 o un documento equivalente. Si no lo firma aunque el juez lo ordene, eso se reclama en la corte de familia, no ante el IRS.</p>
+
+        <h2>Reglas de desempate del IRS</h2>
+        <ol>
+          <li>Un padre gana sobre alguien que no es padre (por ejemplo, la abuela).</li>
+          <li>Si los dos padres lo reclaman y no declaran juntos, gana el que vivió más tiempo con el niño. Si fue igual, el de AGI más alto.</li>
+          <li>Si ningún padre puede reclamarlo, gana quien tenga el AGI más alto.</li>
+          <li>Si un padre puede reclamarlo pero no lo hace, otra persona solo puede hacerlo si su AGI es más alto que el de los padres.</li>
+        </ol>
+
+        <h2>¿Qué pasa si los dos reclaman al niño?</h2>
+        <p>La segunda declaración electrónica con el mismo número del niño se <strong>rechaza</strong>. El padre rechazado puede enviarla en papel y el IRS pide pruebas a los dos: récords de la escuela, del médico o un contrato de renta que muestre dónde vive el niño. Quien no tiene derecho devuelve el crédito, con intereses y a veces con multa.</p>
+
+        <h2>Casos tipo</h2>
+        <h3>El niño vive con la mamá de lunes a viernes</h3>
+        <p>Duerme unas 260 noches con ella. <strong>La mamá</strong> lo reclama y puede declarar como cabeza de familia con EITC. El papá solo podría reclamarlo con el Form 8332, y solo para el crédito por hijos.</p>
+        <h3>Custodia "50/50" en el papel</h3>
+        <p>El año tiene 365 noches, así que casi nunca hay empate: quien tenga al menos 183 noches es el padre con custodia. Cuenten las noches de verdad.</p>
+        <h3>El papá paga $600 al mes de manutención</h3>
+        <p>Pagar manutención <strong>no da derecho</strong> a reclamar al niño. Si la niña vive con la mamá más noches, la mamá la reclama, salvo que firme el Form 8332.</p>
+        <h3>Los papás nunca se casaron</h3>
+        <p>Aplican las mismas reglas: cuenta dónde duerme el niño.</p>
+
+        <h2>Te ayudamos a decidir quién lo reclama</h2>
+        <p>En MAPA Business & Financial Services LLC revisamos tu caso antes de declarar para evitar cartas del IRS y reembolsos congelados. Marilyn Paladinez te atiende en español. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Atendemos Newark, Elizabeth, Harrison, Jersey City, Paterson y Essex County.</p>
+        <p><em>Fuente: IRS, Publicación 501 y "Claiming a child as a dependent when parents are divorced, separated or live apart". Este artículo es informativo y no constituye asesoría fiscal ni legal personalizada.</em></p>
+`,
+      en: `
+        <p>It is the most common fight every tax season: both parents claim the same child. One gets an IRS letter, the refund is frozen and sometimes money has to be paid back. The IRS rule is simpler than it looks.</p>
+        <img src="/images/blog/padres-separados-quien-reclama-hijo-diagrama-newark-nj.webp" alt="Diagram: which separated parent claims the child on taxes under IRS rules, overnight rule and Form 8332" loading="lazy" />
+
+        <h2>Rule 1: only one parent can claim the child</h2>
+        <p>The tax benefits for one child cannot be split in half. If both parents claim, the IRS holds processing until it decides who is entitled.</p>
+
+        <h2>Rule 2: the parent with more overnights wins</h2>
+        <p>For the IRS, the <strong>custodial parent</strong> is the one the child lived with for <strong>more nights during the year</strong>. It does not matter who pays more or who drives the child to school. If the nights are exactly equal, the parent with the <strong>higher adjusted gross income (AGI)</strong> is the custodial parent.</p>
+
+        <h2>Rule 3: the custodial parent can release the claim with Form 8332</h2>
+        <p>The custodial parent can sign <strong>Form 8332</strong> so the other parent can claim the child, for example in alternating years. With it the other parent can claim <strong>only</strong> the child tax credit, the additional child tax credit and the credit for other dependents. They <strong>cannot</strong> claim:</p>
+        <ul>
+          <li>The Earned Income Tax Credit (EITC).</li>
+          <li>The child and dependent care credit.</li>
+          <li>Head of household filing status.</li>
+        </ul>
+        <p>Those three stay with the parent the child lives with. This rule applies if the parents are divorced, legally separated or lived apart for the last 6 months of the year.</p>
+
+        <h2>What if the court order says otherwise?</h2>
+        <p>If the divorce or custody decree is from <strong>2009 or later</strong>, the IRS does not accept it as a release: the custodial parent must sign Form 8332 or an equivalent statement. If they refuse even though the judge ordered it, that is enforced in family court, not with the IRS.</p>
+
+        <h2>IRS tie-breaker rules</h2>
+        <ol>
+          <li>A parent wins over a non-parent (for example, a grandmother).</li>
+          <li>If both parents claim and do not file jointly, the parent the child lived with longer wins. If equal, the higher AGI wins.</li>
+          <li>If no parent can claim the child, the person with the highest AGI wins.</li>
+          <li>If a parent can claim but does not, another person can claim only if their AGI is higher than either parent's.</li>
+        </ol>
+
+        <h2>What happens if both parents claim the child?</h2>
+        <p>The second e-filed return with the same child's number is <strong>rejected</strong>. The rejected parent can paper-file, and the IRS asks both for proof: school, medical or lease records showing where the child lives. The parent who is not entitled pays the credit back, with interest and sometimes a penalty.</p>
+
+        <h2>Sample cases</h2>
+        <h3>The child lives with mom Monday to Friday</h3>
+        <p>About 260 nights with her. <strong>Mom</strong> claims the child and can file as head of household with EITC. Dad could claim only with Form 8332, and only for the child tax credit.</p>
+        <h3>"50/50" custody on paper</h3>
+        <p>The year has 365 nights, so a true tie is rare: whoever has at least 183 nights is the custodial parent. Count the actual nights.</p>
+        <h3>Dad pays $600 a month in child support</h3>
+        <p>Paying child support <strong>does not give the right</strong> to claim the child. If she lives with mom more nights, mom claims her unless she signs Form 8332.</p>
+        <h3>The parents never married</h3>
+        <p>The same rules apply: what counts is where the child sleeps.</p>
+
+        <h2>We help you decide who claims</h2>
+        <p>At MAPA Business & Financial Services LLC we review your case before filing to avoid IRS letters and frozen refunds. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Serving Newark, Elizabeth, Harrison, Jersey City, Paterson and Essex County.</p>
+        <p><em>Source: IRS Publication 501 and "Claiming a child as a dependent when parents are divorced, separated or live apart". This article is for information only and is not personalized tax or legal advice.</em></p>
+`
+    }
+  },
+  {
+    slug: "manutencion-child-support-taxes-newark-nj",
+    title: {
+      es: "¿Se declara la manutención (child support) en los taxes? Lo que debes saber si la pagas o la recibes",
+      en: "Is Child Support Taxable? What to Know If You Pay or Receive It"
+    },
+    excerpt: {
+      es: "La manutención de los hijos no es ingreso para quien la recibe ni deducción para quien la paga. Errores comunes, alimony y qué pasa con tu reembolso si debes manutención. Newark, NJ.",
+      en: "Child support is not income for the recipient or a deduction for the payer. Common mistakes, alimony, and what happens to your refund if you owe support. Newark, NJ."
+    },
+    date: "2026-12-14",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & Taxes",
+      en: "Taxes & IRS"
+    },
+    categoryKey: "taxes",
+    image: "/images/blog/manutencion-child-support-taxes-newark-nj.webp",
+    imageAlt: {
+      es: "Marilyn Paladinez explica si la manutención o child support se declara en los taxes, MAPA Business Newark NJ",
+      en: "Marilyn Paladinez explains whether child support is reported on taxes, MAPA Business Newark NJ"
+    },
+    readingTime: "4 min",
+    tip: {
+      es: "Pagar manutención no te da derecho a reclamar al niño. Solo el Form 8332 firmado por el otro padre lo permite.",
+      en: "Paying child support does not give you the right to claim the child. Only Form 8332 signed by the other parent allows it."
+    },
+    content: {
+      es: `
+        <p>"Recibí $7,200 de manutención este año, ¿lo pongo en mis taxes?" y "Pago manutención cada mes, ¿me lo puedo descontar?". Las dos preguntas tienen la misma respuesta: <strong>no</strong>.</p>
+
+        <h2>Lo que dice el IRS sobre la manutención</h2>
+        <p>La manutención de los hijos <strong>no es ingreso</strong> para quien la recibe y <strong>no es deducible</strong> para quien la paga. Tampoco se suma al ingreso para saber si estás obligado a declarar.</p>
+
+        <h2>Manutención de hijos no es lo mismo que pensión al ex cónyuge (alimony)</h2>
+        <ul>
+          <li><strong>Manutención de hijos:</strong> no es ingreso y no se descuenta.</li>
+          <li><strong>Pensión al ex cónyuge, divorcio de 2019 en adelante:</strong> no es ingreso y no se descuenta.</li>
+          <li><strong>Pensión al ex cónyuge, divorcio de 2018 o antes:</strong> en general es ingreso para quien la recibe y se descuenta para quien la paga.</li>
+        </ul>
+
+        <h2>Pagar manutención no te da derecho a reclamar al niño</h2>
+        <p>Es el error más caro. Para el IRS cuenta <strong>con quién durmió el niño más noches</strong>, no quién paga. La única forma de que el padre que paga reclame al niño es que el otro padre firme el Form 8332. Lee <a href="/blog/padres-separados-quien-reclama-hijo-taxes-newark-nj/">padres separados: quién reclama al hijo</a>.</p>
+
+        <h2>¿Debes manutención atrasada? Te pueden quitar el reembolso</h2>
+        <p>Si tienes manutención atrasada registrada con el estado, el gobierno puede quedarse con tu reembolso federal para pagarla (Treasury Offset Program). Recibes un aviso con la cantidad y la agencia. Si estás casado y la deuda es solo de tu pareja, puedes pedir tu parte con el <strong>Form 8379 (Injured Spouse)</strong>.</p>
+
+        <h2>Casos tipo</h2>
+        <h3>Ana recibe $500 al mes y gana $30,000 con W-2</h3>
+        <p>Solo reporta los $30,000. Los $6,000 de manutención no se reportan. Como los niños viven con ella, los reclama como cabeza de familia.</p>
+        <h3>Luis paga $800 al mes</h3>
+        <p>No puede descontar los $9,600. Tampoco puede reclamar a su hijo salvo que la mamá le firme el Form 8332.</p>
+        <h3>Marta está casada con alguien que debe manutención de una relación anterior</h3>
+        <p>Su reembolso conjunto podría ir a pagar esa deuda. Marta puede presentar el Form 8379 para recuperar su parte.</p>
+
+        <h2>Te explicamos tu caso en español</h2>
+        <p>MAPA Business & Financial Services LLC, con Marilyn Paladinez. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Atendemos Newark, Elizabeth, Harrison, Union City y Essex County.</p>
+        <p><em>Fuente: IRS, "Alimony, child support, court awards, damages" y Publicación 504. Este artículo es informativo y no constituye asesoría fiscal ni legal personalizada.</em></p>
+`,
+      en: `
+        <p>"I received $7,200 in child support this year, do I report it?" and "I pay child support every month, can I deduct it?". Both questions have the same answer: <strong>no</strong>.</p>
+
+        <h2>What the IRS says about child support</h2>
+        <p>Child support is <strong>not income</strong> for the person who receives it and is <strong>not deductible</strong> for the person who pays it. It is not counted to decide whether you must file.</p>
+
+        <h2>Child support is not the same as alimony</h2>
+        <ul>
+          <li><strong>Child support:</strong> not income and not deductible.</li>
+          <li><strong>Alimony, divorce from 2019 or later:</strong> not income and not deductible.</li>
+          <li><strong>Alimony, divorce from 2018 or earlier:</strong> generally income to the recipient and deductible by the payer.</li>
+        </ul>
+
+        <h2>Paying child support does not give you the right to claim the child</h2>
+        <p>This is the costliest mistake. For the IRS, what counts is <strong>where the child slept more nights</strong>, not who pays. The paying parent can claim the child only if the other parent signs Form 8332. Read <a href="/en/blog/padres-separados-quien-reclama-hijo-taxes-newark-nj/">separated parents: who claims the child</a>.</p>
+
+        <h2>Behind on child support? Your refund can be taken</h2>
+        <p>If you owe past-due child support registered with the state, the government can keep your federal refund to pay it (Treasury Offset Program). You get a notice with the amount and the agency. If you are married and the debt belongs only to your spouse, you can request your share with <strong>Form 8379 (Injured Spouse)</strong>.</p>
+
+        <h2>Sample cases</h2>
+        <h3>Ana receives $500 a month and earns $30,000 on a W-2</h3>
+        <p>She reports only the $30,000. The $6,000 in child support is not reported. The children live with her, so she claims them as head of household.</p>
+        <h3>Luis pays $800 a month</h3>
+        <p>He cannot deduct the $9,600. He cannot claim his son either unless the mother signs Form 8332.</p>
+        <h3>Marta is married to someone who owes support from a prior relationship</h3>
+        <p>Their joint refund could go to that debt. Marta can file Form 8379 to recover her share.</p>
+
+        <h2>We explain your case in Spanish or English</h2>
+        <p>MAPA Business & Financial Services LLC, with Marilyn Paladinez. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Serving Newark, Elizabeth, Harrison, Union City and Essex County.</p>
+        <p><em>Source: IRS, "Alimony, child support, court awards, damages" and Publication 504. This article is for information only and is not personalized tax or legal advice.</em></p>
+`
+    }
+  },
+  {
+    slug: "reembolso-taxes-2027-cuando-llega-newark-nj",
+    title: {
+      es: "Reembolso de taxes 2027: quién lo pide, cuándo llega y cómo no perderlo",
+      en: "2027 Tax Refund: Who Claims It, When It Arrives and How Not to Lose It"
+    },
+    excerpt: {
+      es: "Si pides EITC o crédito por hijos, tu reembolso no sale antes de mediados de febrero. Quién tiene derecho al reembolso, cómo cobrar años atrasados y el reembolso de un familiar fallecido.",
+      en: "If you claim the EITC or child tax credit, your refund cannot be issued before mid-February. Who is entitled to the refund, how to claim past years and a deceased relative's refund."
+    },
+    date: "2026-12-14",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & Taxes",
+      en: "Taxes & IRS"
+    },
+    categoryKey: "taxes",
+    image: "/images/blog/reembolso-taxes-2027-cuando-llega-newark-nj.webp",
+    imageAlt: {
+      es: "Marilyn Paladinez de MAPA Business explica cuándo llega el reembolso de taxes 2027 en Newark NJ",
+      en: "Marilyn Paladinez of MAPA Business explains when the 2027 tax refund arrives, Newark NJ"
+    },
+    readingTime: "5 min",
+    tip: {
+      es: "Si no declaraste 2023 y te tocaba reembolso, tienes hasta el 15 de abril de 2027 para cobrarlo. Después se pierde.",
+      en: "If you did not file for 2023 and were owed a refund, you have until April 15, 2027 to claim it. After that it is lost."
+    },
+    content: {
+      es: `
+        <p>El reembolso es lo primero que pregunta todo el mundo. Pero vemos tres confusiones que cuestan dinero: quién tiene derecho, por qué tarda y qué pasa con los años que no se declararon.</p>
+
+        <h2>El reembolso es de quien presenta la declaración</h2>
+        <p>El reembolso sale de lo que <strong>te retuvieron</strong> de tu cheque más los <strong>créditos</strong> que te corresponden.</p>
+        <ul>
+          <li>Solo cobra el reembolso quien presenta su propia declaración.</li>
+          <li>Si declaran casados juntos, el reembolso es de los dos.</li>
+          <li>Los créditos por un hijo son solo del padre que tiene derecho a reclamarlo. Lee <a href="/blog/padres-separados-quien-reclama-hijo-taxes-newark-nj/">padres separados: quién reclama al hijo</a>.</li>
+        </ul>
+
+        <h2>¿Por qué mi reembolso no llega en enero? La ley PATH</h2>
+        <p>Si pides el <strong>Crédito por Ingreso del Trabajo (EITC)</strong> o el <strong>Crédito Tributario Adicional por Hijos (ACTC)</strong>, el IRS <strong>no puede enviar tu reembolso antes de mediados de febrero</strong>. Se retiene todo el reembolso, no solo la parte del crédito. Si declaras en línea, eliges depósito directo y no hay errores, normalmente llega a finales de febrero o principios de marzo.</p>
+        <p>Revisa tu reembolso en <a href="https://www.irs.gov/refunds" target="_blank" rel="noopener">Where's My Refund</a> o en la app IRS2Go.</p>
+
+        <h2>¿No declaraste años pasados? Tienes 3 años para cobrar</h2>
+        <p>Si no declaraste un año y te tocaba reembolso, tienes <strong>3 años</strong> desde la fecha límite para pedirlo. Para el año <strong>2023</strong>, el último día es el <strong>15 de abril de 2027</strong>. Lee también <a href="/blog/nunca-he-declarado-impuestos-que-hacer-new-jersey/">nunca he declarado impuestos: qué hacer</a>.</p>
+
+        <h2>¿Quién pide el reembolso de una persona que falleció?</h2>
+        <p>La declaración final la presenta el cónyuge o el representante nombrado. Si no hay representante nombrado por la corte, otro familiar puede pedir el reembolso con el <strong>Form 1310</strong>.</p>
+
+        <h2>Casos tipo</h2>
+        <h3>Sandra declara el 25 de enero con EITC y dos hijos</h3>
+        <p>Su reembolso no sale antes de mediados de febrero aunque haya declarado temprano.</p>
+        <h3>Raúl no declaró 2023, 2024 ni 2025</h3>
+        <p>Trabajó con W-2 y le retuvieron impuestos. Todavía puede cobrar los tres años si declara 2023 antes del 15 de abril de 2027.</p>
+        <h3>Pedro recibe un aviso: su reembolso pagó manutención atrasada</h3>
+        <p>Es el Treasury Offset Program. Debe llamar a la agencia que aparece en el aviso, no al IRS.</p>
+
+        <h2>Declara a tiempo y sin errores</h2>
+        <p>En MAPA Business & Financial Services LLC preparamos tu declaración en español, con depósito directo y revisión para evitar retrasos. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Atendemos Newark, Elizabeth, Harrison, Kearny y Essex County.</p>
+        <p><em>Fuente: IRS, "When to expect your refund if you claimed the EITC or ACTC" y Publicación 17. Este artículo es informativo y no constituye asesoría fiscal personalizada.</em></p>
+`,
+      en: `
+        <p>The refund is the first thing everyone asks about. But we see three misunderstandings that cost money: who is entitled to it, why it takes time and what happens to unfiled years.</p>
+
+        <h2>The refund belongs to whoever files the return</h2>
+        <p>The refund comes from what was <strong>withheld</strong> from your paychecks plus the <strong>credits</strong> you qualify for.</p>
+        <ul>
+          <li>Only the person who files their own return gets the refund.</li>
+          <li>If you file jointly, the refund belongs to both spouses.</li>
+          <li>Credits for a child go only to the parent entitled to claim that child. Read <a href="/en/blog/padres-separados-quien-reclama-hijo-taxes-newark-nj/">separated parents: who claims the child</a>.</li>
+        </ul>
+
+        <h2>Why doesn't my refund arrive in January? The PATH Act</h2>
+        <p>If you claim the <strong>Earned Income Tax Credit (EITC)</strong> or the <strong>Additional Child Tax Credit (ACTC)</strong>, the IRS <strong>cannot issue your refund before mid-February</strong>. The entire refund is held, not just the credit. If you e-file, choose direct deposit and there are no issues, it usually arrives in late February or early March.</p>
+        <p>Track it at <a href="https://www.irs.gov/refunds" target="_blank" rel="noopener">Where's My Refund</a> or the IRS2Go app.</p>
+
+        <h2>Didn't file past years? You have 3 years to claim</h2>
+        <p>If you did not file and were owed a refund, you have <strong>3 years</strong> from the due date to claim it. For tax year <strong>2023</strong>, the last day is <strong>April 15, 2027</strong>.</p>
+
+        <h2>Who claims a deceased person's refund?</h2>
+        <p>The final return is filed by the surviving spouse or the appointed representative. If there is no court-appointed representative, another relative can claim the refund with <strong>Form 1310</strong>.</p>
+
+        <h2>Sample cases</h2>
+        <h3>Sandra files on January 25 with EITC and two children</h3>
+        <p>Her refund cannot be issued before mid-February even though she filed early.</p>
+        <h3>Raúl did not file for 2023, 2024 or 2025</h3>
+        <p>He worked on a W-2 with tax withheld. He can still claim all three years if he files 2023 before April 15, 2027.</p>
+        <h3>Pedro gets a notice: his refund paid past-due child support</h3>
+        <p>That is the Treasury Offset Program. He must call the agency listed on the notice, not the IRS.</p>
+
+        <h2>File on time and without errors</h2>
+        <p>At MAPA Business & Financial Services LLC we prepare your return in Spanish or English, with direct deposit and a review to avoid delays. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Serving Newark, Elizabeth, Harrison, Kearny and Essex County.</p>
+        <p><em>Source: IRS, "When to expect your refund if you claimed the EITC or ACTC" and Publication 17. This article is for information only and is not personalized tax advice.</em></p>
+`
+    }
+  },
+  {
+    slug: "itin-dependientes-credito-hijos-2027-newark-nj",
+    title: {
+      es: "Familias con ITIN en 2027: crédito por hijos, crédito de $500 e ITIN para dependientes",
+      en: "ITIN Families in 2027: Child Tax Credit, the $500 Credit and ITINs for Dependents"
+    },
+    excerpt: {
+      es: "Con la nueva ley, el crédito por hijos de $2,200 exige Seguro Social. Qué créditos sí puede pedir una familia con ITIN y cuándo conviene sacar ITIN a tus dependientes, con un Agente CAA en Newark, NJ.",
+      en: "Under the new law, the $2,200 child tax credit requires a Social Security number. Which credits ITIN families can claim and when to get ITINs for dependents, with a CAA in Newark, NJ."
+    },
+    date: "2026-12-14",
+    author: "Marilyn Paladinez",
+    category: {
+      es: "Impuestos & ITIN",
+      en: "Taxes & ITIN"
+    },
+    categoryKey: "itin",
+    image: "/images/blog/itin-dependientes-credito-hijos-2027-newark-nj.webp",
+    imageAlt: {
+      es: "Marilyn Paladinez, Agente CAA del IRS en Newark NJ, explica el ITIN para dependientes y el crédito por hijos 2027",
+      en: "Marilyn Paladinez, IRS Certifying Acceptance Agent in Newark NJ, explains ITINs for dependents and the 2027 child tax credit"
+    },
+    readingTime: "6 min",
+    tip: {
+      es: "Si declaran casados juntos, basta con que uno de los dos tenga Seguro Social para pedir el crédito por hijos de $2,200, siempre que el niño tenga Seguro Social.",
+      en: "If you file jointly, only one spouse needs a Social Security number to claim the $2,200 child tax credit, as long as the child has one."
+    },
+    content: {
+      es: `
+        <p>La ley de impuestos de 2025 cambió las reglas del crédito por hijos. Para muchas familias de Newark donde uno o los dos padres tienen ITIN, esto cambia el reembolso. Esto aplica en la declaración del año 2026 que se presenta en 2027.</p>
+
+        <h2>Crédito tributario por hijos 2026: hasta $2,200 por niño</h2>
+        <ul>
+          <li>Hasta <strong>$2,200 por cada hijo menor de 17 años</strong>; hasta <strong>$1,700</strong> puede ser reembolsable.</li>
+          <li>El <strong>niño</strong> necesita un número de Seguro Social válido para trabajar, emitido antes de la fecha límite de la declaración.</li>
+          <li>El <strong>padre que declara</strong> también necesita Seguro Social. Si declaran <strong>casados juntos</strong>, basta con que <strong>uno de los dos</strong> lo tenga.</li>
+        </ul>
+
+        <h2>¿Dependiente con ITIN? El crédito de $500</h2>
+        <p>Un dependiente con ITIN no da derecho al crédito de $2,200, pero puede dar derecho al <strong>crédito por otros dependientes de $500</strong>. No es reembolsable: solo baja el impuesto que debes. El dependiente debe ser residente de Estados Unidos. Familiares que viven en México o Canadá no califican para este crédito.</p>
+
+        <h2>¿Cuándo se puede sacar ITIN a un dependiente?</h2>
+        <p>El IRS solo da ITIN a un dependiente si te da derecho a un beneficio, como el crédito por otros dependientes, el crédito por cuidado de niños o cabeza de familia. Pruebas de residencia más comunes:</p>
+        <ul>
+          <li><strong>Menor de 6 años:</strong> récord médico o escolar de EE. UU., más pasaporte o acta de nacimiento.</li>
+          <li><strong>De 6 a 17 años:</strong> récord escolar de EE. UU., ID estatal o visa.</li>
+          <li><strong>18 años o más:</strong> contrato de renta, factura de servicios, estado de cuenta bancario o ID.</li>
+          <li><strong>Pasaporte con sello de entrada a EE. UU.:</strong> basta solo.</li>
+        </ul>
+        <p>Como <strong>Agente Certificador (CAA) del IRS</strong>, en MAPA Business verificamos los documentos en la oficina, así no tienes que enviar tu pasaporte por correo. Lee también nuestra <a href="/blog/itin-new-jersey-guia-solicitud-renovacion/">guía de ITIN en New Jersey</a>.</p>
+
+        <h2>Créditos que una familia con ITIN no puede pedir</h2>
+        <ul>
+          <li><strong>EITC:</strong> quien declara (y su cónyuge si declaran juntos) necesita Seguro Social válido.</li>
+          <li><strong>Deducción de propinas y de horas extra:</strong> exigen Seguro Social válido para trabajar.</li>
+        </ul>
+
+        <h2>Casos tipo</h2>
+        <h3>Mamá con ITIN, papá con Seguro Social, dos hijos con Seguro Social, declaran juntos</h3>
+        <p>Pueden pedir el crédito por hijos de hasta $2,200 por niño. El EITC no, porque la mamá tiene ITIN.</p>
+        <h3>Hijo de 10 años que llegó de Ecuador y vive aquí todo el año</h3>
+        <p>Se le puede sacar ITIN con su pasaporte y su récord escolar de Newark para pedir el crédito de $500.</p>
+        <h3>Señor que manda dinero a su mamá en México</h3>
+        <p>No puede reclamarla para el crédito de $500 porque no vive en EE. UU.</p>
+        <h3>El ITIN del papá no se usó en tres años</h3>
+        <p>Un ITIN que no se usa en una declaración por 3 años seguidos vence. Hay que renovarlo con el Form W-7 antes de declarar.</p>
+
+        <h2>Saca o renueva tu ITIN con un Agente CAA en Newark</h2>
+        <p>Marilyn Paladinez es Agente Certificador del IRS. Te ayudamos con el ITIN de toda la familia y con la declaración en la misma cita. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Atendemos Newark, Elizabeth, Harrison, Passaic, Paterson y Essex County.</p>
+        <p><em>Fuente: IRS, "Understanding the Working Families Tax Cuts", Publicación 596 (2026), preguntas frecuentes de ITIN e Instrucciones del Form W-7. Este artículo es informativo y no constituye asesoría fiscal personalizada.</em></p>
+`,
+      en: `
+        <p>The 2025 tax law changed the child tax credit rules. For many Newark families where one or both parents have an ITIN, this changes the refund. It applies to the tax year 2026 return filed in 2027.</p>
+
+        <h2>2026 child tax credit: up to $2,200 per child</h2>
+        <ul>
+          <li>Up to <strong>$2,200 per child under 17</strong>; up to <strong>$1,700</strong> can be refundable.</li>
+          <li>The <strong>child</strong> needs a work-valid Social Security number issued by the return's due date.</li>
+          <li>The <strong>filing parent</strong> also needs a Social Security number. On a <strong>joint return</strong>, only <strong>one spouse</strong> needs one.</li>
+        </ul>
+
+        <h2>Dependent with an ITIN? The $500 credit</h2>
+        <p>A dependent with an ITIN does not qualify for the $2,200 credit, but may qualify for the <strong>$500 credit for other dependents</strong>. It is not refundable: it only lowers the tax you owe. The dependent must be a U.S. resident. Relatives living in Mexico or Canada do not qualify for this credit.</p>
+
+        <h2>When can a dependent get an ITIN?</h2>
+        <p>The IRS issues a dependent ITIN only if the dependent qualifies you for a tax benefit, such as the credit for other dependents, the child care credit or head of household. Common proof of U.S. residency:</p>
+        <ul>
+          <li><strong>Under 6:</strong> U.S. medical or school record, plus a passport or birth certificate.</li>
+          <li><strong>Ages 6 to 17:</strong> U.S. school record, state ID or visa.</li>
+          <li><strong>18 or older:</strong> lease, utility bill, bank statement or ID.</li>
+          <li><strong>Passport with a U.S. entry stamp:</strong> enough on its own.</li>
+        </ul>
+        <p>As an <strong>IRS Certifying Acceptance Agent (CAA)</strong>, MAPA Business verifies documents in our office, so you do not have to mail your passport. See our <a href="/en/blog/itin-new-jersey-guia-solicitud-renovacion/">New Jersey ITIN guide</a>.</p>
+
+        <h2>Credits an ITIN family cannot claim</h2>
+        <ul>
+          <li><strong>EITC:</strong> the filer (and spouse, if filing jointly) needs a valid Social Security number.</li>
+          <li><strong>Tips and overtime deductions:</strong> require a work-valid Social Security number.</li>
+        </ul>
+
+        <h2>Sample cases</h2>
+        <h3>Mom with ITIN, dad with SSN, two children with SSNs, filing jointly</h3>
+        <p>They can claim the child tax credit of up to $2,200 per child. Not the EITC, because mom has an ITIN.</p>
+        <h3>A 10-year-old who arrived from Ecuador and lives here all year</h3>
+        <p>He can get an ITIN with his passport and Newark school record to claim the $500 credit.</p>
+        <h3>A man who sends money to his mother in Mexico</h3>
+        <p>He cannot claim her for the $500 credit because she does not live in the U.S.</p>
+        <h3>Dad's ITIN was not used for three years</h3>
+        <p>An ITIN not used on a return for 3 consecutive years expires. It must be renewed with Form W-7 before filing.</p>
+
+        <h2>Get or renew your ITIN with a CAA in Newark</h2>
+        <p>Marilyn Paladinez is an IRS Certifying Acceptance Agent. We help with ITINs for the whole family and the tax return in the same visit. 📍 20 Bloomfield Place, Newark, NJ 07104. 📞 WhatsApp <a href="tel:+18626228339">(862) 622-8339</a>. Serving Newark, Elizabeth, Harrison, Passaic, Paterson and Essex County.</p>
+        <p><em>Source: IRS, "Understanding the Working Families Tax Cuts", Publication 596 (2026), ITIN FAQs and Form W-7 Instructions. This article is for information only and is not personalized tax advice.</em></p>
+`
+    }
+  },
   {
     slug: "por-que-descuentan-impuestos-de-tu-cheque-new-jersey",
     title: {

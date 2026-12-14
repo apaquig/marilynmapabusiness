@@ -138,7 +138,7 @@ const blogPostLinkPrefix = lang === 'es' ? '/blog/' : '/en/blog/';
     </header>
 
     <div class="article-image-wrap">
-      <img class="article-image" src={post.image} alt={postTitle} />
+      <img class="article-image" src={post.image} alt={post.imageAlt ? post.imageAlt[lang] : postTitle} />
     </div>
 
     <!-- Pre-rendered body content based on language -->
