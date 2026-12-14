@@ -383,12 +383,7 @@ function handleSubmit(e) {
             event_label: href
           });
         }
-        if (typeof fbq === 'function') {
-          fbq('trackCustom', 'WhatsAppClick', {
-            url: href,
-            page: window.location.pathname
-          });
-        }
+        // Meta Pixel WhatsApp events are sent by src/components/MetaPixel.astro.
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
           event: 'whatsapp_click',

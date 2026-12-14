@@ -1,0 +1,86 @@
+---
+/**
+ * Meta Pixel (989673483422937) + medición de clics de WhatsApp.
+ *
+ * Cada clic en un enlace de WhatsApp (wa.me, api.whatsapp.com, whatsapp://)
+ * envía dos eventos a Meta:
+ *   - fbq('track', 'Contact')           → evento estándar, sirve para optimizar anuncios.
+ *   - fbq('trackCustom', 'WhatsAppClick') → con página, tema y botón, para reportes.
+ * Un solo listener delegado cubre todos los botones, también los que se crean después.
+ */
+const PIXEL_ID = '989673483422937';
+---
+<!-- Meta Pixel Code -->
+<script is:inline>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '989673483422937');
+fbq('track', 'PageView');
+
+(function () {
+  if (window.__mapaWaPixel) return;
+  window.__mapaWaPixel = true;
+
+  function isWhatsApp(link) {
+    var href = link.getAttribute('href') || '';
+    if (/^whatsapp:/i.test(href)) return true;
+    try {
+      var host = new URL(link.href, window.location.href).hostname.replace(/^www\./, '');
+      return host === 'wa.me' || host === 'api.whatsapp.com' || host === 'whatsapp.com' || host === 'web.whatsapp.com';
+    } catch (e) { return false; }
+  }
+
+  function pageTopic() {
+    var h1 = document.querySelector('h1');
+    var text = (h1 && (h1.innerText || h1.textContent)) || document.title || '';
+    return text.split('|')[0].replace(/\s+/g, ' ').trim().slice(0, 100);
+  }
+
+  function pageSection() {
+    var parts = window.location.pathname.split('/').filter(Boolean);
+    if (parts[0] === 'es' || parts[0] === 'en') parts.shift();
+    return parts[0] || 'inicio';
+  }
+
+  function buttonName(link) {
+    return link.getAttribute('data-wa-position')
+      || link.getAttribute('data-button-location')
+      || (link.closest('header') ? 'header'
+        : link.closest('footer') ? 'footer'
+        : (link.className && String(link.className).split(/\s+/)[0]) || 'enlace');
+  }
+
+  document.addEventListener('click', function (event) {
+    var target = event.target;
+    if (!target || typeof target.closest !== 'function') return;
+    var link = target.closest('a[href]');
+    if (!link || !isWhatsApp(link)) return;
+    if (typeof window.fbq !== 'function') return;
+    try {
+      var topic = pageTopic();
+      var section = pageSection();
+      window.fbq('track', 'Contact', {
+        content_name: 'WhatsApp',
+        content_category: section
+      });
+      window.fbq('trackCustom', 'WhatsAppClick', {
+        page: window.location.pathname,
+        topic: topic,
+        section: section,
+        button: buttonName(link),
+        language: document.documentElement.lang || ''
+      });
+    } catch (e) { /* nunca romper el clic */ }
+  }, { capture: true, passive: true });
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src={`https://www.facebook.com/tr?id=${PIXEL_ID}&ev=PageView&noscript=1`}
+/></noscript>
+<!-- End Meta Pixel Code -->
