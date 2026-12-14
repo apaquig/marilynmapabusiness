@@ -174,8 +174,8 @@ export const posts: Post[] = [
     categoryKey: "taxes",
     image: "/images/blog/padres-separados-quien-reclama-hijo-taxes-newark-nj.webp",
     imageAlt: {
-      es: "Marilyn Paladinez de MAPA Business en Newark NJ explica qué padre separado reclama al hijo en los taxes",
-      en: "Marilyn Paladinez of MAPA Business in Newark NJ explains which separated parent claims the child on taxes"
+      es: "Ilustración de dos casas y noches con cada padre: qué padre separado reclama al hijo en los taxes, MAPA Business Newark NJ",
+      en: "Illustration of two homes and nights with each parent: which separated parent claims the child on taxes, MAPA Business Newark NJ"
     },
     readingTime: "6 min",
     tip: {
