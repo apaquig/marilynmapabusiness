@@ -1,4 +1,5 @@
 ---
+import MetaPixel from '../components/MetaPixel.astro';
 import Actions from '../components/lp/Actions.astro';
 import LegalNotice from '../components/lp/LegalNotice.astro';
 import { BRAND, PHONE, ATTRIBUTION_KEYS } from '../components/lp/config';
@@ -32,6 +33,7 @@ const { title, description, path, schema, thankYou = false, contactForm = false 
     gtag('config', 'AW-18488049918');
 
   </script>
+  <MetaPixel />
   {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
   <script define:vars={{ ATTRIBUTION_KEYS, thankYou }}>
     (() => {
