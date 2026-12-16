@@ -14,27 +14,6 @@ export interface PostAnswers {
 }
 
 export const postAnswers: Record<string, PostAnswers> = {
-  "seguro-medico-barato-new-jersey-2027-inmigrantes": {
-    summary: { es: "Para 2027 puedes inscribirte en Get Covered New Jersey hasta el 31 de enero de 2027. Desde 2027 la ayuda federal para no ciudadanos se limita a residentes permanentes, entrantes cubanos y haitianos y personas COFA. New Jersey mantiene su ayuda estatal hasta el 600 % del nivel de pobreza, NJ FamilyCare acepta solicitudes todo el año y Cover All Kids cubre a menores de 19 años sin importar su estatus.", en: "For 2027 you can enroll at Get Covered New Jersey through January 31, 2027. Starting in 2027, federal help for non-citizens is limited to lawful permanent residents, Cuban and Haitian entrants and COFA migrants. New Jersey keeps its state help up to 600% of the poverty level, NJ FamilyCare accepts applications all year and Cover All Kids covers children under 19 regardless of status." },
-    faq: {
-      es: [
-        { q: "¿Hasta cuándo me puedo inscribir en un seguro médico para 2027 en New Jersey?", a: "Hasta el 31 de enero de 2027 en Get Covered New Jersey. NJ FamilyCare acepta solicitudes todo el año." },
-        { q: "¿Quién sigue recibiendo ayuda federal para el seguro del mercado en 2027?", a: "Entre los no ciudadanos, solo los residentes permanentes, los entrantes cubanos y haitianos y las personas COFA, según la ley federal de 2025 (H.R. 1)." },
-        { q: "¿Mi hijo sin papeles puede tener seguro médico en NJ?", a: "Sí. Con Cover All Kids, los menores de 19 años pueden calificar para NJ FamilyCare sin importar su estatus migratorio si cumplen el requisito de ingresos." },
-        { q: "¿New Jersey da ayuda propia para el seguro médico?", a: "Sí. New Jersey Health Plan Savings ayuda a hogares con ingresos de hasta el 600 % del nivel federal de pobreza." }
-      ],
-      en: [
-        { q: "What is the deadline to enroll in 2027 health coverage in New Jersey?", a: "January 31, 2027 at Get Covered New Jersey. NJ FamilyCare accepts applications all year." },
-        { q: "Who still gets federal help for marketplace coverage in 2027?", a: "Among non-citizens, only lawful permanent residents, Cuban and Haitian entrants and COFA migrants, under the 2025 federal law (H.R. 1)." },
-        { q: "Can my undocumented child get health coverage in NJ?", a: "Yes. Through Cover All Kids, children under 19 can qualify for NJ FamilyCare regardless of immigration status if they meet the income rule." },
-        { q: "Does New Jersey offer its own help with premiums?", a: "Yes. New Jersey Health Plan Savings helps households with income up to 600% of the Federal Poverty Level." }
-      ]
-    },
-    sources: [
-      { name: "NJ Department of Banking and Insurance – Get Covered New Jersey 2027 Open Enrollment (Oct 28, 2026)", url: "https://nj.gov/dobi/about-us/press-releases/2026/approved/20261028.shtml" },
-      { name: "CMS – Guidance on noncitizen eligibility for APTC and CSRs, plan year 2027", url: "https://www.cms.gov/files/document/guidance-noncitizen-eligibility-aptc-csr-plan-year-2027.pdf" }
-    ]
-  },
   "propinas-horas-extra-sin-impuestos-2027-newark-nj": {
     summary: { es: "Para los años 2025 a 2028 puedes deducir hasta $25,000 de propinas calificadas y hasta $12,500 de la parte extra de tus horas extra ($25,000 casados juntos). Necesitas Seguro Social válido para trabajar y, si estás casado, declarar en conjunto. Se pide en el Schedule 1-A. No elimina el Seguro Social ni el Medicare.", en: "For 2025 through 2028 you can deduct up to $25,000 of qualified tips and up to $12,500 of the extra portion of overtime pay ($25,000 married filing jointly). You need a work-valid Social Security number and, if married, must file jointly. It is claimed on Schedule 1-A. It does not remove Social Security or Medicare tax." },
     faq: {
