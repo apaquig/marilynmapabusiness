@@ -14,6 +14,27 @@ export interface PostAnswers {
 }
 
 export const postAnswers: Record<string, PostAnswers> = {
+  "tax-attorney-newark-nj-abogado-cpa-enrolled-agent": {
+    summary: { es: "No siempre necesitas un tax attorney. Ante el IRS, abogados, CPA y Enrolled Agents tienen representación completa (auditorías, cobros y apelaciones); los preparadores del programa AFSP tienen representación limitada y los preparadores sin credencial no pueden representarte. El abogado hace falta sobre todo cuando hay riesgo legal o penal o un caso en la corte de impuestos.", en: "You do not always need a tax attorney. Before the IRS, attorneys, CPAs and Enrolled Agents have unlimited representation (audits, collections and appeals); AFSP preparers have limited representation and uncredentialed preparers cannot represent you. You mainly need an attorney when there is legal or criminal risk or a Tax Court case." },
+    faq: {
+      es: [
+        { q: "¿Necesito un tax attorney para hacer mis taxes?", a: "No. Para preparar tu declaración basta un preparador con PTIN. El abogado hace falta sobre todo si hay riesgo de fraude, investigación criminal o un caso en la corte de impuestos." },
+        { q: "¿Quién puede representarme ante el IRS?", a: "Abogados, CPA y Enrolled Agents tienen representación completa. Los preparadores del programa AFSP tienen representación limitada a las declaraciones que prepararon. Los preparadores sin credencial ni AFSP no pueden representarte." },
+        { q: "¿Un Enrolled Agent puede ayudarme con una auditoría o un cobro del IRS?", a: "Sí. Un Enrolled Agent tiene representación completa ante el IRS en auditorías, cobros y apelaciones." },
+        { q: "¿Cómo verifico a mi preparador de taxes?", a: "Pide su PTIN y que lo ponga en tu declaración, pregunta su credencial y búscalo en el directorio de preparadores del IRS." }
+      ],
+      en: [
+        { q: "Do I need a tax attorney to file my taxes?", a: "No. A preparer with a PTIN is enough to prepare your return. You mainly need an attorney if there is fraud risk, a criminal investigation or a Tax Court case." },
+        { q: "Who can represent me before the IRS?", a: "Attorneys, CPAs and Enrolled Agents have unlimited representation. AFSP preparers have limited representation for returns they prepared. Preparers with no credential and no AFSP cannot represent you." },
+        { q: "Can an Enrolled Agent help with an IRS audit or collection?", a: "Yes. An Enrolled Agent has unlimited representation before the IRS in audits, collections and appeals." },
+        { q: "How do I check my tax preparer?", a: "Ask for their PTIN and make sure it is on your return, ask about their credential and look them up in the IRS preparer directory." }
+      ]
+    },
+    sources: [
+      { name: "IRS – Understanding tax return preparer credentials and qualifications", url: "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications" },
+      { name: "IRS – Directory of Federal Tax Return Preparers with Credentials and Select Qualifications", url: "https://irs.treasury.gov/rpo/rpo.jsf" }
+    ]
+  },
   "propinas-horas-extra-sin-impuestos-2027-newark-nj": {
     summary: { es: "Para los años 2025 a 2028 puedes deducir hasta $25,000 de propinas calificadas y hasta $12,500 de la parte extra de tus horas extra ($25,000 casados juntos). Necesitas Seguro Social válido para trabajar y, si estás casado, declarar en conjunto. Se pide en el Schedule 1-A. No elimina el Seguro Social ni el Medicare.", en: "For 2025 through 2028 you can deduct up to $25,000 of qualified tips and up to $12,500 of the extra portion of overtime pay ($25,000 married filing jointly). You need a work-valid Social Security number and, if married, must file jointly. It is claimed on Schedule 1-A. It does not remove Social Security or Medicare tax." },
     faq: {
