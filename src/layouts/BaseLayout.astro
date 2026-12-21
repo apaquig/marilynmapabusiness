@@ -13,6 +13,8 @@ interface Props {
   title: string;
   description: string;
   canonical: string;
+  /** true si el canonical apunta a otra URL: se omiten los hreflang propios. */
+  consolidated?: boolean;
   schema?: any;
   loadMap?: boolean;
   collectsContactInformation?: boolean;
@@ -25,6 +27,7 @@ const {
   title,
   description,
   canonical,
+  consolidated = false,
   schema,
   loadMap = false,
   collectsContactInformation = false,
@@ -180,10 +183,12 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   
+  {!consolidated && <>
   <!-- Hreflang alternates -->
   <link rel="alternate" hreflang={lang === 'es' ? 'es-US' : 'en-US'} href={canonical} />
   <link rel="alternate" hreflang={alternateLang === 'es' ? 'es-US' : 'en-US'} href={alternateHref} />
   <link rel="alternate" hreflang="x-default" href={lang === 'es' ? canonical : alternateHref} />
+  </>}
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs and AI Context" />
 
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
