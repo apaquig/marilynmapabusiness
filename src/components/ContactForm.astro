@@ -33,7 +33,7 @@ const es = lang === 'es';
 </form>
 <div class="form-success" id="formSuccess" role="status" tabindex="-1">
   <span class="confirmation-icon" aria-hidden="true">✓</span>
-  <h2>{smsOnly ? (es ? '¡Preferencias enviadas!' : 'Preferences submitted!') : (es ? '¡Gracias por contactar a MAPA!' : 'Thank you for contacting MAPA!')}</h2>
+  <p class="form-success-title">{smsOnly ? (es ? '¡Preferencias enviadas!' : 'Preferences submitted!') : (es ? '¡Gracias por contactar a MAPA!' : 'Thank you for contacting MAPA!')}</p>
   <p>{smsOnly ? (es ? 'Hemos recibido tu solicitud de preferencias de comunicación. Gracias por indicarnos cómo deseas que te contactemos.' : 'We have received your communication preferences request. Thank you for letting us know how you would like to be contacted.') : (es ? 'Hemos recibido tu consulta. Nuestro equipo la revisará y se pondrá en contacto contigo para ayudarte con el siguiente paso.' : 'We have received your inquiry. Our team will review it and contact you to help with the next step.')}</p>
   <a class="confirmation-contact" href="tel:+18626228339">{es ? '¿Necesitas ayuda ahora? Llámanos' : 'Need help now? Call us'}: (862) 622-8339</a>
 </div>
@@ -67,7 +67,7 @@ const es = lang === 'es';
   .contact-panel .form-success.show { display: flex !important; }
   .confirmation-contact { margin-top: 4px; color: #166534; font-size: .85rem; text-decoration: underline; }
   .confirmation-icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #dcfce7; color: #15803d; font-size: 30px; }
-  .form-success h2 { font-size: 1.5rem; margin: 0; color: #14532d; }
+  .form-success .form-success-title { font-size: 1.5rem; margin: 0; color: #14532d; }
   .form-success p { margin: 0; max-width: 420px; line-height: 1.6; color: #334155; }
   button[type='submit'] { width: 100%; justify-content: center; border-radius: 12px; }
   .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
