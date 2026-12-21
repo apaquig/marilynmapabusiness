@@ -307,7 +307,7 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
       <h3>¿Qué planes de salud te ayudamos a evaluar?</h3>
       <ul>
         <li><strong>Medicaid / NJ FamilyCare:</strong> Programa estatal gratuito o de muy bajo costo para familias e individuos con ingresos limitados. Te ayudamos a revisar si cumples con las reglas de elegibilidad e ingresos.</li>
-        <li><strong>Mercado de Seguros de NJ (GetCoveredNJ):</strong> Planes médicos privados que cuentan con amplios subsidios federales y estatales según tus ingresos anuales. Puedes conseguir planes desde $10 al mes si calificas.</li>
+        <li><strong>Mercado de Seguros de NJ (GetCoveredNJ):</strong> Planes médicos privados con posible ayuda federal y estatal según tus ingresos y tu estatus. Desde 2027 la ayuda federal para no ciudadanos se limita a residentes permanentes, entrantes cubanos y haitianos y personas COFA; New Jersey mantiene su ayuda estatal para ingresos de hasta el 600 % del nivel de pobreza. Inscripción abierta hasta el 31 de enero de 2027.</li>
         <li><strong>Planes Privados Directos:</strong> Opciones fuera del mercado para quienes buscan coberturas específicas o no califican para subsidios estatales.</li>
       </ul>
 
@@ -321,7 +321,7 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
       <h3>What health plans do we help you evaluate?</h3>
       <ul>
         <li><strong>Medicaid / NJ FamilyCare:</strong> Free or low-cost state program for families and individuals with limited income. We help you review if you meet the eligibility and income rules.</li>
-        <li><strong>NJ Insurance Marketplace (GetCoveredNJ):</strong> Private health plans that feature broad federal and state subsidies based on your annual income. You can secure plans starting at $10 a month if you qualify.</li>
+        <li><strong>NJ Insurance Marketplace (GetCoveredNJ):</strong> Private health plans with possible federal and state help based on your income and status. Starting in 2027, federal help for non-citizens is limited to permanent residents, Cuban and Haitian entrants and COFA migrants; New Jersey keeps its state help for incomes up to 600% of the poverty level. Open enrollment runs through January 31, 2027.</li>
         <li><strong>Direct Private Plans:</strong> Off-marketplace options for those seeking specific coverage or who do not qualify for state subsidies.</li>
       </ul>
 
