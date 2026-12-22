@@ -14,6 +14,28 @@ export interface PostAnswers {
 }
 
 export const postAnswers: Record<string, PostAnswers> = {
+  "w2-no-me-llega-que-hacer-taxes-2027-newark-nj": {
+    summary: { es: "Tu W-2 o 1099 debe llegar a más tardar el 1 de febrero de 2027. Si no llega, pídeselo a tu empleador y revisa tu cuenta del IRS; si a finales de febrero sigue sin llegar, llama al IRS al 800-829-1040. Si no llega a tiempo puedes usar el Form 4852, y si luego llega un W-2 distinto debes corregir con el Form 1040-X.", en: "Your W-2 or 1099 should arrive by February 1, 2027. If it does not, ask your employer and check your IRS account; if it still has not arrived by the end of February, call the IRS at 800-829-1040. If it does not arrive in time you can use Form 4852, and if a different W-2 arrives later you must correct with Form 1040-X." },
+    faq: {
+      es: [
+        { q: "¿Hasta cuándo debe llegarme el W-2 para los taxes 2027?", a: "El IRS indica que los formularios W-2 deben llegar a más tardar el 1 de febrero de 2027." },
+        { q: "¿Qué hago si no me llega el W-2?", a: "Pídeselo a tu empleador, revisa tu cuenta en línea del IRS y, si a finales de febrero no llega, llama al IRS al 800-829-1040 con tus datos y los de tu empleador." },
+        { q: "¿Puedo declarar sin W-2?", a: "Sí. Si no llega a tiempo, puedes usar el Form 4852 y estimar tus salarios y retenciones con tu último talón de pago." },
+        { q: "¿Qué pasa si el W-2 llega después de declarar?", a: "Si es distinto a lo que estimaste, debes corregir tu declaración con el Form 1040-X." }
+      ],
+      en: [
+        { q: "When should my W-2 arrive for 2027 taxes?", a: "The IRS says W-2 forms should arrive by February 1, 2027." },
+        { q: "What do I do if my W-2 doesn't arrive?", a: "Ask your employer, check your IRS online account and, if it has not arrived by the end of February, call the IRS at 800-829-1040 with your and your employer's information." },
+        { q: "Can I file without a W-2?", a: "Yes. If it does not arrive in time, you can use Form 4852 and estimate your wages and withholding from your last pay stub." },
+        { q: "What if the W-2 arrives after I file?", a: "If it differs from your estimate, you must correct your return with Form 1040-X." }
+      ]
+    },
+    sources: [
+      { name: "IRS – Topic no. 154, Form W-2 and Form 1099-R (what to do if incorrect or not received)", url: "https://www.irs.gov/taxtopics/tc154" },
+      { name: "IRS – What to do when a W-2 or Form 1099 is missing or incorrect", url: "https://www.irs.gov/newsroom/what-to-do-when-a-w-2-or-form-1099-is-missing-or-incorrect" },
+      { name: "IRS – Form 4852", url: "https://www.irs.gov/pub/irs-pdf/f4852.pdf" }
+    ]
+  },
   "tax-attorney-newark-nj-abogado-cpa-enrolled-agent": {
     summary: { es: "No siempre necesitas un tax attorney. Ante el IRS, abogados, CPA y Enrolled Agents tienen representación completa (auditorías, cobros y apelaciones); los preparadores del programa AFSP tienen representación limitada y los preparadores sin credencial no pueden representarte. El abogado hace falta sobre todo cuando hay riesgo legal o penal o un caso en la corte de impuestos.", en: "You do not always need a tax attorney. Before the IRS, attorneys, CPAs and Enrolled Agents have unlimited representation (audits, collections and appeals); AFSP preparers have limited representation and uncredentialed preparers cannot represent you. You mainly need an attorney when there is legal or criminal risk or a Tax Court case." },
     faq: {
