@@ -14,6 +14,27 @@ export interface PostAnswers {
 }
 
 export const postAnswers: Record<string, PostAnswers> = {
+  "eitc-credito-por-ingreso-del-trabajo-2027-newark-nj": {
+    summary: { es: "En la declaración del año 2026 (que se presenta en 2027) el EITC llega hasta $8,231 con 3 o más hijos, $7,316 con 2, $4,427 con 1 y $664 sin hijos. Requiere ingresos de trabajo, Seguro Social válido para trabajar e ingresos por inversiones de $12,200 o menos. Con ITIN no se puede pedir. Los reembolsos con EITC no salen antes de mediados de febrero.", en: "On the 2026 return (filed in 2027) the EITC reaches $8,231 with 3 or more children, $7,316 with 2, $4,427 with 1 and $664 with none. It requires earned income, a work-valid Social Security number and investment income of $12,200 or less. ITIN filers cannot claim it. EITC refunds are not issued before mid-February." },
+    faq: {
+      es: [
+        { q: "¿Cuánto es el EITC máximo en 2026?", a: "$8,231 con 3 o más hijos que califican, $7,316 con 2, $4,427 con 1 y $664 sin hijos, según el IRS." },
+        { q: "¿Cuál es el ingreso máximo para el EITC 2026?", a: "Para soltero o cabeza de familia: $19,540 sin hijos, $51,593 con 1, $58,629 con 2 y $62,974 con 3 o más. Casados juntos: $26,820, $58,863, $65,899 y $70,244." },
+        { q: "¿Puedo pedir el EITC con ITIN?", a: "No. El EITC federal exige un número de Seguro Social válido para trabajar para ti, tu cónyuge si declaran juntos y los hijos que cuentas." },
+        { q: "¿Cuándo llega el reembolso con EITC?", a: "Por ley, el IRS no envía antes de mediados de febrero los reembolsos de declaraciones que piden el EITC." }
+      ],
+      en: [
+        { q: "What is the maximum EITC in 2026?", a: "$8,231 with 3 or more qualifying children, $7,316 with 2, $4,427 with 1 and $664 with none, according to the IRS." },
+        { q: "What is the income limit for the 2026 EITC?", a: "Single or head of household: $19,540 with no children, $51,593 with 1, $58,629 with 2 and $62,974 with 3 or more. Married filing jointly: $26,820, $58,863, $65,899 and $70,244." },
+        { q: "Can I claim the EITC with an ITIN?", a: "No. The federal EITC requires a work-valid Social Security number for you, your spouse if filing jointly and the children you count." },
+        { q: "When does an EITC refund arrive?", a: "By law, the IRS does not issue refunds on returns claiming the EITC before mid-February." }
+      ]
+    },
+    sources: [
+      { name: "IRS – Earned income and Earned Income Tax Credit (EITC) tables", url: "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables" },
+      { name: "IRS – Publication 596 (2026), Earned Income Credit", url: "https://www.irs.gov/publications/p596" }
+    ]
+  },
   "w2-no-me-llega-que-hacer-taxes-2027-newark-nj": {
     summary: { es: "Tu W-2 o 1099 debe llegar a más tardar el 1 de febrero de 2027. Si no llega, pídeselo a tu empleador y revisa tu cuenta del IRS; si a finales de febrero sigue sin llegar, llama al IRS al 800-829-1040. Si no llega a tiempo puedes usar el Form 4852, y si luego llega un W-2 distinto debes corregir con el Form 1040-X.", en: "Your W-2 or 1099 should arrive by February 1, 2027. If it does not, ask your employer and check your IRS account; if it still has not arrived by the end of February, call the IRS at 800-829-1040. If it does not arrive in time you can use Form 4852, and if a different W-2 arrives later you must correct with Form 1040-X." },
     faq: {
