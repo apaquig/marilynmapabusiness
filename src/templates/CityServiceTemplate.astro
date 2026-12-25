@@ -5,6 +5,7 @@ import { cities, type City } from '../data/cities';
 import { services, type Service } from '../data/services';
 import { serviceDetails } from '../data/serviceDetails';
 import { cityLocal } from '../data/cityLocal';
+import { isSelfCanonicalCity } from '../data/canonicalCities';
 import esDict from '../../public/locales/es.json';
 import enDict from '../../public/locales/en.json';
 
@@ -22,6 +23,11 @@ const WEBSITE = "https://marilynmapabusiness.com";
 const canonical = lang === 'es'
   ? `${WEBSITE}/service-areas/${city.slug}/${service.slug}/`
   : `${WEBSITE}/en/service-areas/${city.slug}/${service.slug}/`;
+// Páginas de ciudad sin contenido propio: el canonical apunta a la página del servicio.
+const consolidated = !isSelfCanonicalCity(city.slug);
+const canonicalHref = consolidated
+  ? (lang === 'es' ? `${WEBSITE}/servicios/${service.slug}/` : `${WEBSITE}/en/services/${service.slug}/`)
+  : canonical;
 const currentPath = lang === 'es'
   ? `/service-areas/${city.slug}/${service.slug}/`
   : `/en/service-areas/${city.slug}/${service.slug}/`;
@@ -151,7 +157,8 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
   lang={lang}
   title={title}
   description={description}
-  canonical={canonical}
+  canonical={canonicalHref}
+  consolidated={consolidated}
   schema={schema}
   activeSection="areas-de-servicio"
   currentPath={currentPath}
