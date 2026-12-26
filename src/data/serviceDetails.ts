@@ -59,6 +59,13 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
 
       <h3>Garantía de Aceptación</h3>
       <p>Nuestras traducciones certificadas cumplen estrictamente con todas las normas establecidas por el Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS), el Departamento de Vehículos Motorizados (MVC de New Jersey), las cortes y las universidades públicas y privadas del estado. Recibirás tu documento traducido junto con su debida certificación oficial lista para presentar.</p>
+
+      <h3>¿Qué debe llevar una traducción certificada para USCIS?</h3>
+      <p>La regla federal <a href="https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(3)" target="_blank" rel="noopener">8 CFR 103.2(b)(3)</a> pide que todo documento en otro idioma vaya con la <strong>traducción completa al inglés</strong> y una <strong>certificación del traductor</strong> donde declare que la traducción es completa y exacta y que es competente para traducir ese idioma al inglés.</p>
+      <h3>¿Y para la MVC de New Jersey?</h3>
+      <p>Si vas a sacar tu <a href="/servicios/licencias-de-conducir/">licencia de conducir</a>, la MVC tiene <a href="https://www.nj.gov/mvc/pdf/license/certified_translation.pdf" target="_blank" rel="noopener">sus propios requisitos</a>: la certificación incluye el nombre del traductor, el documento, tu nombre, la declaración de exactitud, la firma, dirección, correo y teléfono.</p>
+      <h3>¿Tengo que ir a la oficina?</h3>
+      <p>No. Primero nos llamas o escribes por WhatsApp, acordamos cómo enviar el documento y te confirmamos precio y tiempo de entrega antes de empezar. Nuestra oficina está en 20 Bloomfield Pl, Newark, NJ, y atendemos en línea a clientes de Jersey City, Paterson, Elizabeth, Trenton y el resto del estado.</p>
     `,
     en: `
       <h3>Certified Translations for USCIS, Courts, and Schools</h3>
@@ -75,6 +82,13 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
 
       <h3>Guaranteed Acceptance</h3>
       <p>Our certified translations strictly comply with all rules set by United States Citizenship and Immigration Services (USCIS), the New Jersey Motor Vehicle Commission (MVC), courts, and public/private universities. You will receive your translated document alongside its official certification letter ready for submission.</p>
+
+      <h3>What must a certified translation for USCIS include?</h3>
+      <p>Federal rule <a href="https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(3)" target="_blank" rel="noopener">8 CFR 103.2(b)(3)</a> requires every foreign-language document to come with a <strong>full English translation</strong> and the <strong>translator's certification</strong> that it is complete and accurate and that the translator is competent to translate from that language into English.</p>
+      <h3>And for the New Jersey MVC?</h3>
+      <p>For your <a href="/en/services/licencias-de-conducir/">driver license</a>, the MVC has <a href="https://www.nj.gov/mvc/pdf/license/certified_translation.pdf" target="_blank" rel="noopener">its own requirements</a>: the certification includes the translator's name, the document, your name, the accuracy statement, signature, address, email and phone.</p>
+      <h3>Do I need to visit the office?</h3>
+      <p>No. Call or WhatsApp us first, we agree on how to send the document and confirm price and turnaround before starting. Our office is at 20 Bloomfield Pl, Newark, NJ, and we serve clients online in Jersey City, Paterson, Elizabeth, Trenton and the rest of the state.</p>
     `
   },
   "poderes-notariales": {
@@ -143,36 +157,40 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
   },
   "licencias-de-conducir": {
     es: `
-      <h3>Obtén tu Licencia de Conducir en New Jersey</h3>
-      <p>En New Jersey, todas las personas que viven en el estado, independientemente de su estatus migratorio, tienen el derecho a solicitar una licencia de conducir estándar. La Motor Vehicle Commission (MVC) del estado aplica un estricto <strong>sistema de 6 puntos de identificación</strong> para certificar la identidad y dirección del solicitante.</p>
-
-      <h3>¿Cuáles son los requisitos esenciales?</h3>
-      <p>Para presentarte ante la MVC de New Jersey, debes reunir documentos que sumen al menos 6 puntos de identificación y un comprobante de domicilio local. Te orientamos en la recopilación de:</p>
-      <ul>
-        <li><strong>Documento Primario (4 puntos):</strong> Pasaporte vigente de tu país de origen o tarjeta de permiso de trabajo (EAD).</li>
-        <li><strong>Documentos Secundarios (1 a 3 puntos):</strong> Identificación consular, acta de nacimiento con traducción certificada, tarjeta de crédito, contrato de alquiler, o licencia de conducir de tu país de origen.</li>
-        <li><strong>Prueba de Domicilio:</strong> Factura de servicios públicos a tu nombre, estados de cuenta bancarios recientes o correspondencia de agencias gubernamentales.</li>
-        <li><strong>Número fiscal o de Seguro Social:</strong> Carta de no elegibilidad para SSN, número de ITIN, o Seguro Social.</li>
-      </ul>
-
-      <h3>Nuestra Asistencia Personalizada</h3>
-      <p>Te guiamos paso a paso en el proceso: te ayudamos a traducir tus documentos de identidad al inglés, a verificar que sumes los 6 puntos requeridos sin fallas, a agendar tus citas en la MVC local y te damos pautas para los exámenes teórico y práctico.</p>
+      <h3>Los 6 puntos para la licencia en New Jersey</h3>
+      <p>Para la licencia estándar (la que puedes pedir <strong>sin importar tu estatus migratorio</strong>), la MVC de New Jersey pide documentos de identidad que sumen <strong>al menos 6 puntos</strong>, con <strong>mínimo un documento primario y uno secundario</strong>. Además necesitas un comprobante de domicilio y tu Seguro Social o ITIN.</p>
+      <h3>Documentos primarios (4 puntos)</h3>
+      <table><thead><tr><th>Documento</th><th>Puntos</th></tr></thead><tbody><tr><td>Pasaporte de tu país</td><td>4</td></tr><tr><td>Identificación emitida por un consulado o gobierno nacional</td><td>4</td></tr><tr><td>Acta de nacimiento original de cualquier país</td><td>4</td></tr><tr><td>Licencia de conducir con foto de otro país (debe ir junto con otro documento de gobierno)</td><td>4</td></tr><tr><td>Permiso de trabajo con foto, Form I-766 (junto con Seguro Social o prueba de ITIN)</td><td>4</td></tr><tr><td>Residencia permanente, Form I-551</td><td>4</td></tr><tr><td>Licencia de conducir con foto de cualquier estado de EE. UU.</td><td>4</td></tr></tbody></table>
+      <h3>Documentos secundarios (1 a 3 puntos)</h3>
+      <table><thead><tr><th>Documento</th><th>Puntos</th></tr></thead><tbody><tr><td>Acta de matrimonio o unión civil, o sentencia de divorcio</td><td>3</td></tr><tr><td>Credencial escolar o universitaria con foto y registro de calificaciones, de cualquier país</td><td>3</td></tr><tr><td>Documento emitido por el Departamento de Seguridad Nacional (DHS)</td><td>3</td></tr><tr><td>Diploma de secundaria, GED, universidad o escuela técnica, de cualquier país</td><td>1</td></tr><tr><td>Tarjeta de seguro médico o de recetas</td><td>1</td></tr><tr><td>Estado de cuenta en papel con membrete del banco</td><td>1</td></tr><tr><td>Tarjeta ATM con tu nombre impreso y tu firma (no se combina con el estado de cuenta)</td><td>1</td></tr><tr><td>Identificación de empleado junto con un talón de pago en EE. UU.</td><td>1</td></tr></tbody></table>
+      <p>Puedes usar como máximo <strong>dos documentos de 1 punto</strong>. Ningún documento puede tener más de tres años de vencido, y los que no estén en inglés necesitan <strong>traducción certificada</strong>.</p>
+      <h3>Ejemplos que suman 6 o más</h3>
+      <ul><li>Pasaporte (4) + diploma (1) + tarjeta de seguro médico (1) = 6</li><li>Identificación consular (4) + acta de matrimonio traducida (3) = 7</li></ul>
+      <h3>Comprobante de domicilio en New Jersey (uno)</h3>
+      <p>Debe mostrar tu nombre y tu dirección. Por ejemplo: contrato de alquiler sin vencer, estado de cuenta bancario, factura de servicios o de tarjeta de crédito del último año, o una carta del IRS u otra agencia de gobierno del último año.</p>
+      <h3>Seguro Social o ITIN</h3>
+      <p>Si tienes Seguro Social, lo escribes en la solicitud. Si tienes ITIN, presenta un documento oficial del IRS o de la División de Impuestos de NJ con tu nombre y tu ITIN. Si no puedes tener Seguro Social y tampoco tienes ITIN, puedes firmar una <strong>declaración jurada (affidavit)</strong> de la MVC, ante un notario o ante un empleado de la MVC.</p>
+      <p><small>Fuente: <a href="https://www.nj.gov/mvc/pdf/license/Standard_License_Sheet_Span.pdf" target="_blank" rel="noopener">hoja oficial de la MVC para la licencia estándar</a> (revisión de marzo de 2026). La lista completa incluye más documentos y la MVC puede cambiarla: revísala antes de tu cita.</small></p>
+      <h3>Cómo te ayudamos</h3>
+      <p>Traducimos tus documentos al inglés con <a href="/servicios/traducciones/">traducción certificada</a>, revisamos que sumes los 6 puntos, <a href="/servicios/notaria/">notarizamos tu declaración jurada</a> si la necesitas, te ayudamos a <a href="/servicios/itin/">tramitar tu ITIN</a> y te orientamos para la cita. Somos un negocio independiente, no la MVC.</p>
     `,
     en: `
-      <h3>Obtain Your Driver's License in New Jersey</h3>
-      <p>In New Jersey, all individuals living in the state, regardless of their immigration status, have the right to apply for a standard driver's license. The state's Motor Vehicle Commission (MVC) applies a strict <strong>6-point identification system</strong> to certify the applicant's identity and address.</p>
-
-      <h3>What are the essential requirements?</h3>
-      <p>To present yourself before the New Jersey MVC, you must gather documents adding up to at least 6 identification points and a proof of local address. We guide you in compiling:</p>
-      <ul>
-        <li><strong>Primary Document (4 points):</strong> Valid foreign passport from your country of origin or an Employment Authorization Document (EAD).</li>
-        <li><strong>Secondary Documents (1 to 3 points):</strong> Consular ID, foreign birth certificate with certified translation, credit card, lease agreement, or a foreign driver's license.</li>
-        <li><strong>Proof of Address:</strong> Utility bills in your name, recent bank statements, or letters from government agencies.</li>
-        <li><strong>Tax or Social Security Number:</strong> Social Security card, ITIN number, or an SSN ineligibility letter.</li>
-      </ul>
-
-      <h3>Our Personalized Support</h3>
-      <p>We guide you step-by-step through the process: we help you translate your identification documents into English, verify that you add up the required 6 points without error, schedule your appointments at the local MVC, and provide guidance for the written and road tests.</p>
+      <h3>The 6 points of ID for a New Jersey driver license</h3>
+      <p>For the standard license (which you can apply for <strong>regardless of immigration status</strong>), the New Jersey MVC requires identity documents worth <strong>at least 6 points</strong>, with <strong>at least one primary and one secondary document</strong>. You also need one proof of address and your Social Security number or ITIN.</p>
+      <h3>Primary documents (4 points)</h3>
+      <table><thead><tr><th>Document</th><th>Points</th></tr></thead><tbody><tr><td>Passport from your country of citizenship</td><td>4</td></tr><tr><td>ID card issued by a consulate or national government</td><td>4</td></tr><tr><td>Original birth certificate from any country</td><td>4</td></tr><tr><td>Photo driver license from another country (must be presented with another government-issued document)</td><td>4</td></tr><tr><td>Photo work permit, Form I-766 (with a Social Security card or proof of ITIN)</td><td>4</td></tr><tr><td>Permanent Resident Card, Form I-551</td><td>4</td></tr><tr><td>Photo driver license from any U.S. state</td><td>4</td></tr></tbody></table>
+      <h3>Secondary documents (1 to 3 points)</h3>
+      <table><thead><tr><th>Document</th><th>Points</th></tr></thead><tbody><tr><td>Marriage or civil union certificate, or divorce decree</td><td>3</td></tr><tr><td>School or college photo ID with transcript or school records, from any country</td><td>3</td></tr><tr><td>Document issued by the Department of Homeland Security (DHS)</td><td>3</td></tr><tr><td>High school, GED, college or trade school diploma, from any country</td><td>1</td></tr><tr><td>Health insurance or prescription card</td><td>1</td></tr><tr><td>Bank statement on bank letterhead</td><td>1</td></tr><tr><td>ATM card with your printed name and signature (cannot be combined with a bank statement)</td><td>1</td></tr><tr><td>Employee ID with a printed U.S. pay stub</td><td>1</td></tr></tbody></table>
+      <p>You may use no more than <strong>two 1-point documents</strong>. No document can be expired more than three years, and documents not in English need a <strong>certified translation</strong>.</p>
+      <h3>Examples that reach 6 or more</h3>
+      <ul><li>Passport (4) + diploma (1) + health insurance card (1) = 6</li><li>Consular ID (4) + translated marriage certificate (3) = 7</li></ul>
+      <h3>Proof of New Jersey address (one)</h3>
+      <p>It must show your name and address. For example: an unexpired lease, a bank statement, a utility or credit card bill from the past year, or a letter from the IRS or another government agency from the past year.</p>
+      <h3>Social Security number or ITIN</h3>
+      <p>If you have a Social Security number, you enter it on the application. If you have an ITIN, bring an official IRS or NJ Division of Taxation document showing your name and ITIN. If you are not eligible for a Social Security number and have no ITIN, you can sign the MVC <strong>affidavit</strong> in front of a notary or an MVC employee.</p>
+      <p><small>Source: <a href="https://www.nj.gov/mvc/pdf/license/Standard_License_Sheet_Engl.pdf" target="_blank" rel="noopener">official MVC standard license sheet</a> (revised March 2026). The full list has more documents and the MVC can change it: check it before your appointment.</small></p>
+      <h3>How we help</h3>
+      <p>We provide <a href="/en/services/traducciones/">certified translations</a> of your documents, check that you reach the 6 points, <a href="/en/services/notaria/">notarize your affidavit</a> if you need it, help you <a href="/en/services/itin/">apply for an ITIN</a> and prepare you for the appointment. We are an independent business, not the MVC.</p>
     `
   },
   "itin": {

@@ -362,13 +362,13 @@ const phoneDisplay = APP_CONFIG.business.phone;
         <div class="add-to-calendar-block">
           <h4 class="calendar-title">📅 {lang === 'es' ? 'Agrega esta cita a tu calendario:' : 'Add to your calendar:'}</h4>
           <div class="calendar-buttons-group">
-            <a href="#" target="_blank" class="btn-cal btn-cal-google" id="btnCalGoogle">
+            <a href="#" target="_blank" rel="noopener" class="btn-cal btn-cal-google" id="btnCalGoogle">
               <span>Google Calendar</span>
             </a>
             <button type="button" class="btn-cal btn-cal-ics" id="btnCalIcs">
               <span>Apple / Outlook (.ics)</span>
             </button>
-            <a href="#" target="_blank" class="btn-cal btn-cal-outlook" id="btnCalOutlook">
+            <a href="#" target="_blank" rel="noopener" class="btn-cal btn-cal-outlook" id="btnCalOutlook">
               <span>Outlook Web</span>
             </a>
           </div>
@@ -389,7 +389,7 @@ const phoneDisplay = APP_CONFIG.business.phone;
           </a>
           <a 
             href={`https://wa.me/${phoneHref}?text=Hola%20Marilyn%2C%20acabo%20de%20agendar%20mi%20cita%20y%20tengo%20una%20pregunta.`} 
-            target="_blank" 
+            target="_blank" rel="noopener"
             class="btn btn-wa"
           >
             <span>💬</span> WhatsApp

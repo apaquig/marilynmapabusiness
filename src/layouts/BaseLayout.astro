@@ -3,6 +3,7 @@
 import MetaPixel from '../components/MetaPixel.astro';
 import '../styles/global.css';
 import { legalPaths } from '../data/legal';
+import { cities } from '../data/cities';
 import ChatWidgetLocale from '../components/ChatWidgetLocale.astro';
 import WhatsAppWidget from '../components/WhatsAppWidget.astro';
 import esDict from '../../public/locales/es.json';
@@ -17,6 +18,7 @@ interface Props {
   loadMap?: boolean;
   collectsContactInformation?: boolean;
   activeSection?: string;
+  image?: string; // social preview image, root-relative
   currentPath: string; // e.g. "/" or "/servicios/notaria/"
 }
 
@@ -29,8 +31,21 @@ const {
   loadMap = false,
   collectsContactInformation = false,
   activeSection = '',
-  currentPath
+  currentPath,
+  image
 } = Astro.props;
+
+// Long titles lose the brand suffix; long descriptions are cut at a sentence or word.
+const seoTitle = title.length > 65
+  ? title.replace(/ \| (Blog )?MAPA( Business( & Financial Services( LLC)?| Services)?)?/g, '')
+  : title;
+const seoDescription = (() => {
+  if (description.length <= 160) return description;
+  const cut = description.slice(0, 160);
+  const sentence = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+  return sentence >= 100 ? cut.slice(0, sentence + 1) : cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:]$/, '') + '…';
+})();
+const ogImage = `https://marilynmapabusiness.com${image ?? '/marilyn-paladinez-mapa-business-newark-nj.webp'}`;
 
 // These routes collect phone numbers in their appointment or service forms.
 const showChatWidget = !collectsContactInformation
@@ -74,6 +89,8 @@ if (lang === 'es') {
   }
   if (newPath.startsWith('/servicios/')) {
     newPath = newPath.replace('/servicios/', '/services/');
+  } else if (newPath === '/contacto/') {
+    newPath = '/contact/';
   } else if (newPath === '/citas/' || newPath === '/es/citas/') {
     newPath = '/appointments/';
   } else if (newPath === '/sobre-mapa-business-and-financial-services/' || newPath === '/es/sobre-mapa-business-and-financial-services/' || newPath === '/marilyn-paladinez/') {
@@ -95,6 +112,8 @@ if (lang === 'es') {
   }
   if (newPath.startsWith('/services/')) {
     newPath = newPath.replace('/services/', '/servicios/');
+  } else if (newPath === '/contact/') {
+    newPath = '/es/contacto/';
   } else if (newPath === '/appointments/' || newPath === '/citas/' || newPath === '/booking/') {
     newPath = '/es/citas/';
   } else if (newPath === '/about-mapa-business-and-financial-services/' || newPath === '/about/' || newPath === '/marilyn-paladinez/') {
@@ -116,6 +135,52 @@ if (legalKind) {
   alternateRelativePath = legalPaths[lang === 'es' ? 'en' : 'es'][legalKind];
 }
 alternateHref = `${WEBSITE}${alternateRelativePath}`;
+
+// Every page describes the same business, so search engines and AI assistants see one entity
+const BUSINESS_NAME = 'MAPA Business & Financial Services LLC';
+const unifyBusiness = (node: any): any => {
+  if (Array.isArray(node)) return node.map(unifyBusiness);
+  if (!node || typeof node !== 'object') return node;
+  const out: any = Object.fromEntries(Object.entries(node).map(([k, v]) => [k, unifyBusiness(v)]));
+  if (out.name === BUSINESS_NAME && out['@type'] !== 'WebSite') {
+    Object.assign(out, {
+      '@type': 'FinancialService',
+      '@id': `${WEBSITE}/#organization`,
+      url: `${WEBSITE}/`,
+      telephone: '+18626228339',
+      image: `${WEBSITE}/marilyn-paladinez-mapa-business-newark-nj.webp`,
+      logo: `${WEBSITE}/mapa-business-newark-nj-logo.png`,
+      address: { '@type': 'PostalAddress', streetAddress: '20 Bloomfield Pl', addressLocality: 'Newark', addressRegion: 'NJ', postalCode: '07104', addressCountry: 'US' },
+      geo: { '@type': 'GeoCoordinates', latitude: 40.7534611, longitude: -74.1696199 },
+      openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '09:00', closes: '18:00' }]
+    });
+  }
+  return out;
+};
+const pageSchema = schema ? unifyBusiness(schema) : null;
+
+// Breadcrumb trail for inner pages (only levels that exist as real URLs)
+const crumbs: { name: string; path: string }[] = [];
+const prefix = lang === 'es' ? '' : '/en';
+const area = cleanPath.match(/\/service-areas\/([^/]+)\/(?:([^/]+)\/)?$/);
+const pageName = title.split('|')[0].trim();
+if (area) {
+  const cityName = cities.find((c) => c.slug === area[1])?.name ?? area[1];
+  crumbs.push({ name: cityName, path: `${prefix}/service-areas/${area[1]}/` });
+  if (area[2]) crumbs.push({ name: pageName, path: cleanPath });
+} else if (/\/blog\/[^/]+\/$/.test(cleanPath)) {
+  crumbs.push({ name: 'Blog', path: `${prefix}/blog/` }, { name: pageName, path: cleanPath });
+} else if (/\/(servicios|services)\/[^/]+\/$/.test(cleanPath)) {
+  crumbs.push({ name: pageName, path: cleanPath });
+}
+const breadcrumbSchema = crumbs.length && !JSON.stringify(schema ?? {}).includes('BreadcrumbList')
+  ? {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{ name: lang === 'es' ? 'Inicio' : 'Home', path: `${prefix}/` }, ...crumbs]
+        .map((c, i) => ({ "@type": "ListItem", "position": i + 1, "name": c.name, "item": `${WEBSITE}${c.path}` }))
+    }
+  : null;
 
 const PHONE = "(862) 622-8339";
 const PHONE_HREF = "+18626228339";
@@ -176,8 +241,8 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
   <link rel="shortcut icon" type="image/jpeg" href="/favicon.jpg" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{title}</title>
-  <meta name="description" content={description} />
+  <title>{seoTitle}</title>
+  <meta name="description" content={seoDescription} />
   <link rel="canonical" href={canonical} />
   
   <!-- Hreflang alternates -->
@@ -188,7 +253,7 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
 
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <meta name="author" content="Marilyn Paladinez — MAPA Business & Financial Services LLC" />
-  <meta name="copyright" content="© 2026 MAPA Business & Financial Services LLC" />
+  <meta name="copyright" content={`© ${new Date().getFullYear()} MAPA Business & Financial Services LLC`} />
   <meta name="geo.region" content="US-NJ" />
   <meta name="geo.placename" content="Newark, New Jersey" />
   <meta name="geo.position" content="40.753461;-74.169620" />
@@ -197,23 +262,24 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="MAPA Business & Financial Services LLC" />
-  <meta property="og:title" content={title} />
-  <meta property="og:description" content={description} />
-  <meta property="og:image" content={`${WEBSITE}/marilyn-paladinez-mapa-business-newark-nj.webp`} />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Marilyn Paladinez — MAPA Business Newark NJ" />
+  <meta property="og:title" content={seoTitle} />
+  <meta property="og:description" content={seoDescription} />
+  <meta property="og:image" content={ogImage} />
+  {!image && <meta property="og:image:width" content="1536" />}
+  {!image && <meta property="og:image:height" content="1024" />}
+  <meta property="og:image:alt" content={image ? seoTitle : 'Marilyn Paladinez — MAPA Business Newark NJ'} />
   <meta property="og:url" content={canonical} />
   <meta property="og:locale" content={lang === 'es' ? 'es_US' : 'en_US'} />
 
   <!-- Twitter / WhatsApp Cards -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content={title} />
-  <meta name="twitter:description" content={description} />
-  <meta name="twitter:image" content={`${WEBSITE}/marilyn-paladinez-mapa-business-newark-nj.webp`} />
+  <meta name="twitter:title" content={seoTitle} />
+  <meta name="twitter:description" content={seoDescription} />
+  <meta name="twitter:image" content={ogImage} />
 
   <!-- Schema.org JSON-LD Connected Graph -->
-  {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+  {pageSchema && <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />}
+  {breadcrumbSchema && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -255,7 +321,7 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TW289QXQ"
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TW289QXQ" title="Google Tag Manager"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
@@ -394,7 +460,7 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
 
         <!-- Col 2: Services -->
         <div class="footer-col">
-          <h4 class="footer-col-title">{lang === 'es' ? 'Nuestros Servicios' : 'Our Services'}</h4>
+          <h2 class="footer-col-title">{lang === 'es' ? 'Nuestros Servicios' : 'Our Services'}</h2>
           <ul class="footer-links-list">
             <li><a href={lang === 'es' ? '/servicios/notaria/' : '/en/services/notaria/'}>{lang === 'es' ? 'Notaría Pública' : 'Public Notary'}</a></li>
             <li><a href={lang === 'es' ? '/servicios/traducciones/' : '/en/services/traducciones/'}>{lang === 'es' ? 'Traducciones Certificadas' : 'Certified Translations'}</a></li>
@@ -416,7 +482,7 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
 
         <!-- Col 3: Navigation & Resources -->
         <div class="footer-col">
-          <h4 class="footer-col-title">{lang === 'es' ? 'Navegación' : 'Navigation'}</h4>
+          <h2 class="footer-col-title">{lang === 'es' ? 'Navegación' : 'Navigation'}</h2>
           <ul class="footer-links-list">
             <li><a href={`${homeLink}#hero`}>{t("nav.home")}</a></li>
             <li><a href={lang === 'es' ? '/marilyn-paladinez/' : '/en/marilyn-paladinez/'}>{lang === 'es' ? 'Sobre Marilyn Paladinez' : 'About Marilyn Paladinez'}</a></li>
@@ -429,7 +495,7 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
 
         <!-- Col 4: Social & Follow -->
         <div class="footer-col">
-          <h4 class="footer-col-title">{lang === 'es' ? 'Síguenos' : 'Follow Us'}</h4>
+          <h2 class="footer-col-title">{lang === 'es' ? 'Síguenos' : 'Follow Us'}</h2>
           <p class="footer-social-intro">{lang === 'es' ? 'Conéctate con nosotros en redes sociales:' : 'Connect with us on social media:'}</p>
           <div class="footer-social-row">
             <a href="https://www.facebook.com/profile.php?id=61550670802804" target="_blank" rel="noopener" class="social-btn-icon social-facebook" aria-label="Facebook">
@@ -460,6 +526,11 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
           {lang === 'es'
             ? 'MAPA Business & Financial Services LLC y Marilyn Paladinez ofrecen asesoría estratégica financiera, preparación de documentos, trámites de ITIN (Agente Tramitador Certificado CAA del IRS), preparación de impuestos, traducciones certificadas y servicios de notaría pública en New Jersey. No somos una firma de abogados ni ofrecemos asesoría ni representación legal. Nuestro trabajo se realiza con estricto apego a las leyes estatales y federales bajo las instrucciones de nuestros clientes.'
             : 'MAPA Business & Financial Services LLC and Marilyn Paladinez provide strategic financial guidance, document preparation, ITIN applications (IRS Certified Acceptance Agent / CAA), tax preparation, certified translations, and notary public services in New Jersey. We are not an attorney or a law firm and do not provide legal advice or legal representation. Our services are conducted in strict compliance with state and federal laws under our clients’ direct instructions.'}
+        </p>
+        <p class="disclaimer-text notary-notice">
+          {lang === 'es'
+            ? 'Aviso del notario público: No soy abogada con licencia para ejercer la abogacía y no puedo dar asesoría legal sobre inmigración ni sobre ningún otro asunto legal, ni aceptar honorarios por asesoría legal.'
+            : 'Notary public notice: I am not an attorney licensed to practice law and may not give legal advice about immigration or any other legal matter or accept fees for legal advice.'}
         </p>
       </div>
 

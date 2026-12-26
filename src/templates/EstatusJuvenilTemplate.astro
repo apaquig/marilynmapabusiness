@@ -599,7 +599,7 @@ const schema = {
                 <span class="success-icon">✅</span>
                 <strong>{lang === 'es' ? '¡Mensaje Enviado con Éxito!' : 'Message Sent Successfully!'}</strong>
                 <p>{lang === 'es' ? 'Marilyn y el equipo de MAPA Business se comunicarán contigo a la brevedad.' : 'Marilyn and the MAPA Business team will contact you shortly.'}</p>
-                <a href={WHATSAPP_URL} target="_blank" class="btn btn-whatsapp w-full" style="margin-top:12px;">
+                <a href={WHATSAPP_URL} target="_blank" rel="noopener" class="btn btn-whatsapp w-full" style="margin-top:12px;">
                   💬 {lang === 'es' ? 'Escribir por WhatsApp Ahora' : 'Chat on WhatsApp Now'}
                 </a>
               </div>
@@ -708,7 +708,7 @@ const schema = {
               <a href="tel:+18626228339" class="btn btn-red btn-lg">
                 📞 {lang === 'es' ? 'Llamar al (862) 622-8339' : 'Call (862) 622-8339'}
               </a>
-              <a href={WHATSAPP_URL} target="_blank" class="btn btn-whatsapp btn-lg">
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
                 💬 {lang === 'es' ? 'Consultar por WhatsApp' : 'Chat on WhatsApp'}
               </a>
             </div>
