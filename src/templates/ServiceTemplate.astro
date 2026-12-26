@@ -46,8 +46,8 @@ const serviceDesc = t(`services.${service.slug}.desc`);
 // High-CTR title & description hooks for core services
 const customServiceTitles: Record<string, { es: string; en: string }> = {
   'traducciones': {
-    es: 'Traducciones Certificadas para USCIS en NJ | MAPA Business',
-    en: 'USCIS Certified Translations in New Jersey | MAPA Business'
+    es: 'Traducción Certificada en Newark, NJ para USCIS | MAPA',
+    en: 'Certified Translation in Newark, NJ for USCIS | MAPA'
   },
   'itin': {
     es: 'Trámite de ITIN Number (Agente Autorizado CAA IRS) | MAPA Business',
@@ -70,8 +70,8 @@ const customServiceTitles: Record<string, { es: string; en: string }> = {
     en: 'Work Permit Application Form I-765 NJ | MAPA Business'
   },
   'licencias-de-conducir': {
-    es: 'Licencia de Conducir en New Jersey (6 Puntos de Identificación) | MAPA',
-    en: 'New Jersey Drivers License Assistance | MAPA Business'
+    es: '6 Puntos para la Licencia de Conducir en NJ: Documentos | MAPA',
+    en: 'NJ Driver License 6 Points of ID: Document List | MAPA'
   },
   'bookkeeping': {
     es: 'Creación de LLC y Bookkeeping en NJ | MAPA Business',
@@ -84,6 +84,10 @@ const customServiceTitles: Record<string, { es: string; en: string }> = {
 };
 
 const customServiceDescs: Record<string, { es: string; en: string }> = {
+  'licencias-de-conducir': {
+    es: '¿Cuáles son los 6 puntos para la licencia en NJ? Tabla de documentos y puntos, comprobante de domicilio e ITIN. Te ayudamos en español: (862) 622-8339.',
+    en: 'What are the 6 points of ID for a NJ driver license? Document and point table, proof of address and ITIN. Call (862) 622-8339.'
+  },
   'traducciones': {
     es: 'Traducciones oficiales y certificadas español-inglés aceptadas por USCIS, cortes y escuelas en New Jersey. Rápido y confiable. Llama al (862) 622-8339.',
     en: 'Official certified translations accepted by USCIS, courts, and institutions in NJ. Accurate and fast. Call (862) 622-8339.'
@@ -222,7 +226,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
     </p>
     <div class="btn-group">
       <a href={`tel:${PHONE_HREF}`} class="btn btn-red"><span>{t("contact.btn_call")}</span> {PHONE}</a>
-      <a href={`https://wa.me/${PHONE_HREF}?text=Hola%20Marilyn%2C%20necesito%20${encodeURIComponent(serviceName)}.`} target="_blank" class="btn btn-wa">💬 WhatsApp</a>
+      <a href={`https://wa.me/${PHONE_HREF}?text=Hola%20Marilyn%2C%20necesito%20${encodeURIComponent(serviceName)}.`} target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp</a>
     </div>
   </div>
 
@@ -282,7 +286,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
     <div class="btn-group" style="margin-top: 20px;">
       <a href={`${homeLink}#contacto`} class="btn btn-red"><span>{t("about.btn_schedule")}</span></a>
       <a href={`tel:${PHONE_HREF}`} class="btn btn-phone">📞 Llamar: {PHONE}</a>
-      <a href={`https://wa.me/${PHONE_HREF}?text=Hola%20Marilyn%2C%20necesito%20${encodeURIComponent(serviceName)}.`} target="_blank" class="btn btn-wa">💬 Hablar por WhatsApp</a>
+      <a href={`https://wa.me/${PHONE_HREF}?text=Hola%20Marilyn%2C%20necesito%20${encodeURIComponent(serviceName)}.`} target="_blank" rel="noopener" class="btn btn-wa">💬 Hablar por WhatsApp</a>
     </div>
   </div>
 </BaseLayout>

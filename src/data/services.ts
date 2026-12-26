@@ -97,7 +97,7 @@ export const services: Service[] = [
     keywords: ["licencia de conducir", "driver license", "NJ MVC", "licencia NJ", "manejar legal"],
     faqs: [
       { question: "¿Puede un migrante obtener licencia de conducir en NJ?", answer: "Sí. New Jersey permite a migrantes sin status legal obtener una licencia de conducir con los documentos correctos bajo la ley de licencias inclusivas." },
-      { question: "¿Qué documentos necesito para la licencia en NJ?", answer: "Necesitas 6 puntos de identificación, comprobante de domicilio en NJ y número de seguro social o ITIN. Te ayudamos a reunir todo." },
+      { question: "¿Qué documentos necesito para la licencia en NJ?", answer: "Necesitas documentos de identidad que sumen 6 puntos (al menos uno primario y uno secundario), un comprobante de domicilio en NJ y tu Seguro Social o ITIN. Si no tienes ninguno de los dos, existe una declaración jurada de la MVC. Te ayudamos a reunir todo." },
     ],
     schemaType: "LegalService",
   },

@@ -6,7 +6,7 @@ const { lang } = Astro.props;
 const es = lang === 'es';
 const path = es ? '/es/contacto/' : '/en/contact/';
 const title = es ? 'Contacta con MAPA' : 'Contact MAPA';
-const description = es ? 'Selecciona tus servicios y envía tu consulta al equipo de MAPA.' : 'Select your services and send your inquiry to the MAPA team.';
+const description = es ? 'Contacta a MAPA Business en Newark, NJ: elige tus servicios y envía tu consulta sobre notaría, ITIN, taxes o traducciones. (862) 622-8339.' : 'Contact MAPA Business in Newark, NJ: choose your services and send your question about notary, ITIN, taxes or translations. (862) 622-8339.';
 ---
 <BaseLayout collectsContactInformation lang={lang} title={`${title} | MAPA Business & Financial Services LLC`} description={description} canonical={`https://marilynmapabusiness.com${path}`} currentPath={path}>
   <div class="breadcrumb"><a href={es ? '/' : '/en/'}>{es ? 'Inicio' : 'Home'}</a><span>›</span><span>{es ? 'Contacto' : 'Contact'}</span></div>

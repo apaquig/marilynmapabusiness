@@ -12,6 +12,7 @@ export interface Post {
     en: string;
   };
   date: string;
+  updated?: string; // set when the content is materially revised
   author: string;
   category: {
     es: string;
@@ -1386,7 +1387,7 @@ export const posts: Post[] = [
         <p>El IRS indica que una solicitud suele tardar aproximadamente <strong>7 semanas</strong> en ser procesada en temporada regular, y entre <strong>9 a 11 semanas</strong> durante la temporada alta de impuestos (del 15 de enero al 30 de abril) o si la solicitud se envía desde el extranjero.</p>
 
         <h2>¿Puedo sacar un ITIN para abrir una LLC?</h2>
-        <p>El ITIN y una LLC son conceptos distintos. Un ITIN es un número tributario personal emitido por el IRS, mientras que una LLC es una estructura empresarial estatal. El IRS especifica que no emite ITIN exclusivamente para abrir negocios. Para iniciar una empresa, te orientamos con la <a href="/servicios/llc/">creación de LLC en New Jersey</a>, obtención de EIN y <a href="/servicios/bookkeeping/">servicios de bookkeeping</a>.</p>
+        <p>El ITIN y una LLC son conceptos distintos. Un ITIN es un número tributario personal emitido por el IRS, mientras que una LLC es una estructura empresarial estatal. El IRS especifica que no emite ITIN exclusivamente para abrir negocios. Para iniciar una empresa, te orientamos con la <a href="/servicios/bookkeeping/">creación de LLC en New Jersey</a>, obtención de EIN y <a href="/servicios/bookkeeping/">servicios de bookkeeping</a>.</p>
 
         <h2>ITIN vs EIN vs Social Security: Diferencias Clave</h2>
         <ul>
@@ -1424,7 +1425,7 @@ export const posts: Post[] = [
         <ul>
           <li>📍 <strong>Dirección:</strong> 20 Bloomfield Place, Newark, NJ 07104</li>
           <li>📞 <strong>Teléfono:</strong> <a href="tel:+18626228339">(862) 622-8339</a></li>
-          <li>💬 <strong>WhatsApp:</strong> <a href="https://wa.me/18626228339?text=Hola%20Marilyn%2C%20necesito%20ayuda%20para%20sacar%20o%20renovar%20mi%20ITIN." target="_blank">Enviar mensaje por WhatsApp</a></li>
+          <li>💬 <strong>WhatsApp:</strong> <a href="https://wa.me/18626228339?text=Hola%20Marilyn%2C%20necesito%20ayuda%20para%20sacar%20o%20renovar%20mi%20ITIN." target="_blank" rel="noopener">Enviar mensaje por WhatsApp</a></li>
           <li>🌐 <strong>Página del Servicio:</strong> <a href="/servicios/itin/">Conoce nuestro servicio de ITIN en New Jersey</a></li>
         </ul>
       `,
@@ -1528,7 +1529,7 @@ export const posts: Post[] = [
         <p>The IRS typically takes approximately <strong>7 weeks</strong> during standard periods, and <strong>9 to 11 weeks</strong> during peak tax season (January 15 to April 30) or for applications submitted from abroad.</p>
 
         <h2>Can I Get an ITIN to Open an LLC?</h2>
-        <p>An ITIN and an LLC are different concepts. An ITIN is an individual tax ID, while an LLC is a state business entity. We assist entrepreneurs with <a href="/en/services/llc/">New Jersey LLC formation</a>, EIN registration, and <a href="/en/services/bookkeeping/">bookkeeping services</a>.</p>
+        <p>An ITIN and an LLC are different concepts. An ITIN is an individual tax ID, while an LLC is a state business entity. We assist entrepreneurs with <a href="/en/services/bookkeeping/">New Jersey LLC formation</a>, EIN registration, and <a href="/en/services/bookkeeping/">bookkeeping services</a>.</p>
 
         <h2>ITIN vs EIN vs Social Security: Key Differences</h2>
         <ul>
@@ -1561,7 +1562,7 @@ export const posts: Post[] = [
         <ul>
           <li>📍 <strong>Office Address:</strong> 20 Bloomfield Place, Newark, NJ 07104</li>
           <li>📞 <strong>Phone:</strong> <a href="tel:+18626228339">(862) 622-8339</a></li>
-          <li>💬 <strong>WhatsApp:</strong> <a href="https://wa.me/18626228339?text=Hello%20Marilyn%2C%20I%20need%20help%20applying%20for%20or%20renewing%20my%20ITIN." target="_blank">Direct WhatsApp Message</a></li>
+          <li>💬 <strong>WhatsApp:</strong> <a href="https://wa.me/18626228339?text=Hello%20Marilyn%2C%20I%20need%20help%20applying%20for%20or%20renewing%20my%20ITIN." target="_blank" rel="noopener">Direct WhatsApp Message</a></li>
           <li>🌐 <strong>Service Page:</strong> <a href="/en/services/itin/">Learn more about our ITIN services in New Jersey</a></li>
         </ul>
       `
@@ -1570,12 +1571,12 @@ export const posts: Post[] = [
   {
     slug: "estatus-juvenil-new-jersey",
     title: {
-      es: "Estatus Juvenil en New Jersey | Visa Juvenil SIJS | MAPA Business & Financial Services LLC",
-      en: "Special Immigrant Juvenile Status in New Jersey | SIJS Visa | MAPA Business & Financial Services LLC"
+      es: "Estatus Juvenil SIJS en New Jersey: guía para familias | MAPA Business & Financial Services LLC",
+      en: "Special Immigrant Juvenile Status in New Jersey: a family guide | MAPA Business & Financial Services LLC"
     },
     excerpt: {
-      es: "¿Tu hijo o un joven de tu familia tiene menos de 21 años? Conoce información sobre Estatus Juvenil SIJS en New Jersey. Consulta gratuita con MAPA Business & Financial Services LLC.",
-      en: "Is your child or a youth in your family under 21? Learn about Special Immigrant Juvenile Status (SIJS) in New Jersey. Free consultation with MAPA Business & Financial Services LLC."
+      es: "Guía sobre el Estatus Juvenil SIJS en New Jersey: quién puede calificar, edad límite de 21 años y qué pasos se dan antes de acudir a USCIS.",
+      en: "Guide to Special Immigrant Juvenile Status (SIJS) in New Jersey: who may qualify, the age limit of 21 and the steps before filing with USCIS."
     },
     date: "2026-09-15",
     author: "Marilyn Paladinez",
@@ -1603,7 +1604,7 @@ export const posts: Post[] = [
             En New Jersey, una persona que todavía no ha cumplido 21 años puede, dependiendo de sus circunstancias, solicitar ante la Corte de Familia las determinaciones necesarias para un caso de Estatus Especial de Inmigrante Juvenil. Por eso, si el joven tiene <strong>17, 18, 19 o 20 años</strong>, no conviene esperar hasta acercarse al cumpleaños número 21 para comenzar a buscar información.
           </p>
           <a href="tel:+18626228339" style="display:inline-block;background:#cc0000;color:#ffffff;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;margin-right:10px;">📞 Llamar al (862) 622-8339</a>
-          <a href="https://wa.me/18626228339?text=Hola%20Marilyn%2C%20quisiera%20informaci%C3%B3n%20sobre%20Estatus%20Juvenil%20SIJS." target="_blank" style="display:inline-block;background:#25d366;color:#ffffff;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;">💬 WhatsApp Directo</a>
+          <a href="https://wa.me/18626228339?text=Hola%20Marilyn%2C%20quisiera%20informaci%C3%B3n%20sobre%20Estatus%20Juvenil%20SIJS." target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#ffffff;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;">💬 WhatsApp Directo</a>
         </div>
 
         <h2>¿Qué es el Estatus Juvenil o SIJS?</h2>
@@ -1715,7 +1716,7 @@ export const posts: Post[] = [
           <li>📍 <strong>Oficina Principal:</strong> 20 Bloomfield Place, Newark, NJ 07104</li>
           <li>📞 <strong>Teléfono Directo:</strong> (862) 622-8339</li>
           <li>💬 <strong>WhatsApp Directo:</strong> Asistencia personalizada en español</li>
-          <li>🌐 <strong>Página Dedicada:</strong> <a href="/estatus-juvenil-new-jersey/">Conoce todos los detalles sobre Estatus Juvenil en NJ</a></li>
+          <li>🌐 <strong>Página Dedicada:</strong> <a href="/servicios/estatus-juvenil-new-jersey/">Conoce todos los detalles sobre Estatus Juvenil en NJ</a></li>
         </ul>
       `,
       en: `
@@ -1730,7 +1731,7 @@ export const posts: Post[] = [
             In New Jersey, an individual under 21 may, depending on circumstances, petition the Family Court for necessary SIJS findings. If the youth is <strong>17, 18, 19, or 20 years old</strong>, do not wait until nearing their 21st birthday to seek information.
           </p>
           <a href="tel:+18626228339" style="display:inline-block;background:#cc0000;color:#ffffff;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;margin-right:10px;">📞 Call (862) 622-8339</a>
-          <a href="https://wa.me/18626228339?text=Hello%20Marilyn%2C%20I%20would%20like%20information%20about%20SIJS%20in%20New%20Jersey." target="_blank" style="display:inline-block;background:#25d366;color:#ffffff;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;">💬 Direct WhatsApp</a>
+          <a href="https://wa.me/18626228339?text=Hello%20Marilyn%2C%20I%20would%20like%20information%20about%20SIJS%20in%20New%20Jersey." target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#ffffff;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;">💬 Direct WhatsApp</a>
         </div>
 
         <h2>What is Special Immigrant Juvenile Status (SIJS)?</h2>
@@ -1786,7 +1787,7 @@ export const posts: Post[] = [
           <li>📍 <strong>Main Office:</strong> 20 Bloomfield Place, Newark, NJ 07104</li>
           <li>📞 <strong>Direct Phone:</strong> (862) 622-8339</li>
           <li>💬 <strong>WhatsApp:</strong> Personalized Spanish & English guidance</li>
-          <li>🌐 <strong>Dedicated Page:</strong> <a href="/en/estatus-juvenil-new-jersey/">View full SIJS guide & book a consultation</a></li>
+          <li>🌐 <strong>Dedicated Page:</strong> <a href="/en/services/estatus-juvenil-new-jersey/">View full SIJS guide & book a consultation</a></li>
         </ul>
       `
     }
@@ -2086,8 +2087,8 @@ export const posts: Post[] = [
   {
     slug: "permiso-de-trabajo-ead-usa",
     title: {
-      es: "¿Qué es un Permiso de Trabajo (EAD) en Estados Unidos y cómo obtenerlo en 2026?",
-      en: "What is a Work Permit (EAD) in the United States and How to Get It in 2026?"
+      es: "¿Qué es un Permiso de Trabajo (EAD) en Estados Unidos y cómo obtenerlo?",
+      en: "What is a Work Permit (EAD) in the United States and How to Get It?"
     },
     excerpt: {
       es: "Descubre qué es el Permiso de Trabajo (EAD), quién califica, los requisitos necesarios y cómo solicitarlo con éxito ante USCIS en 2026.",
@@ -2400,6 +2401,7 @@ export const posts: Post[] = [
       en: "Clear guide on New Jersey's inclusive licensing law and how to gather your mandatory 6 points of identification."
     },
     date: "2026-05-24",
+    updated: "2026-12-26",
     author: "Marilyn Paladinez",
     category: {
       es: "Trámites de Tránsito",
@@ -2424,15 +2426,17 @@ export const posts: Post[] = [
 
         <h3>Ejemplos de Documentos y sus Puntos:</h3>
         <ul>
-          <li><strong>Pasaporte Extranjero Vigente (4 puntos):</strong> Debe estar vigente y contar con tu foto.</li>
-          <li><strong>Matrícula Consular Vigente (4 puntos):</strong> Emitida por consulados autorizados como el de México, Ecuador, Colombia, etc.</li>
-          <li><strong>Acta de Nacimiento de tu país traducida (2 puntos):</strong> Debe ser traducción certificada oficial.</li>
-          <li><strong>Tarjeta de Identificación Escolar con foto (2 puntos):</strong> Acompañada de registro de calificaciones.</li>
-          <li><strong>Licencia de conducir de tu país de origen (2 puntos):</strong> Acompañada de foto y traducción certificada si no está en inglés.</li>
+          <li><strong>Pasaporte de tu país (4 puntos, primario)</strong></li>
+          <li><strong>Identificación emitida por un consulado o gobierno nacional (4 puntos, primario)</strong></li>
+          <li><strong>Acta de nacimiento original de cualquier país (4 puntos, primario)</strong> Con traducción certificada si no está en inglés.</li>
+          <li><strong>Licencia de conducir con foto de otro país (4 puntos, primario)</strong> Debe ir junto con otro documento de gobierno.</li>
+          <li><strong>Acta de matrimonio o sentencia de divorcio (3 puntos, secundario)</strong></li>
+          <li><strong>Diploma de secundaria o universidad (1 punto, secundario)</strong></li>
         </ul>
+        <p>Necesitas al menos un documento primario y uno secundario. Mira la <a href="/servicios/licencias-de-conducir/">tabla de los 6 puntos para la licencia</a>.</p>
 
         <h2>Comprobante de Domicilio en New Jersey</h2>
-        <p>Además de los 6 puntos de identidad, debes probar que resides en el estado de New Jersey aportando un comprobante de domicilio que tenga menos de 90 días de emitido. Los documentos aceptados incluyen:</p>
+        <p>Además de los 6 puntos de identidad, debes probar que resides en el estado de New Jersey con un comprobante de domicilio que muestre tu nombre y dirección; en general debe ser del último año. Los documentos aceptados incluyen:</p>
         <ul>
           <li>Un contrato de arrendamiento o extracto bancario reciente.</li>
           <li>Facturas de servicios públicos (agua, gas, electricidad, teléfono móvil).</li>
@@ -2460,15 +2464,17 @@ export const posts: Post[] = [
 
         <h3>Examples of Documents and Their Points:</h3>
         <ul>
-          <li><strong>Valid Foreign Passport (4 points):</strong> Must be valid and have your photo.</li>
-          <li><strong>Valid Consular ID (4 points):</strong> Issued by authorized consulates such as Mexico, Ecuador, Colombia, etc.</li>
-          <li><strong>Translated birth certificate from your country (2 points):</strong> Must be an official certified translation.</li>
-          <li><strong>School ID card with photo (2 points):</strong> Accompanied by official transcripts.</li>
-          <li><strong>Driver's license from your home country (2 points):</strong> With photo and certified translation if not in English.</li>
+          <li><strong>Passport from your country (4 points, primary)</strong></li>
+          <li><strong>ID card issued by a consulate or national government (4 points, primary)</strong></li>
+          <li><strong>Original birth certificate from any country (4 points, primary)</strong> With a certified translation if not in English.</li>
+          <li><strong>Photo driver license from another country (4 points, primary)</strong> Must be presented with another government-issued document.</li>
+          <li><strong>Marriage certificate or divorce decree (3 points, secondary)</strong></li>
+          <li><strong>High school or college diploma (1 point, secondary)</strong></li>
         </ul>
+        <p>You need at least one primary and one secondary document. See the <a href="/en/services/licencias-de-conducir/">6 points of ID table</a>.</p>
 
         <h2>Proof of Address in New Jersey</h2>
-        <p>In addition to the 6 points of ID, you must prove that you reside in the state of New Jersey by providing a proof of address issued within the last 90 days. Accepted documents include:</p>
+        <p>In addition to the 6 points of ID, you must prove that you reside in the state of New Jersey with one proof of address showing your name and address, generally from the past year. Accepted documents include:</p>
         <ul>
           <li>A recent lease agreement or bank statement.</li>
           <li>Utility bills (water, gas, electricity, mobile phone).</li>

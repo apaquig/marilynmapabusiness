@@ -269,7 +269,7 @@ const getSlideKey = (slug: string) => {
         <div class="hero-ecosystem">
           <!-- Central Portrait of Marilyn -->
           <div class="portrait-frame">
-            <img src="/marilyn-paladinez-mapa-business-newark-nj.webp" alt={lang === 'es' ? 'Marilyn Paladinez, notaria pública y estratega financiera en Newark, NJ' : 'Marilyn Paladinez, notary public and financial strategist in Newark, NJ'} class="portrait-img" />
+            <img src="/marilyn-paladinez-mapa-business-newark-nj.webp" alt={lang === 'es' ? 'Marilyn Paladinez, notaria pública y estratega financiera en Newark, NJ' : 'Marilyn Paladinez, notary public and financial strategist in Newark, NJ'} class="portrait-img" fetchpriority="high" width="1536" height="1024" />
 
             <!-- Mobile Dynamic Services Stream (Floating & Scaling Carousel in Hero) -->
             <div class="hero-stream-mobile" aria-label="Servicios destacados">
@@ -524,10 +524,10 @@ const getSlideKey = (slug: string) => {
             </div>
           </div>
           <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;">
-            <a href={lang === 'es' ? '/es/sobre-mapa-business-and-financial-services/' : '/en/about-mapa-business-and-financial-services/'} class="btn btn-red">
+            <a href={lang === 'es' ? '/marilyn-paladinez/' : '/en/marilyn-paladinez/'} class="btn btn-red">
               📖 {lang === 'es' ? 'Conocer Nuestra Historia' : 'Read Our Full Story'}
             </a>
-            <a href="https://wa.me/18626228339" target="_blank" class="btn btn-whatsapp">💬 {t("about.btn_whatsapp")}</a>
+            <a href="https://wa.me/18626228339" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 {t("about.btn_whatsapp")}</a>
             <a href="#contacto" class="btn btn-outline">📅 {t("about.btn_schedule")}</a>
           </div>
         </div>
@@ -641,7 +641,7 @@ const getSlideKey = (slug: string) => {
             </div>
           </div>
           <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap;">
-            <a href="https://wa.me/18626228339?text=Hola%2C%20quiero%20agendar%20una%20cita." target="_blank" class="btn btn-whatsapp">{t("contact.btn_whatsapp")}</a>
+            <a href="https://wa.me/18626228339?text=Hola%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener" class="btn btn-whatsapp">{t("contact.btn_whatsapp")}</a>
             <a href="tel:+18626228339" class="btn btn-outline">{t("contact.btn_call")}</a>
           </div>
           <div class="contact-social-area">
@@ -695,7 +695,7 @@ const getSlideKey = (slug: string) => {
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
             </svg>
-            <input type="text" id="citySearch" class="search-input" placeholder={t("coverage.search_placeholder")} />
+            <input type="text" id="citySearch" aria-label={t("coverage.search_placeholder")} class="search-input" placeholder={t("coverage.search_placeholder")} />
           </div>
 
           <ul class="city-list" id="cityList">

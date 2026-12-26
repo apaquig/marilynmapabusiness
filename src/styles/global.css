@@ -5349,3 +5349,9 @@ html.light-mode .conversion-banner-text p {
     gap: 28px !important;
   }
 }
+
+/* Tablas en páginas de servicio */
+.service-rich-text table { width: 100%; border-collapse: collapse; margin-bottom: 25px; color: #333333; }
+.service-rich-text th, .service-rich-text td { border: 1px solid #dddddd; padding: 10px 12px; text-align: left; line-height: 1.5; }
+.service-rich-text th { background: #f3f3f3; color: #0f0f0f; }
+.service-rich-text td:last-child, .service-rich-text th:last-child { text-align: center; width: 80px; }
