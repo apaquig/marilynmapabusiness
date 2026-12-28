@@ -14,6 +14,27 @@ export interface PostAnswers {
 }
 
 export const postAnswers: Record<string, PostAnswers> = {
+  "estafas-irs-taxes-2027-como-protegerte-newark-nj": {
+    summary: { es: "Para la temporada de taxes 2027 el IRS advierte de correos y textos falsos, llamadas con voces de inteligencia artificial, consejos falsos en redes y preparadores fantasma. El IRS normalmente escribe primero por carta y nunca pide pagar con tarjetas de regalo. Protege tu reembolso con un IP PIN (también con ITIN) y reporta a phishing@irs.gov.", en: "For the 2027 tax season the IRS warns about fake emails and texts, AI-voice phone calls, bad advice on social media and ghost preparers. The IRS usually writes first by mail and never asks for gift cards. Protect your refund with an IP PIN (also available with an ITIN) and report to phishing@irs.gov." },
+    faq: {
+      es: [
+        { q: "¿Cómo sé si una llamada es realmente del IRS?", a: "El IRS normalmente te contacta primero por carta, no exige pago inmediato por teléfono, no amenaza con arresto y no pide pagar con tarjetas de regalo o transferencias." },
+        { q: "¿Qué es el IP PIN del IRS?", a: "Es un número de 6 dígitos que cambia cada año. Sin él nadie puede presentar una declaración con tu SSN o ITIN. Se pide en IRS.gov con la herramienta Get an IP PIN." },
+        { q: "¿Puedo pedir un IP PIN con ITIN?", a: "Sí. Lo puede pedir cualquier persona con SSN o ITIN que pueda verificar su identidad." },
+        { q: "¿Dónde reporto una estafa del IRS?", a: "Reenvía correos o mensajes falsos a phishing@irs.gov, reporta fraudes en IRS.gov/SubmitATip y, si te robaron la identidad, sigue los pasos de IRS.gov/idtheft." }
+      ],
+      en: [
+        { q: "How do I know a call is really from the IRS?", a: "The IRS generally contacts you first by mail, does not demand immediate payment by phone, does not threaten arrest and does not ask for gift cards or wire transfers." },
+        { q: "What is the IRS IP PIN?", a: "It is a 6-digit number that changes every year. Without it no one can file a return with your SSN or ITIN. Request it at IRS.gov with the Get an IP PIN tool." },
+        { q: "Can I get an IP PIN with an ITIN?", a: "Yes. Anyone with an SSN or ITIN who can verify their identity can request one." },
+        { q: "Where do I report an IRS scam?", a: "Forward fake emails or messages to phishing@irs.gov, report fraud at IRS.gov/SubmitATip and, if your identity was stolen, follow the steps at IRS.gov/idtheft." }
+      ]
+    },
+    sources: [
+      { name: "IRS – Dirty Dozen tax scams for 2026", url: "https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats" },
+      { name: "IRS – Get an Identity Protection PIN", url: "https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin" }
+    ]
+  },
   "eitc-credito-por-ingreso-del-trabajo-2027-newark-nj": {
     summary: { es: "En la declaración del año 2026 (que se presenta en 2027) el EITC llega hasta $8,231 con 3 o más hijos, $7,316 con 2, $4,427 con 1 y $664 sin hijos. Requiere ingresos de trabajo, Seguro Social válido para trabajar e ingresos por inversiones de $12,200 o menos. Con ITIN no se puede pedir. Los reembolsos con EITC no salen antes de mediados de febrero.", en: "On the 2026 return (filed in 2027) the EITC reaches $8,231 with 3 or more children, $7,316 with 2, $4,427 with 1 and $664 with none. It requires earned income, a work-valid Social Security number and investment income of $12,200 or less. ITIN filers cannot claim it. EITC refunds are not issued before mid-February." },
     faq: {
