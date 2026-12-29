@@ -14,6 +14,30 @@ export interface PostAnswers {
 }
 
 export const postAnswers: Record<string, PostAnswers> = {
+  "itin-vence-31-diciembre-2026-como-renovarlo-newark-nj": {
+    summary: { es: "El 31 de diciembre de 2026 vence el ITIN que no se usó en ninguna declaración federal de 2023, 2024 y 2025. Solo tienes que renovarlo si vas a usarlo en una declaración. Se hace con el Form W-7, junto con tus taxes, y tarda unas 7 semanas (9 a 11 en temporada alta). Con un Agente CAA no envías tu pasaporte por correo.", en: "On December 31, 2026, ITINs not used on any federal return for 2023, 2024 and 2025 expire. You only need to renew if you will use it on a return. You renew with Form W-7, together with your taxes, and it takes about 7 weeks (9 to 11 in peak season). With a CAA you do not mail your passport." },
+    faq: {
+      es: [
+        { q: "¿Qué ITIN vence el 31 de diciembre de 2026?", a: "El que no se incluyó en ninguna declaración federal de impuestos de los años 2023, 2024 y 2025. Si aparece en al menos una, no vence en esa fecha." },
+        { q: "¿Tengo que renovar mi ITIN antes del 31 de diciembre?", a: "No. Solo se renueva si venció y lo vas a usar en una declaración federal. La renovación se envía junto con la declaración, normalmente al preparar tus taxes en 2027." },
+        { q: "¿Cuánto tarda renovar el ITIN?", a: "El IRS pide esperar unas 7 semanas, y de 9 a 11 semanas entre el 15 de enero y el 30 de abril." },
+        { q: "¿Tengo que enviar mi pasaporte por correo al IRS?", a: "No, si renuevas con un Agente Certificador (CAA) del IRS, que verifica tus documentos originales y te los devuelve." },
+        { q: "¿Qué pasa si declaro con un ITIN vencido?", a: "El IRS advierte que la declaración puede tardar más y que quizá no puedas recibir ciertos créditos hasta renovarlo." }
+      ],
+      en: [
+        { q: "Which ITINs expire on December 31, 2026?", a: "Those not included on any federal tax return for tax years 2023, 2024 and 2025. If yours is on at least one, it does not expire on that date." },
+        { q: "Do I have to renew my ITIN before December 31?", a: "No. You renew only if it expired and you will use it on a federal return. The renewal is sent with the return, usually when you prepare your taxes in 2027." },
+        { q: "How long does ITIN renewal take?", a: "The IRS says to allow about 7 weeks, and 9 to 11 weeks between January 15 and April 30." },
+        { q: "Do I have to mail my passport to the IRS?", a: "Not if you renew with an IRS Certifying Acceptance Agent (CAA), who verifies your original documents and returns them to you." },
+        { q: "What happens if I file with an expired ITIN?", a: "The IRS warns that the return may take longer and that you may not be able to receive certain credits until you renew." }
+      ]
+    },
+    sources: [
+      { name: "IRS – How to renew an ITIN", url: "https://www.irs.gov/tin/itin/how-to-renew-an-itin" },
+      { name: "IRS – Get ready to file your taxes", url: "https://www.irs.gov/individuals/get-ready-to-file-your-taxes" },
+      { name: "IRS – Instructions for Form W-7", url: "https://www.irs.gov/instructions/iw7" }
+    ]
+  },
   "estafas-irs-taxes-2027-como-protegerte-newark-nj": {
     summary: { es: "Para la temporada de taxes 2027 el IRS advierte de correos y textos falsos, llamadas con voces de inteligencia artificial, consejos falsos en redes y preparadores fantasma. El IRS normalmente escribe primero por carta y nunca pide pagar con tarjetas de regalo. Protege tu reembolso con un IP PIN (también con ITIN) y reporta a phishing@irs.gov.", en: "For the 2027 tax season the IRS warns about fake emails and texts, AI-voice phone calls, bad advice on social media and ghost preparers. The IRS usually writes first by mail and never asks for gift cards. Protect your refund with an IP PIN (also available with an ITIN) and report to phishing@irs.gov." },
     faq: {
