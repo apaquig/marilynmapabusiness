@@ -170,23 +170,24 @@ export const postAnswers: Record<string, PostAnswers> = {
     ]
   },
   "gastos-deducibles-trabajo-por-cuenta-propia-1099-newark-nj": {
-    summary: { es: "Si trabajas por tu cuenta pagas impuesto sobre tu ganancia, no sobre todo lo que cobras. Puedes descontar gastos de trabajo como millas (72.5 centavos por milla en 2026), herramientas, materiales, la parte de negocio del teléfono, seguros del negocio y comisiones de apps. Guarda recibos y un registro de millas.", en: "If you are self-employed you pay tax on your profit, not on everything you are paid. You can deduct work expenses such as miles (72.5 cents per mile in 2026), tools, materials, the business share of your phone, business insurance and app fees. Keep receipts and a mileage log." },
+    summary: { es: "Si trabajas por tu cuenta pagas impuesto sobre tu ganancia, no sobre todo lo que cobras. Puedes descontar gastos de trabajo como millas (72.5 centavos por milla hasta junio de 2026 y 76 desde julio), herramientas, materiales, la parte de negocio del teléfono, seguros del negocio y comisiones de apps. Guarda recibos y un registro de millas.", en: "If you are self-employed you pay tax on your profit, not on everything you are paid. You can deduct work expenses such as miles (72.5 cents per mile through June 2026 and 76 from July), tools, materials, the business share of your phone, business insurance and app fees. Keep receipts and a mileage log." },
     faq: {
       es: [
-        { q: "¿Cuánto se descuenta por milla en 2026?", a: "72.5 centavos por milla de trabajo, según el IRS." },
+        { q: "¿Cuánto se descuenta por milla en 2026?", a: "72.5 centavos del 1 de enero al 30 de junio y 76 centavos del 1 de julio al 31 de diciembre, según el IRS." },
         { q: "¿Puedo descontar el viaje de mi casa al trabajo?", a: "No, si vas a un solo lugar fijo de trabajo. Sí cuentan las millas entre clientes o trabajos." },
         { q: "¿Qué impuesto paga un trabajador 1099?", a: "Impuesto sobre el ingreso y el impuesto de self-employment de 15.3 % sobre la ganancia neta." },
         { q: "¿Necesito recibos para todo?", a: "Sí. Sin recibos o registros el IRS puede negar la deducción." }
       ],
       en: [
-        { q: "How much is the 2026 mileage rate?", a: "72.5 cents per business mile, according to the IRS." },
+        { q: "How much is the 2026 mileage rate?", a: "72.5 cents from January 1 to June 30 and 76 cents from July 1 to December 31, according to the IRS." },
         { q: "Can I deduct driving from home to work?", a: "Not if you go to one regular workplace. Miles between clients or job sites do count." },
         { q: "What tax does a 1099 worker pay?", a: "Income tax plus 15.3% self-employment tax on net profit." },
         { q: "Do I need receipts for everything?", a: "Yes. Without receipts or records the IRS can deny the deduction." }
       ]
     },
     sources: [
-      { name: "IRS – 2026 business standard mileage rate", url: "https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents" },
+      { name: "IRS – Mileage rate: July 2026 increase and 2027 rate", url: "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027" },
+      { name: "IRS – 2026 business standard mileage rate (January to June)", url: "https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents" },
       { name: "IRS – Instructions for Schedule C (2026)", url: "https://www.irs.gov/instructions/i1040sc" }
     ]
   },

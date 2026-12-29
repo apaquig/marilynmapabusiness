@@ -1,0 +1,24 @@
+---
+import { ui } from '../../data/taxes';
+import type { Lang } from '../../data/taxes/types';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = ui[lang];
+const about = lang === 'es' ? '/marilyn-paladinez/' : '/en/marilyn-paladinez/';
+---
+<section class="tx-sec tx-process">
+  <div class="tx-wrap">
+    <h2>{c.processH}</h2>
+    <ol class="tx-steps">
+      {c.process.map((s) => <li><h3>{s.t}</h3><p>{s.d}</p></li>)}
+    </ol>
+    <div class="tx-who">
+      <img src="/images/taxes/preparadora-de-impuestos-en-espanol-newark-nj-640.webp" width="640" height="427" loading="lazy" alt={c.whoAlt} />
+      <div>
+        <h2>{c.who}</h2>
+        <p>{c.whoText}</p>
+        <a class="tx-link" href={about}>{c.whoLink}</a>
+      </div>
+    </div>
+  </div>
+</section>

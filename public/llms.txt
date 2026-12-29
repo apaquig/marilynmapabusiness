@@ -28,6 +28,10 @@
 - [Poderes Notariales](https://marilynmapabusiness.com/servicios/poderes-notariales/): preparación y notarización de poderes a partir de la información del cliente, con apoyo para la apostilla ante la entidad oficial (en NJ, DORES del Departamento del Tesoro). No sustituye a un abogado.
 - [Traducciones Certificadas](https://marilynmapabusiness.com/servicios/traducciones/): traducciones español-inglés para USCIS, escuelas e instituciones.
 - [Taxes / Impuestos](https://marilynmapabusiness.com/servicios/taxes/): declaraciones federales y de New Jersey para personas y pequeños negocios.
+  - [Declaración de impuestos personales](https://marilynmapabusiness.com/servicios/declaracion-impuestos-personales/): quién declara, deducciones, créditos, dependientes y ejemplos con cantidades del año tributario 2026. English: https://marilynmapabusiness.com/en/services/declaracion-impuestos-personales/
+  - [Taxes con ITIN](https://marilynmapabusiness.com/servicios/taxes-con-itin/): diferencia entre ITIN y SSN, Formulario W-7, renovación, y qué créditos aplican o no con ITIN. English: https://marilynmapabusiness.com/en/services/taxes-con-itin/
+  - [Taxes para trabajadores independientes 1099](https://marilynmapabusiness.com/servicios/taxes-trabajadores-independientes-1099/): Schedule C, impuesto por cuenta propia, gastos deducibles, millas y pagos trimestrales. English: https://marilynmapabusiness.com/en/services/taxes-trabajadores-independientes-1099/
+  - [Taxes para LLC](https://marilynmapabusiness.com/servicios/taxes-para-llc/): formularios 1040, 1065, 1120-S y 1120, fechas, contabilidad y obligaciones anuales en New Jersey. English: https://marilynmapabusiness.com/en/services/taxes-para-llc/
 - [ITIN](https://marilynmapabusiness.com/servicios/itin/): solicitud y renovación como Agente Tramitador Certificado (CAA) del IRS.
 - [Bookkeeping y LLC](https://marilynmapabusiness.com/servicios/bookkeeping/): contabilidad mensual y apoyo en la formación de LLC.
 - [Permisos de Trabajo](https://marilynmapabusiness.com/servicios/permisos-de-trabajo/): ayuda con el llenado de formularios y documentos, no asesoría legal.

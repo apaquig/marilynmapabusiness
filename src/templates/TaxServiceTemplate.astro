@@ -1,0 +1,179 @@
+---
+// src/templates/TaxServiceTemplate.astro
+// Página individual de cada servicio de taxes. Textos en src/data/taxes/.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/taxes.css';
+import TaxHero from '../components/taxes/TaxHero.astro';
+import TaxIcon from '../components/taxes/TaxIcon.astro';
+import TaxTable from '../components/taxes/TaxTable.astro';
+import TaxChecklist from '../components/taxes/TaxChecklist.astro';
+import TaxFaq from '../components/taxes/TaxFaq.astro';
+import TaxProcess from '../components/taxes/TaxProcess.astro';
+import TaxClosing from '../components/taxes/TaxClosing.astro';
+import { cities } from '../data/cities';
+import { posts } from '../data/posts';
+import { taxServices, taxPath, ui, waLink, TAXES_UPDATED } from '../data/taxes';
+import type { Lang } from '../data/taxes/types';
+
+interface Props { lang: Lang; slug: string }
+const { lang, slug } = Astro.props;
+const service = taxServices.find((s) => s.slug === slug)!;
+const c = service[lang];
+const u = ui[lang];
+const WEBSITE = 'https://marilynmapabusiness.com';
+const currentPath = taxPath(lang, slug);
+const canonical = `${WEBSITE}${currentPath}`;
+const homeLink = lang === 'es' ? '/' : '/en/';
+const blogPrefix = lang === 'es' ? '/blog/' : '/en/blog/';
+const guides = service.guides.map((g) => posts.find((p) => p.slug === g)).filter((p) => !!p);
+const others = taxServices.filter((s) => s.slug !== slug);
+const nav = (Object.keys(u.nav) as (keyof typeof u.nav)[]).map((k) => ({ id: u.ids[k], label: u.nav[k] }));
+const money = (n: number) => `$${n.toLocaleString('en-US')}`;
+const organization = { '@type': 'FinancialService', '@id': `${WEBSITE}/#organization`, name: 'MAPA Business & Financial Services LLC' };
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: c.title, description: c.description,
+      dateModified: TAXES_UPDATED, inLanguage: lang,
+      isPartOf: { '@type': 'WebSite', '@id': `${WEBSITE}/#website`, url: WEBSITE, name: 'MAPA Business & Financial Services LLC' },
+      publisher: organization, mainEntity: { '@id': `${canonical}#service` },
+      primaryImageOfPage: `${WEBSITE}/images/taxes/${service.image}-1200.webp`,
+      citation: service.sources.map((s) => s.url),
+    },
+    {
+      '@type': 'Service', '@id': `${canonical}#service`, name: c.h1.join(' '), serviceType: c.name, description: c.answer, url: canonical,
+      provider: organization, availableLanguage: ['es', 'en'],
+      areaServed: [{ '@type': 'State', name: 'New Jersey' }, ...cities.map((city) => ({ '@type': 'City', name: `${city.name}, NJ` }))],
+    },
+    {
+      '@type': 'BreadcrumbList', '@id': `${canonical}#breadcrumb`,
+      itemListElement: [[u.home, homeLink], [u.taxes, taxPath(lang)], [c.name, currentPath]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${WEBSITE}${path}` })),
+    },
+    { '@type': 'FAQPage', '@id': `${canonical}#faq`, inLanguage: lang, mainEntity: c.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  ],
+};
+---
+<BaseLayout lang={lang} title={c.title} description={c.description} canonical={canonical} schema={schema} currentPath={currentPath} image={`/images/taxes/${service.image}-1200.webp`}>
+  <main class="tx">
+    <TaxHero lang={lang} h1={c.h1} intro={c.intro} whatsapp={c.whatsapp} image={service.image} imageAlt={c.imageAlt} />
+    <nav class="tx-crumbs tx-wrap" aria-label={u.breadcrumb}><a href={homeLink}>{u.home}</a><span aria-hidden="true">/</span><a href={taxPath(lang)}>{u.taxes}</a><span aria-hidden="true">/</span><span aria-current="page">{c.name}</span></nav>
+
+    <nav class="tx-subnav" aria-label={u.onPage}><ul class="tx-wrap">{nav.map((n) => <li><a href={`#${n.id}`}>{n.label}</a></li>)}</ul></nav>
+
+    <section class="tx-sec">
+      <div class="tx-wrap tx-problem">
+        <div>
+          <ul class="tx-questions">{c.questions.map((q) => <li>{q}</li>)}</ul>
+          <h2>{c.problem.h}</h2>
+          <p>{c.problem.p}</p>
+        </div>
+        <aside class="tx-answer" aria-labelledby="tx-quick">
+          <h2 id="tx-quick">{u.quick}</h2>
+          <p>{c.answer}</p>
+          <p class="tx-small"><time datetime={TAXES_UPDATED}>{u.updated}</time></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="tx-sec tx-soft" id={u.ids.what}>
+      <div class="tx-wrap tx-two">
+        <div><h2>{c.what.h}</h2>{c.what.html.map((p) => <p set:html={p} />)}</div>
+        <div><h2>{c.who.h}</h2><ul class="tx-ticks">{c.who.items.map((i) => <li>{i}</li>)}</ul></div>
+      </div>
+    </section>
+
+    <section class="tx-sec" id={u.ids.how}>
+      <div class="tx-wrap">
+        <h2>{c.how.h}</h2><p class="tx-lead">{c.how.p}</p>
+        <ol class="tx-flow">{c.how.steps.map((s) => <li><h3>{s.t}</h3><p>{s.d}</p></li>)}</ol>
+      </div>
+    </section>
+
+    <section class="tx-sec tx-soft" id={u.ids.topics}>
+      <div class="tx-wrap tx-side">
+        <div class="tx-side-head">
+          <h2>{c.topics.h}</h2><p>{c.topics.p}</p>
+          <a class="tx-btn tx-btn-wa" href={waLink(c.whatsapp)} target="_blank" rel="noopener" data-wa-position="topics"><TaxIcon name="wa" size={20} />{u.wa}</a>
+        </div>
+        <div class="tx-acc">
+          {c.topics.items.map((t) => (<details><summary><h3>{t.t}</h3></summary><div class="tx-acc-body" set:html={t.html} /></details>))}
+        </div>
+      </div>
+    </section>
+
+    <section class="tx-sec">
+      <div class="tx-wrap"><h2>{c.benefits.h}</h2><ul class="tx-benefits">{c.benefits.items.map((b) => <li><h3>{b.t}</h3><p>{b.d}</p></li>)}</ul></div>
+    </section>
+
+    <section class="tx-sec tx-soft" id={u.ids.docs}>
+      <div class="tx-wrap"><h2>{c.docs.h}</h2><p class="tx-lead">{c.docs.p}</p><TaxChecklist lang={lang} id={slug} whatsapp={c.whatsapp} groups={c.docs.groups} /></div>
+    </section>
+
+    <section class="tx-sec" id={u.ids.errors}>
+      <div class="tx-wrap"><h2>{c.errors.h}</h2><ul class="tx-errors">{c.errors.items.map((e) => <li><h3>{e.t}</h3><p>{e.d}</p></li>)}</ul></div>
+    </section>
+
+    <section class="tx-sec tx-dark">
+      <div class="tx-wrap"><h2>{c.risks.h}</h2><p class="tx-lead">{c.risks.p}</p><dl class="tx-risks">{c.risks.items.map((r) => <div><dt>{r.t}</dt><dd>{r.d}</dd></div>)}</dl></div>
+    </section>
+
+    <section class="tx-sec" id={u.ids.examples}>
+      <div class="tx-wrap">
+        <h2>{c.examples.h}</h2><p class="tx-lead">{c.examples.p}</p>
+        <div class="tx-examples" data-n={c.examples.items.length}>
+          {c.examples.items.map((e) => {
+            const max = Math.max(...e.lines.map((l) => l.v));
+            return (
+              <article class="tx-ex">
+                <h3>{e.t}</h3><p>{e.who}</p>
+                <ul>{e.lines.map((l) => (<li class={`is-${l.kind ?? 'plain'}`}><span>{l.k}</span><b>{l.kind === 'minus' && l.v > 0 ? '−' : ''}{money(l.v)}</b><i aria-hidden="true"><em style={`width:${l.v ? Math.max(1.5, (l.v / max) * 100) : 0}%`}></em></i></li>))}</ul>
+                <p class:list={['tx-ex-result', { good: e.result.good }]}><span>{e.result.k}</span><strong>{e.result.v}</strong></p>
+                <p class="tx-ex-note">{e.note}</p>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+
+    {c.tables.map((t) => (<section class="tx-sec tx-tight"><div class="tx-wrap"><h2>{t.h}</h2><TaxTable table={t} /></div></section>))}
+
+    {c.myths && (
+      <section class="tx-sec tx-tight"><div class="tx-wrap"><h2>{c.myths.h}</h2>
+        <dl class="tx-myths">{c.myths.items.map((m) => <div><dt><span class="tx-sr">{u.myth}: </span>{m.m}</dt><dd><span class="tx-sr">{u.reality}: </span>{m.r}</dd></div>)}</dl>
+      </div></section>
+    )}
+
+    <section class="tx-sec tx-soft">
+      <div class="tx-wrap tx-two tx-help">
+        <div><h2>{c.help.h}</h2><p>{c.help.p}</p>
+          <a class="tx-btn tx-btn-wa" href={waLink(c.whatsapp)} target="_blank" rel="noopener" data-wa-position="help"><TaxIcon name="wa" size={20} />{u.wa}</a></div>
+        <ul class="tx-ticks">{c.help.items.map((i) => <li>{i}</li>)}</ul>
+      </div>
+    </section>
+
+    <TaxProcess lang={lang} />
+
+    <section class="tx-sec tx-soft" id={u.ids.faq}>
+      <div class="tx-wrap tx-side"><div class="tx-side-head"><h2>{u.faq}</h2></div><TaxFaq faqs={c.faqs} /></div>
+    </section>
+
+    <section class="tx-sec">
+      <div class="tx-wrap tx-two">
+        <div><h2>{u.guides}</h2><ul class="tx-links">{guides.map((g) => <li><a href={`${blogPrefix}${g.slug}/`}>{g.title[lang]}</a></li>)}</ul></div>
+        <div><h2>{u.others}</h2><ul class="tx-links">{others.map((s) => <li><a href={taxPath(lang, s.slug)}>{s[lang].h1.join(' ')}</a></li>)}<li><a href={taxPath(lang)}>{lang === 'es' ? 'Todos los servicios de taxes' : 'All tax services'}</a></li></ul></div>
+      </div>
+    </section>
+
+    <TaxClosing lang={lang} whatsapp={c.whatsapp} title={c.ctaTitle} text={c.ctaText} />
+
+    <section class="tx-sec tx-sources"><div class="tx-wrap">
+      <h2>{u.sources}</h2>
+      <ul>{service.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a></li>)}</ul>
+      <p class="tx-small">{u.updated}. {u.disclaimer}</p>
+    </div></section>
+  </main>
+</BaseLayout>
+<script>import '../scripts/taxes.ts';</script>

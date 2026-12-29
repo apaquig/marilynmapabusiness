@@ -1,0 +1,118 @@
+---
+// src/templates/TaxHubTemplate.astro
+// Página principal de taxes (/servicios/taxes/ y /en/services/taxes/). Textos en src/data/taxes/index.ts.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/taxes.css';
+import TaxHero from '../components/taxes/TaxHero.astro';
+import TaxIcon from '../components/taxes/TaxIcon.astro';
+import TaxTable from '../components/taxes/TaxTable.astro';
+import TaxChecklist from '../components/taxes/TaxChecklist.astro';
+import TaxFaq from '../components/taxes/TaxFaq.astro';
+import TaxProcess from '../components/taxes/TaxProcess.astro';
+import TaxClosing from '../components/taxes/TaxClosing.astro';
+import { cities } from '../data/cities';
+import { taxServices, taxPath, ui, hub, waLink, TAXES_UPDATED } from '../data/taxes';
+import type { Lang, Table } from '../data/taxes/types';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = hub[lang];
+const u = ui[lang];
+const WEBSITE = 'https://marilynmapabusiness.com';
+const currentPath = taxPath(lang);
+const canonical = `${WEBSITE}${currentPath}`;
+const homeLink = lang === 'es' ? '/' : '/en/';
+const areaPrefix = lang === 'es' ? '/service-areas/' : '/en/service-areas/';
+const image = 'preparadora-de-impuestos-en-espanol-newark-nj';
+const organization = { '@type': 'FinancialService', '@id': `${WEBSITE}/#organization`, name: 'MAPA Business & Financial Services LLC' };
+const sourceLinks = [
+  { name: 'IRS: Tax year 2026 inflation adjustments', url: 'https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill' },
+  { name: 'IRS: Final rules on refunded credits (IR-2026-153)', url: 'https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens' },
+  { name: 'IRS: Publication 509 (2027), Tax Calendars', url: 'https://www.irs.gov/publications/p509' },
+  { name: 'IRS: Education credits', url: 'https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-and-llc' },
+  { name: 'New Jersey: Income Tax changes', url: 'https://www.nj.gov/treasury/taxation/individuals/incometaxchanges.shtml' },
+];
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: c.title, description: c.description, dateModified: TAXES_UPDATED, inLanguage: lang,
+      isPartOf: { '@type': 'WebSite', '@id': `${WEBSITE}/#website`, url: WEBSITE, name: 'MAPA Business & Financial Services LLC' },
+      publisher: organization, mainEntity: { '@id': `${canonical}#service` }, citation: sourceLinks.map((s) => s.url),
+    },
+    {
+      '@type': 'Service', '@id': `${canonical}#service`, name: c.h1.join(' '), serviceType: lang === 'es' ? 'Preparación de impuestos' : 'Tax preparation', description: c.answer, url: canonical,
+      provider: organization, availableLanguage: ['es', 'en'],
+      areaServed: [{ '@type': 'State', name: 'New Jersey' }, ...cities.map((city) => ({ '@type': 'City', name: `${city.name}, NJ` }))],
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog', name: c.servicesH,
+        itemListElement: taxServices.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', '@id': `${WEBSITE}${taxPath(lang, s.slug)}#service`, name: s[lang].h1.join(' '), url: `${WEBSITE}${taxPath(lang, s.slug)}` } })),
+      },
+    },
+    {
+      '@type': 'BreadcrumbList', '@id': `${canonical}#breadcrumb`,
+      itemListElement: [[u.home, homeLink], [u.taxes, currentPath]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${WEBSITE}${path}` })),
+    },
+    { '@type': 'FAQPage', '@id': `${canonical}#faq`, inLanguage: lang, mainEntity: c.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  ],
+};
+---
+<BaseLayout lang={lang} title={c.title} description={c.description} canonical={canonical} schema={schema} currentPath={currentPath}>
+  <main class="tx">
+    <TaxHero lang={lang} h1={c.h1} intro={c.intro} whatsapp={c.whatsapp} image={image} imageAlt={u.whoAlt} ratio="photo" />
+    <nav class="tx-crumbs tx-wrap" aria-label={u.breadcrumb}><a href={homeLink}>{u.home}</a><span aria-hidden="true">/</span><span aria-current="page">{u.taxes}</span></nav>
+
+    <section class="tx-sec tx-finder">
+      <div class="tx-wrap tx-side">
+        <div class="tx-side-head"><h2>{c.finderH}</h2><p>{c.finderP}</p></div>
+        <ul>{c.finder.map((f) => <li><a href={taxPath(lang, f.s)}><span>{f.q}</span><TaxIcon name="arrow" size={24} /></a></li>)}</ul>
+      </div>
+    </section>
+
+    <section class="tx-sec tx-soft" id={lang === 'es' ? 'servicios-de-taxes' : 'tax-services'}>
+      <div class="tx-wrap">
+        <h2>{c.servicesH}</h2>
+        <div class="tx-cards">
+          {taxServices.map((s) => {
+            const card = c.services[s.slug];
+            return (
+              <article class="tx-card">
+                <img src={`/images/taxes/${s.image}-640.webp`} srcset={`/images/taxes/${s.image}-640.webp 640w, /images/taxes/${s.image}-1200.webp 1200w`} sizes="(max-width: 760px) 100vw, 540px" width="640" height="360" loading="lazy" alt={s[lang].imageAlt} />
+                <div class="tx-card-body">
+                  <h3><TaxIcon name={s.icon} size={26} /><a href={taxPath(lang, s.slug)}>{s[lang].name}</a></h3>
+                  <p>{card.p}</p>
+                  <ul class="tx-ticks">{card.li.map((l) => <li>{l}</li>)}</ul>
+                  <div class="tx-card-foot">
+                    <span class="tx-link" aria-hidden="true">{u.more}</span>
+                    <a class="tx-card-wa" href={waLink(s[lang].whatsapp)} target="_blank" rel="noopener" data-wa-position={`card_${s.slug}`} aria-label={`${u.wa}: ${s[lang].name}`}><TaxIcon name="wa" size={18} />{u.waShort}</a>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+
+    <section class="tx-sec">
+      <div class="tx-wrap tx-problem">
+        <div>
+          <h2>{c.datesH}</h2>
+          <ol class="tx-dates">{c.dates.map((d) => <li><time datetime={d.iso}>{d.d}</time><span>{d.t}</span></li>)}</ol>
+          <p class="tx-small">{c.datesNote}</p>
+        </div>
+        <aside class="tx-answer" aria-labelledby="tx-quick"><h2 id="tx-quick">{u.quick}</h2><p>{c.answer}</p><p class="tx-small"><time datetime={TAXES_UPDATED}>{u.updated}</time></p></aside>
+      </div>
+    </section>
+
+    <section class="tx-sec tx-soft"><div class="tx-wrap"><h2>{c.changesH}</h2><p class="tx-lead">{c.changesP}</p><TaxTable table={c.changes as unknown as Table} /></div></section>
+    <section class="tx-sec"><div class="tx-wrap"><h2>{c.compare.h}</h2><TaxTable table={c.compare as unknown as Table} wide /></div></section>
+    <section class="tx-sec tx-soft" id={u.ids.docs}><div class="tx-wrap"><h2>{c.docs.h}</h2><p class="tx-lead">{c.docs.p}</p><TaxChecklist lang={lang} id="taxes" whatsapp={c.whatsapp} groups={c.docs.groups} /></div></section>
+    <TaxProcess lang={lang} />
+    <section class="tx-sec tx-soft" id={u.ids.faq}><div class="tx-wrap tx-side"><div class="tx-side-head"><h2>{u.faq}</h2></div><TaxFaq faqs={c.faqs} /></div></section>
+    <TaxClosing lang={lang} whatsapp={c.whatsapp} title={c.ctaTitle} text={c.ctaText} />
+    <section class="tx-sec"><div class="tx-wrap"><h2>{u.cityH}</h2><p class="tx-lead">{u.cityP}</p><ul class="tx-cities">{cities.map((city) => <li><a href={`${areaPrefix}${city.slug}/taxes/`}>{city.name}</a></li>)}</ul></div></section>
+    <section class="tx-sec tx-sources"><div class="tx-wrap"><h2>{u.sources}</h2><ul>{sourceLinks.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a></li>)}</ul><p class="tx-small">{u.updated}. {u.disclaimer}</p></div></section>
+  </main>
+</BaseLayout>
+<script>import '../scripts/taxes.ts';</script>

@@ -1611,7 +1611,7 @@
     .stats-bar { gap: 30px; }
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 1150px) { /* solo encabezado: el menú completo no cabe por debajo de 1150px */
     nav#mainNav.mapa-navbar {
       height: 68px !important;
       padding: 0 16px !important;
@@ -1765,7 +1765,7 @@
     }
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 1150px) { /* solo encabezado: el menú completo no cabe por debajo de 1150px */
     /* Animación de apertura para un efecto sumamente dinámico y premium */
     @keyframes menuFadeIn {
       from {

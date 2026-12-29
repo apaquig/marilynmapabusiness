@@ -1,0 +1,30 @@
+---
+import TaxIcon from './TaxIcon.astro';
+import { ui, waLink } from '../../data/taxes';
+import type { Lang } from '../../data/taxes/types';
+interface Props { lang: Lang; id: string; whatsapp: string; groups: readonly { t: string; items: readonly string[] }[] }
+const { lang, id, whatsapp, groups } = Astro.props;
+const c = ui[lang];
+const total = groups.reduce((n, g) => n + g.items.length, 0);
+---
+<div class="tx-check" data-checklist={id} data-message={whatsapp} data-have={c.docsHave} data-missing={c.docsMissing}>
+  <div class="tx-check-groups">
+    {groups.map((g, gi) => (
+      <fieldset>
+        <legend>{g.t}</legend>
+        {g.items.map((item, i) => (
+          <label><input type="checkbox" value={item} name={`${id}-${gi}-${i}`} autocomplete="off" /><span>{item}</span></label>
+        ))}
+      </fieldset>
+    ))}
+  </div>
+  <div class="tx-check-foot">
+    <div class="tx-check-status">
+      <p aria-live="polite"><strong data-count>0</strong> {c.docsOf} {total} {c.docsDone}</p>
+      <div class="tx-check-bar" aria-hidden="true"><i data-bar></i></div>
+    </div>
+    <a class="tx-btn tx-btn-wa" data-send href={waLink(whatsapp)} target="_blank" rel="noopener" data-wa-position="checklist"><TaxIcon name="wa" size={20} />{c.docsSend}</a>
+    <button type="button" class="tx-reset" data-reset hidden>{c.docsReset}</button>
+  </div>
+  <p class="tx-small">{c.docsNote}</p>
+</div>

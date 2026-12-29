@@ -1,0 +1,14 @@
+---
+import type { Table } from '../../data/taxes/types';
+interface Props { table: Table; wide?: boolean }
+const { table, wide } = Astro.props;
+---
+<table class:list={['tx-table', { 'tx-table-wide': wide || table.head.length > 4 }]}>
+  <thead><tr>{table.head.map((h) => (h ? <th scope="col">{h}</th> : <td></td>))}</tr></thead>
+  <tbody>
+    {table.rows.map((r) => (
+      <tr><th scope="row">{r[0]}</th>{r.slice(1).map((cell, i) => <td data-label={table.head[i + 1]}>{cell}</td>)}</tr>
+    ))}
+  </tbody>
+</table>
+{table.note && <p class="tx-small">{table.note}</p>}

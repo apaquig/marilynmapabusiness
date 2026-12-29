@@ -3,6 +3,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { posts, type Post } from '../data/posts';
 import { postAnswers } from '../data/postAnswers';
+import { taxServiceForPost, taxPath } from '../data/taxes';
 import esDict from '../../public/locales/es.json';
 import enDict from '../../public/locales/en.json';
 
@@ -42,6 +43,7 @@ const answers = postAnswers[post.slug];
 const quickAnswer = answers ? answers.summary[lang] : null;
 const faqItems = answers ? answers.faq[lang] : [];
 const sources = answers?.sources ?? [];
+const taxService = taxServiceForPost(post.slug);
 
 // WhatsApp CTA with a message prefilled from the article
 const waText = lang === 'es'
@@ -234,6 +236,13 @@ const blogPostLinkPrefix = lang === 'es' ? '/blog/' : '/en/blog/';
           </div>
         ))}
       </section>
+    )}
+
+    {taxService && (
+      <p class="article-body">
+        {lang === 'es' ? 'Servicio relacionado: ' : 'Related service: '}
+        <a href={taxPath(lang, taxService.slug)}><strong>{taxService[lang].h1.join(' ')}</strong></a>
+      </p>
     )}
 
     {sources.length > 0 && (

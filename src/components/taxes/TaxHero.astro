@@ -1,0 +1,24 @@
+---
+import TaxIcon from './TaxIcon.astro';
+import { ui, waLink, PHONE, PHONE_HREF } from '../../data/taxes';
+import type { Lang } from '../../data/taxes/types';
+interface Props { lang: Lang; h1: readonly string[]; intro: string; whatsapp: string; image: string; imageAlt: string; ratio?: 'photo' | 'wide' }
+const { lang, h1, intro, whatsapp, image, imageAlt, ratio = 'wide' } = Astro.props;
+const c = ui[lang];
+---
+<header class="tx-hero">
+  <div class="tx-hero-in">
+    <div class="tx-hero-copy">
+      <h1>{h1[0]} <span>{h1[1]}</span></h1>
+      <p>{intro}</p>
+      <div class="tx-btns">
+        <a class="tx-btn tx-btn-wa" href={waLink(whatsapp)} target="_blank" rel="noopener" data-wa-position="hero"><TaxIcon name="wa" size={20} />{c.wa}</a>
+        <a class="tx-btn tx-btn-line" href={`tel:${PHONE_HREF}`}><TaxIcon name="phone" size={18} />{PHONE}</a>
+      </div>
+      <p class="tx-hero-proof"><a href="https://share.google/4FGVdCdjWbAcYgR1N" target="_blank" rel="noopener">{c.reviews}</a> <span>({c.reviewsNote})</span></p>
+    </div>
+    <div class="tx-hero-photo">
+      <img src={`/images/taxes/${image}-1200.webp`} srcset={`/images/taxes/${image}-640.webp 640w, /images/taxes/${image}-1200.webp 1200w`} sizes="(max-width: 900px) 100vw, 560px" width="1200" height={ratio === 'photo' ? 800 : 675} alt={imageAlt} fetchpriority="high" />
+    </div>
+  </div>
+</header>

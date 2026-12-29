@@ -1,0 +1,22 @@
+---
+// Cierre común: proceso, quién atiende y llamada a la acción.
+import TaxIcon from './TaxIcon.astro';
+import { ui, waLink, PHONE, PHONE_HREF } from '../../data/taxes';
+import type { Lang } from '../../data/taxes/types';
+interface Props { lang: Lang; whatsapp: string; title: string; text: string }
+const { lang, whatsapp, title, text } = Astro.props;
+const c = ui[lang];
+---
+<section class="tx-cta">
+  <div class="tx-wrap">
+    <h2>{title}</h2>
+    <p>{text}</p>
+    <div class="tx-btns">
+      <a class="tx-btn tx-btn-wa" href={waLink(whatsapp)} target="_blank" rel="noopener" data-wa-position="bottom"><TaxIcon name="wa" size={20} />{c.wa}</a>
+      <a class="tx-btn tx-btn-white" href={c.bookPath}>{c.book}</a>
+      <a class="tx-btn tx-btn-line" href={`tel:${PHONE_HREF}`}><TaxIcon name="phone" size={18} />{PHONE}</a>
+    </div>
+    <p class="tx-cta-office">{c.office}</p>
+  </div>
+</section>
+<a class="tx-float" href={waLink(whatsapp)} target="_blank" rel="noopener" data-wa-position="floating" aria-label={c.wa}><TaxIcon name="wa" size={24} /><span>{c.waShort}</span></a>
