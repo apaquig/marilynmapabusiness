@@ -4,7 +4,8 @@ import { services } from '../../data/services';
 import ServiceTemplate from '../../templates/ServiceTemplate.astro';
 
 export async function getStaticPaths() {
-  return services.map((service) => ({
+  // seguros-de-vida tiene su propia página (LifeInsuranceTemplate)
+  return services.filter((service) => service.slug !== 'seguros-de-vida').map((service) => ({
     params: { service: service.slug },
     props: { service },
   }));

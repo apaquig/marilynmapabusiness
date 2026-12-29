@@ -350,29 +350,31 @@ export const serviceDetails: Record<string, ServiceDetailContent> = {
   "seguros-de-vida": {
     es: `
       <h3>Protege el Futuro de tus Seres Queridos</h3>
-      <p>Un seguro de vida es una de las muestras de amor y responsabilidad más grandes que puedes tener con tu familia. Garantiza que en caso de tu ausencia física imprevista, tus seres queridos reciban un respaldo económico libre de impuestos para cubrir gastos funerales, hipotecas, deudas o la educación de tus hijos.</p>
+      <p>Un seguro de vida es una de las muestras de amor y responsabilidad más grandes que puedes tener con tu familia. Garantiza que en caso de tu ausencia física imprevista, tus seres queridos reciban un respaldo económico, por lo general libre de impuesto federal sobre ingresos, para cubrir gastos funerales, hipotecas, deudas o la educación de tus hijos.</p>
 
       <h3>¿Cuáles son las opciones de Seguros de Vida?</h3>
       <ul>
         <li><strong>Seguro de Vida a Término (Term Life):</strong> Ofrece protección por un período específico (como 10, 20 o 30 años). Es la opción más económica y con las primas mensuales más bajas para coberturas altas.</li>
-        <li><strong>Seguro de Vida Permanente (Whole Life):</strong> Te protege durante toda tu vida útil y acumula un valor en efectivo con el paso de los años, el cual funciona como un fondo de ahorro con intereses garantizados.</li>
+        <li><strong>Seguro de Vida Permanente (Whole Life):</strong> Te protege durante toda tu vida útil y acumula un valor en efectivo con el paso de los años, que crece con una tasa garantizada según el contrato.</li>
+        <li><strong>Seguro de Vida IUL (universal indexado):</strong> Seguro permanente con valor en efectivo que gana intereses según un índice, con piso y tope. Tiene costos y necesita pagos constantes. <a href="/servicios/seguros-de-vida/">Mira beneficios, requisitos y para quién es el IUL</a>.</li>
       </ul>
 
       <h3>Planes Accesibles para la Comunidad Latina</h3>
-      <p>Te ayudamos a cotizar y contratar pólizas de vida con aseguradoras de primer nivel que no requieren número de seguro social en muchos casos. Diseñamos planes desde $15 al mes que se ajustan perfectamente a tu presupuesto familiar.</p>
+      <p>Te ayudamos a cotizar pólizas de vida con aliados autorizados. Algunas aseguradoras aceptan ITIN. El precio depende de tu edad, tu salud y la cobertura, y buscamos opciones que se ajusten a tu presupuesto familiar.</p>
     `,
     en: `
       <h3>Protect the Future of Your Loved Ones</h3>
-      <p>Life insurance is one of the greatest gestures of love and responsibility you can have for your family. It guarantees that in the event of your unforeseen physical absence, your loved ones receive a tax-free financial payment to cover funeral costs, mortgages, debts, or your children's education.</p>
+      <p>Life insurance is one of the greatest gestures of love and responsibility you can have for your family. It guarantees that in the event of your unforeseen physical absence, your loved ones receive a payment, generally free of federal income tax, to cover funeral costs, mortgages, debts, or your children's education.</p>
 
       <h3>What are the Life Insurance options?</h3>
       <ul>
         <li><strong>Term Life Insurance:</strong> Provides protection for a specific period (such as 10, 20, or 30 years). It is the most affordable option with the lowest monthly premiums for high coverage.</li>
-        <li><strong>Whole Life Insurance:</strong> Protects you for your entire life and builds cash value over the years, which functions as a savings fund with guaranteed interest.</li>
+        <li><strong>Whole Life Insurance:</strong> Protects you for your entire life and builds cash value over the years, which grows at a guaranteed rate under the contract.</li>
+        <li><strong>IUL (Indexed Universal Life):</strong> Permanent insurance with cash value that earns interest based on an index, with a floor and a cap. It has costs and needs steady payments. <a href="/en/services/seguros-de-vida/">See IUL benefits, requirements and who it is for</a>.</li>
       </ul>
 
       <h3>Affordable Plans for the Latino Community</h3>
-      <p>We help you quote and contract life policies with top-tier insurance companies that do not require a Social Security Number in many cases. We design plans starting at $15 a month that fit perfectly into your family budget.</p>
+      <p>We help you get life insurance quotes through authorized partners. Some insurers accept an ITIN. The price depends on your age, health and coverage, and we look for options that fit your family budget.</p>
     `
   },
   "doble-nacionalidad": {

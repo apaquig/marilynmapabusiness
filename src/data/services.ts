@@ -192,8 +192,8 @@ export const services: Service[] = [
     intro: (city) => `Protege el futuro de tu familia con un seguro de vida en ${city}, NJ. Te ayudamos a encontrar el plan ideal según tu edad, necesidades y presupuesto para que tu familia esté protegida.`,
     keywords: ["seguro de vida", "life insurance", "seguro vida migrantes", "proteccion familiar"],
     faqs: [
-      { question: "¿Pueden los migrantes obtener seguro de vida en NJ?", answer: "Sí. Muchas aseguradoras ofrecen planes de vida para migrantes con o sin seguro social. Te ayudamos a encontrar el más adecuado." },
-      { question: "¿Cuánto cuesta un seguro de vida en New Jersey?", answer: "Los planes pueden empezar desde $20 al mes dependiendo de tu edad y cobertura. Te conseguimos varias cotizaciones." },
+      { question: "¿Pueden los migrantes obtener seguro de vida en NJ?", answer: "Sí. Algunas aseguradoras aceptan solicitudes con ITIN, según tu tiempo en el país, tu trabajo y tu identificación. La aprobación depende de cada aseguradora." },
+      { question: "¿Cuánto cuesta un seguro de vida en New Jersey?", answer: "Depende de tu edad, salud, tipo de seguro y cobertura. Un seguro a término suele costar menos que uno permanente como el IUL. Te ayudamos a comparar cotizaciones." },
     ],
     schemaType: "InsuranceAgency",
   },

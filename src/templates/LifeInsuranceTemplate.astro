@@ -1,0 +1,324 @@
+---
+// src/templates/LifeInsuranceTemplate.astro
+// Página principal de Seguros de Vida (IUL). Las páginas de ciudad siguen en CityServiceTemplate.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { cities } from '../data/cities';
+import { lifeInsurance, LIFE_INSURANCE_UPDATED } from '../data/lifeInsurance';
+import esDict from '../../public/locales/es.json';
+import enDict from '../../public/locales/en.json';
+
+interface Props {
+  lang: 'es' | 'en';
+}
+
+const { lang } = Astro.props;
+const c = lifeInsurance[lang];
+const ui = (lang === 'es' ? esDict : enDict) as any;
+
+const SLUG = 'seguros-de-vida';
+const WEBSITE = 'https://marilynmapabusiness.com';
+const currentPath = lang === 'es' ? `/servicios/${SLUG}/` : `/en/services/${SLUG}/`;
+const canonical = `${WEBSITE}${currentPath}`;
+const PHONE = '(862) 622-8339';
+const PHONE_HREF = '+18626228339';
+const WHATSAPP_URL = `https://wa.me/18626228339?text=${encodeURIComponent(c.whatsapp)}`;
+const homeLink = lang === 'es' ? '/' : '/en/';
+const bookLink = lang === 'es' ? '/es/citas/' : '/en/appointments/';
+const areaPrefix = lang === 'es' ? '/service-areas/' : '/en/service-areas/';
+const inLanguage = lang;
+
+const organization = {
+  '@type': 'FinancialService',
+  '@id': `${WEBSITE}/#organization`,
+  name: 'MAPA Business & Financial Services LLC',
+};
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${canonical}#webpage`,
+      url: canonical,
+      name: c.title,
+      description: c.description,
+      dateModified: LIFE_INSURANCE_UPDATED,
+      isPartOf: { '@type': 'WebSite', '@id': `${WEBSITE}/#website`, url: WEBSITE, name: 'MAPA Business & Financial Services LLC' },
+      publisher: organization,
+      about: { '@id': `${canonical}#iul` },
+      citation: c.sources.map((s) => s.url),
+      inLanguage,
+    },
+    {
+      '@type': 'DefinedTerm',
+      '@id': `${canonical}#iul`,
+      name: 'IUL',
+      alternateName: ['Indexed Universal Life', 'Seguro de vida universal indexado'],
+      description: c.answer,
+    },
+    {
+      '@type': 'Service',
+      '@id': `${canonical}#service`,
+      name: c.h1.join(' '),
+      serviceType: c.serviceName,
+      description: c.description,
+      url: canonical,
+      provider: organization,
+      availableLanguage: ['es', 'en'],
+      areaServed: [
+        { '@type': 'State', name: 'New Jersey' },
+        ...cities.map((city) => ({ '@type': 'City', name: `${city.name}, NJ` })),
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${canonical}#faq`,
+      inLanguage,
+      mainEntity: c.faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    },
+  ],
+};
+---
+
+<BaseLayout lang={lang} title={c.title} description={c.description} canonical={canonical} schema={schema} currentPath={currentPath}>
+  <nav class="breadcrumb" aria-label={lang === 'es' ? 'Ruta de navegación' : 'Breadcrumb'}>
+    <a href={homeLink}>{ui.nav.home}</a>
+    <span>›</span>
+    <a href={`${homeLink}#servicios`}>{ui.nav.services}</a>
+    <span>›</span>
+    <span>{c.serviceName}</span>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-tag">{c.tag}</div>
+    <h1><span>{c.h1[0]}</span> <span>{c.h1[1]}</span></h1>
+    <p class="page-intro">{c.intro}</p>
+    <div class="btn-group">
+      <a href={WHATSAPP_URL} target="_blank" rel="noopener" class="btn btn-wa">{c.btnWhatsapp}</a>
+      <a href={`tel:${PHONE_HREF}`} class="btn btn-phone">{c.btnCall} {PHONE}</a>
+    </div>
+  </div>
+
+  <article class="iul">
+    <section class="iul-answer" aria-labelledby="iul-answer">
+      <h2 id="iul-answer">{c.answerLabel}</h2>
+      <p>{c.answer}</p>
+      <dl>
+        {c.facts.map((f) => (<div><dt>{f.label}</dt><dd>{f.text}</dd></div>))}
+      </dl>
+      <p class="iul-small"><time datetime={LIFE_INSURANCE_UPDATED}>{c.updated}</time></p>
+    </section>
+
+    <section>
+      <h2>{c.what.h}</h2>
+      {c.what.p.map((p) => <p set:html={p} />)}
+      <h3>{c.example.h}</h3>
+      <p>{c.example.p}</p>
+      <table class="iul-example">
+        <thead><tr>{c.example.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+        <tbody>
+          {c.example.rows.map((r) => (<tr><th scope="row">{r[0]}</th><td><strong>{r[1]}</strong></td><td>{r[2]}</td></tr>))}
+        </tbody>
+      </table>
+      <p class="iul-small">{c.example.note}</p>
+    </section>
+
+    <section id={lang === 'es' ? 'beneficios' : 'benefits'}>
+      <h2>{c.benefits.h}</h2>
+      <p>{c.benefits.p}</p>
+      <ul class="iul-list">
+        {c.benefits.items.map((i) => (<li><h3>{i.t}</h3><p>{i.d}</p></li>))}
+      </ul>
+    </section>
+
+    <section id={lang === 'es' ? 'para-quien-es' : 'who-it-is-for'}>
+      <h2>{c.who.h}</h2>
+      <div class="iul-who">
+        <div class="iul-yes">
+          <h3>{c.who.yesTitle}</h3>
+          <ul>{c.who.yes.map((i) => <li>{i}</li>)}</ul>
+        </div>
+        <div class="iul-no">
+          <h3>{c.who.noTitle}</h3>
+          <ul>{c.who.no.map((i) => <li>{i}</li>)}</ul>
+        </div>
+      </div>
+      <p>{c.who.note}</p>
+    </section>
+
+    <section id={lang === 'es' ? 'requisitos' : 'requirements'}>
+      <h2>{c.reqs.h}</h2>
+      <p>{c.reqs.p}</p>
+      <ul class="iul-list">
+        {c.reqs.items.map((i) => (<li><h3>{i.t}</h3><p>{i.d}</p></li>))}
+      </ul>
+      <h3>{c.reqs.itinTitle}</h3>
+      <p set:html={c.reqs.itin} />
+      <div class="btn-group iul-cta">
+        <a href={WHATSAPP_URL} target="_blank" rel="noopener" class="btn btn-wa">{c.btnWhatsapp}</a>
+      </div>
+    </section>
+
+    <section id={lang === 'es' ? 'costos-y-riesgos' : 'costs-and-risks'}>
+      <h2>{c.risks.h}</h2>
+      <p>{c.risks.p}</p>
+      <ul class="iul-list">
+        {c.risks.items.map((i) => (<li><h3>{i.t}</h3><p>{i.d}</p></li>))}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{c.compare.h}</h2>
+      <table class="iul-compare">
+        <thead><tr>{c.compare.head.map((h) => (h ? <th scope="col">{h}</th> : <td></td>))}</tr></thead>
+        <tbody>
+          {c.compare.rows.map((r) => (
+            <tr>
+              <th scope="row">{r[0]}</th>
+              {r.slice(1).map((cell, i) => <td data-label={c.compare.head[i + 1]}>{cell}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="iul-small">{c.compare.note}</p>
+    </section>
+
+    <section>
+      <h2>{c.steps.h}</h2>
+      <ol class="iul-steps">
+        {c.steps.items.map((i) => (<li><h3>{i.t}</h3><p>{i.d}</p></li>))}
+      </ol>
+    </section>
+  </article>
+
+  <div class="faq-section">
+    <h2>{c.faqTitle}</h2>
+    <dl>
+      {c.faqs.map((f) => (<div class="faq-item"><dt>{f.q}</dt><dd>{f.a}</dd></div>))}
+    </dl>
+  </div>
+
+  <div class="cta-section">
+    <h2>{c.ctaTitle}</h2>
+    <p>{c.ctaText}</p>
+    <div class="btn-group">
+      <a href={WHATSAPP_URL} target="_blank" rel="noopener" class="btn btn-wa">{c.btnWhatsapp}</a>
+      <a href={bookLink} class="btn btn-red">{c.btnBook}</a>
+      <a href={`tel:${PHONE_HREF}`} class="btn btn-phone">{c.btnCall} {PHONE}</a>
+    </div>
+  </div>
+
+  <div class="iul iul-sources">
+    <h2>{c.sourcesTitle}</h2>
+    <ul>
+      {c.sources.map((s) => (<li><a href={s.url} target="_blank" rel="noopener">{s.name}</a></li>))}
+    </ul>
+    <p class="iul-small">{c.disclaimer}</p>
+  </div>
+
+  <div class="cities-section">
+    <div class="cities-inner">
+      <h2 class="section-label"><span>{ui.services.cities_where}</span> <span>{c.serviceName}</span></h2>
+      <p class="section-desc">{ui.services.cities_desc}</p>
+      <div class="cities-grid">
+        {cities.map((city) => (
+          <a href={`${areaPrefix}${city.slug}/${SLUG}/`} class="city-card">
+            <div>
+              <div class="city-name">{city.name}</div>
+              <div class="city-county">{city.county}</div>
+            </div>
+            <div class="city-link">{ui.services.local_attention}</div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .iul {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 32px;
+    color: #333;
+    line-height: 1.75;
+  }
+  .iul section { padding: 0; margin-bottom: 64px; scroll-margin-top: 100px; }
+  .iul h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: clamp(1.45rem, 3vw, 1.8rem);
+    line-height: 1.25;
+    color: #0f0f0f;
+    margin-bottom: 16px;
+    text-wrap: balance;
+  }
+  .iul h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.4;
+    color: #0f0f0f;
+    margin: 28px 0 8px;
+  }
+  .iul p { margin-bottom: 16px; }
+  .iul :global(p a), .iul-sources a { color: var(--red); text-decoration: underline; }
+  .iul .iul-small { font-size: 0.88rem; color: #555; }
+
+  .iul .iul-answer { background: #0f0f0f; border-radius: 12px; padding: 32px; }
+  .iul .iul-answer h2 { color: #fff; }
+  .iul .iul-answer p { color: #fff; font-size: 1.05rem; }
+  .iul .iul-answer dl { border-top: 1px solid rgba(255, 255, 255, 0.25); margin-top: 24px; padding-top: 20px; display: grid; gap: 14px; }
+  .iul .iul-answer dl div { display: grid; grid-template-columns: 170px 1fr; gap: 16px; }
+  .iul .iul-answer dt { font-weight: 700; color: #fff; }
+  .iul .iul-answer dd { color: #e5e5e5; }
+  .iul .iul-answer .iul-small { color: #c4c4c4; margin: 20px 0 0; font-size: 0.88rem; }
+
+  .iul-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 24px 40px; margin-top: 24px; }
+  .iul-list h3 { margin: 0 0 4px; }
+  .iul-list p { margin: 0; }
+
+  .iul-who { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+  .iul-who > div { border: 1px solid #ddd; border-radius: 12px; padding: 24px; }
+  .iul-who h3 { margin-top: 0; }
+  .iul-who ul { list-style: none; }
+  .iul-who li { position: relative; padding-left: 28px; margin-bottom: 10px; line-height: 1.6; }
+  .iul-who li::before { position: absolute; left: 0; font-weight: 700; }
+  .iul-yes li::before { content: '✓'; color: #15803d; }
+  .iul-no li::before { content: '✕'; color: var(--red); }
+
+  .iul table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; line-height: 1.5; }
+  .iul th, .iul table td { text-align: left; vertical-align: top; padding: 12px; border-bottom: 1px solid #ddd; }
+  .iul thead th { font-family: 'Montserrat', sans-serif; color: #0f0f0f; border-bottom: 2px solid #0f0f0f; }
+  .iul tbody th { color: #0f0f0f; }
+
+  .iul-steps { padding-left: 24px; }
+  .iul-steps li { margin-bottom: 16px; }
+  .iul-steps li::marker { font-weight: 700; color: var(--red); }
+  .iul-steps h3 { margin: 0; }
+  .iul-steps p { margin: 0; }
+  .iul-cta { justify-content: flex-start; margin-top: 24px; }
+
+  .iul-sources { padding-top: 56px; padding-bottom: 56px; }
+  .iul.iul-sources h2 { font-size: 1.2rem; }
+  .iul-sources ul { padding-left: 20px; margin-bottom: 24px; font-size: 0.92rem; }
+
+  @media (max-width: 700px) {
+    .iul { padding-left: 20px; padding-right: 20px; }
+    .iul section { margin-bottom: 48px; }
+    .iul .iul-answer { padding: 24px 20px; }
+    .iul .iul-answer dl div { grid-template-columns: 1fr; gap: 2px; }
+    .iul-list, .iul-who { grid-template-columns: 1fr; }
+    .iul-example th, .iul table.iul-example td { padding: 10px 6px; font-size: 0.88rem; }
+    .iul-compare thead { display: none; }
+    .iul-compare tr, .iul-compare tbody th, .iul table.iul-compare td { display: block; }
+    .iul-compare tr { padding: 14px 0; border-bottom: 1px solid #ddd; }
+    .iul-compare tbody th, .iul table.iul-compare td { border: 0; padding: 3px 0; }
+    .iul-compare tbody th { font-size: 1.05rem; }
+    .iul-compare td::before { content: attr(data-label) ': '; font-weight: 700; color: #0f0f0f; }
+  }
+</style>
