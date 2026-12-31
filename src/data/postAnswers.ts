@@ -14,6 +14,27 @@ export interface PostAnswers {
 }
 
 export const postAnswers: Record<string, PostAnswers> = {
+  "vivo-en-nj-trabajo-en-ny-pago-taxes-dos-veces-newark": {
+    summary: { es: "Si vives en New Jersey y trabajas en Nueva York no pagas doble si declaras bien: IT-203 de no residente en Nueva York, NJ-1040 con todos tus ingresos en New Jersey y el crédito Schedule NJ-COJ, que es la cantidad menor entre lo pagado a NY y el impuesto de NJ sobre ese ingreso. El impuesto de la ciudad de NY es para residentes de la ciudad.", en: "If you live in New Jersey and work in New York you do not pay twice if you file correctly: nonresident IT-203 in New York, NJ-1040 with all your income in New Jersey and the Schedule NJ-COJ credit, which is the lesser of tax paid to NY and NJ tax on that income. NYC income tax applies to city residents." },
+    faq: {
+      es: [
+        { q: "¿Pago taxes dos veces si vivo en NJ y trabajo en NY?", a: "No, si declaras bien. Presentas el IT-203 de no residente en Nueva York y el NJ-1040 en New Jersey, donde pides el crédito por impuestos pagados a otra jurisdicción (Schedule NJ-COJ)." },
+        { q: "¿Cuánto es el crédito de New Jersey por impuestos pagados a Nueva York?", a: "Es la cantidad menor entre el impuesto que pagaste a Nueva York sobre ese ingreso y la parte del impuesto de New Jersey que corresponde a ese mismo ingreso." },
+        { q: "¿Pago el impuesto de la ciudad de Nueva York si vivo en New Jersey?", a: "En general no: el impuesto personal sobre ingresos de la ciudad de Nueva York se cobra a quienes viven en la ciudad." },
+        { q: "¿Es igual si trabajo en Pennsylvania?", a: "No. Por el acuerdo recíproco NJ-PA, sobre el sueldo normalmente pagas solo a New Jersey. El acuerdo no cubre impuestos locales como el de Filadelfia." }
+      ],
+      en: [
+        { q: "Do I pay taxes twice if I live in NJ and work in NY?", a: "No, if you file correctly. You file nonresident Form IT-203 in New York and the NJ-1040 in New Jersey, where you claim the credit for taxes paid to other jurisdictions (Schedule NJ-COJ)." },
+        { q: "How much is the New Jersey credit for taxes paid to New York?", a: "It is the lesser of the tax you paid New York on that income and the share of New Jersey tax that applies to that same income." },
+        { q: "Do I pay New York City tax if I live in New Jersey?", a: "Generally no: New York City personal income tax applies to people who live in the city." },
+        { q: "Is it the same if I work in Pennsylvania?", a: "No. Under the NJ-PA reciprocal agreement you normally pay only New Jersey tax on wages. The agreement does not cover local taxes such as Philadelphia's." }
+      ]
+    },
+    sources: [
+      { name: "NJ Division of Taxation – GIT-3B Credit for Taxes Paid to Other Jurisdictions", url: "https://www.nj.gov/treasury/taxation/pdf/pubs/tgi-ee/git3b.pdf" },
+      { name: "NJ Division of Taxation – NJ-1040 instructions", url: "https://www.nj.gov/treasury/taxation/pdf/current/1040i.pdf" }
+    ]
+  },
   "itin-vence-31-diciembre-2026-como-renovarlo-newark-nj": {
     summary: { es: "El 31 de diciembre de 2026 vence el ITIN que no se usó en ninguna declaración federal de 2023, 2024 y 2025. Solo tienes que renovarlo si vas a usarlo en una declaración. Se hace con el Form W-7, junto con tus taxes, y tarda unas 7 semanas (9 a 11 en temporada alta). Con un Agente CAA no envías tu pasaporte por correo.", en: "On December 31, 2026, ITINs not used on any federal return for 2023, 2024 and 2025 expire. You only need to renew if you will use it on a return. You renew with Form W-7, together with your taxes, and it takes about 7 weeks (9 to 11 in peak season). With a CAA you do not mail your passport." },
     faq: {

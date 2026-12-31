@@ -5,6 +5,7 @@ export const personal: TaxService = {
   icon: 'person',
   image: 'declaracion-de-impuestos-personales-newark-nj',
   guides: [
+    'vivo-en-nj-trabajo-en-ny-pago-taxes-dos-veces-newark',
     'cuanto-tengo-que-ganar-para-declarar-taxes-2027-newark-nj',
     'reembolso-taxes-2027-cuando-llega-newark-nj',
     'cabeza-de-familia-requisitos-taxes-2027-newark-nj',
