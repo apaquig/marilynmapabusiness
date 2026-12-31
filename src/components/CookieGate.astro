@@ -1,0 +1,10 @@
+---
+/**
+ * Va en el <head>, ANTES de GTM, gtag y MetaPixel.
+ * La medición está activa salvo que la persona la haya rechazado en CookieNotice.astro.
+ * Toda etiqueta de medición nueva debe revisar window.mapaNoTrack antes de cargarse.
+ */
+---
+<script is:inline>
+  try { window.mapaNoTrack = localStorage.getItem('mapa-cookies') === 'no'; } catch (e) { window.mapaNoTrack = false; }
+</script>

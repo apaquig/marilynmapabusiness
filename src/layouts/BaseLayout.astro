@@ -1,6 +1,8 @@
 ---
 // src/layouts/BaseLayout.astro
 import MetaPixel from '../components/MetaPixel.astro';
+import CookieGate from '../components/CookieGate.astro';
+import CookieNotice from '../components/CookieNotice.astro';
 import '../styles/global.css';
 import { legalPaths } from '../data/legal';
 import { cities } from '../data/cities';
@@ -215,8 +217,9 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
 <html lang={lang} class="light-mode">
 <head>
   <meta charset="UTF-8" />
+  <CookieGate />
   <!-- Google Tag Manager -->
-  <script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  <script is:inline>if(!window.mapaNoTrack)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
   j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
@@ -224,7 +227,9 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
   <!-- End Google Tag Manager -->
 
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E9BVZ26P78" is:inline></script>
+  <script is:inline>
+    if (!window.mapaNoTrack) { var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-E9BVZ26P78'; document.head.appendChild(g); }
+  </script>
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -540,6 +545,8 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
           <span class="sep">•</span>
           <a href={lang === 'es' ? '/politica-de-privacidad-whatsapp/' : '/en/whatsapp-privacy-policy/'}>{lang === 'es' ? 'Privacidad WhatsApp' : 'WhatsApp Privacy'}</a>
           <span class="sep">•</span>
+          <button type="button" class="cookie-prefs-link" data-cookie-prefs>{lang === 'es' ? 'Preferencias de cookies' : 'Cookie preferences'}</button>
+          <span class="sep">•</span>
           <a href={lang === 'es' ? '/marilyn-paladinez/' : '/en/marilyn-paladinez/'}>{lang === 'es' ? 'Sobre MAPA' : 'About Us'}</a>
           <span class="sep">•</span>
           <a href={`${homeLink}#contacto`}>{lang === 'es' ? 'Contacto' : 'Contact'}</a>
@@ -567,5 +574,6 @@ const isCitasActive = activeSection === 'citas' || currentPath.includes('/citas'
     data-tracking-id="tk_92b14bc678ea4eb3b89a2a27dca3f16f"
     data-debug={import.meta.env.DEV ? 'true' : undefined}
   ></script>
+  <CookieNotice lang={lang} />
 </body>
 </html>
