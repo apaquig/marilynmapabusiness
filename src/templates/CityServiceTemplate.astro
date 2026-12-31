@@ -1,6 +1,7 @@
 ---
 // src/templates/CityServiceTemplate.astro
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { cardImage } from '../utils/cardImage';
 import { cities, type City } from '../data/cities';
 import { services, type Service } from '../data/services';
 import { serviceDetails } from '../data/serviceDetails';
@@ -783,7 +784,7 @@ const cityServiceLinkPrefix = lang === 'es' ? '/service-areas/' : '/en/service-a
           {otherServices.map((s) => (
             <a href={`${cityServiceLinkPrefix}${city.slug}/${s.slug}/`} class="service-card">
               <div class="service-card-img-wrap">
-                <img src={s.image} alt={t(`services.${s.slug}.title`) + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ'} class="service-card-img" loading="lazy" />
+                <img {...cardImage(s.image)} alt={t(`services.${s.slug}.title`) + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ'} class="service-card-img" loading="lazy" />
                 <span class="service-icon-badge">{s.icon}</span>
               </div>
               <div class="service-card-body">

@@ -1,6 +1,7 @@
 ---
 // src/templates/HomeTemplate.astro
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { cardImage } from '../utils/cardImage';
 import { cities } from '../data/cities';
 import { services } from '../data/services';
 import GoogleReviews from '../components/GoogleReviews.astro';
@@ -441,7 +442,7 @@ const getSlideKey = (slug: string) => {
           return (
             <a href={`${serviceLinkPrefix}${service.slug}/`} class={`service-card reveal ${delayClass}`}>
               <div class="service-card-img-wrap">
-                <img src={service.image} alt={t(`services.${service.slug}.title`) + (lang === 'es' ? ' en Newark, NJ — MAPA Business' : ' in Newark, NJ — MAPA Business')} class="service-card-img" loading="lazy" />
+                <img {...cardImage(service.image)} alt={t(`services.${service.slug}.title`) + (lang === 'es' ? ' en Newark, NJ — MAPA Business' : ' in Newark, NJ — MAPA Business')} class="service-card-img" loading="lazy" />
                 <span class="service-icon-badge">{service.icon}</span>
               </div>
               <div class="service-card-body">
@@ -549,7 +550,7 @@ const getSlideKey = (slug: string) => {
       <div class="process-steps">
         <div class="step-card reveal rv1">
           <div class="step-img-wrap">
-            <img src="/images/process/consulta-inicial-mapa-business-newark-nj.webp" alt={t("process.step1_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
+            <img {...cardImage('/images/process/consulta-inicial-mapa-business-newark-nj.webp')} alt={t("process.step1_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
             <span class="step-badge">{lang === 'es' ? 'Paso 1' : 'Step 1'}</span>
           </div>
           <div class="step-body">
@@ -560,7 +561,7 @@ const getSlideKey = (slug: string) => {
 
         <div class="step-card reveal rv2">
           <div class="step-img-wrap">
-            <img src="/images/process/plan-personalizado-mapa-business-newark-nj.webp" alt={t("process.step2_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
+            <img {...cardImage('/images/process/plan-personalizado-mapa-business-newark-nj.webp')} alt={t("process.step2_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
             <span class="step-badge">{lang === 'es' ? 'Paso 2' : 'Step 2'}</span>
           </div>
           <div class="step-body">
@@ -571,7 +572,7 @@ const getSlideKey = (slug: string) => {
 
         <div class="step-card reveal rv3">
           <div class="step-img-wrap">
-            <img src="/images/process/ejecucion-de-tramites-mapa-business-newark-nj.webp" alt={t("process.step3_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
+            <img {...cardImage('/images/process/ejecucion-de-tramites-mapa-business-newark-nj.webp')} alt={t("process.step3_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
             <span class="step-badge">{lang === 'es' ? 'Paso 3' : 'Step 3'}</span>
           </div>
           <div class="step-body">
@@ -582,7 +583,7 @@ const getSlideKey = (slug: string) => {
 
         <div class="step-card reveal rv4">
           <div class="step-img-wrap">
-            <img src="/images/process/resultados-clientes-mapa-business-newark-nj.webp" alt={t("process.step4_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
+            <img {...cardImage('/images/process/resultados-clientes-mapa-business-newark-nj.webp')} alt={t("process.step4_title") + (lang === 'es' ? ' — atención paso a paso en MAPA Business, Newark NJ' : ' — step-by-step service at MAPA Business, Newark NJ')} class="step-img" loading="lazy" />
             <span class="step-badge">{lang === 'es' ? 'Paso 4' : 'Step 4'}</span>
           </div>
           <div class="step-body">

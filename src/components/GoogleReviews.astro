@@ -302,7 +302,7 @@ function colorClass(name: string) {
                     class="review-avatar-img"
                     src={photo}
                     alt={author}
-                    loading="lazy"
+                    loading="lazy" width="40" height="40"
                     referrerpolicy="no-referrer"
                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
                   />
@@ -453,7 +453,7 @@ function colorClass(name: string) {
     const ownerText = lang === 'en' ? 'Owner response:' : 'Respuesta del propietario:';
 
     const avatarHtml = photo
-      ? `<img class="review-avatar-img" src="${esc(photo)}" alt="${esc(author)}" loading="lazy" referrerpolicy="no-referrer"
+      ? `<img class="review-avatar-img" src="${esc(photo)}" alt="${esc(author)}" loading="lazy" width="40" height="40" referrerpolicy="no-referrer"
              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
          <div class="review-avatar ${cc}" style="display:none;">${esc(initial)}</div>`
       : `<div class="review-avatar ${cc}">${esc(initial)}</div>`;

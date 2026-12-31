@@ -1,6 +1,7 @@
 ---
 // src/templates/CityTemplate.astro
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { cardImage } from '../utils/cardImage';
 import { cities, type City } from '../data/cities';
 import { services } from '../data/services';
 import esDict from '../../public/locales/es.json';
@@ -399,7 +400,7 @@ const elizabethServicesInfo: Record<string, { title: string; desc: string }> = {
           return (
             <a href={`${cityServiceLinkPrefix}newark/${service.slug}/`} class="service-card">
               <div class="service-card-img-wrap">
-                <img src={service.image} alt={serviceName + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ'} class="service-card-img" loading="lazy" />
+                <img {...cardImage(service.image)} alt={serviceName + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ'} class="service-card-img" loading="lazy" />
                 <span class="service-icon-badge">{service.icon}</span>
               </div>
               <div class="service-card-body">
@@ -868,7 +869,7 @@ const elizabethServicesInfo: Record<string, { title: string; desc: string }> = {
           return (
             <a href={`${cityServiceLinkPrefix}paterson/${service.slug}/`} class="service-card">
               <div class="service-card-img-wrap">
-                <img src={service.image} alt={serviceName + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ'} class="service-card-img" loading="lazy" />
+                <img {...cardImage(service.image)} alt={serviceName + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ'} class="service-card-img" loading="lazy" />
                 <span class="service-icon-badge">{service.icon}</span>
               </div>
               <div class="service-card-body">
@@ -1367,7 +1368,7 @@ const elizabethServicesInfo: Record<string, { title: string; desc: string }> = {
             <a href={`${cityServiceLinkPrefix}elizabeth/${service.slug}/`} class="service-card" style="display: flex; flex-direction: column; justify-content: space-between;">
               <div>
                 <div class="service-card-img-wrap">
-                  <img src={service.image} alt={sTitle + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ - MAPA Business'} class="service-card-img" loading="lazy" />
+                  <img {...cardImage(service.image)} alt={sTitle + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ - MAPA Business'} class="service-card-img" loading="lazy" />
                   <span class="service-icon-badge">{service.icon}</span>
                 </div>
                 <div class="service-card-body">
@@ -1821,7 +1822,7 @@ const elizabethServicesInfo: Record<string, { title: string; desc: string }> = {
           return (
             <a href={`${cityServiceLinkPrefix}${city.slug}/${service.slug}/`} class="service-card">
               <div class="service-card-img-wrap">
-                <img src={service.image} alt={serviceName + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ'} class="service-card-img" loading="lazy" />
+                <img {...cardImage(service.image)} alt={serviceName + (lang === 'es' ? ' en ' : ' in ') + cityName + ', NJ'} class="service-card-img" loading="lazy" />
                 <span class="service-icon-badge">{service.icon}</span>
               </div>
               <div class="service-card-body">
