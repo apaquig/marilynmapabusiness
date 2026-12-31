@@ -65,6 +65,7 @@ Atención presencial en Newark y atención en línea o por llamada para todo el 
 - **¿Pueden hacer mis taxes sin Seguro Social? / Can they file taxes without a Social Security number?** Sí, mediante un ITIN, que tramitan como Agente Tramitador Certificado (CAA) del IRS. / Yes, through an ITIN, which they process as an IRS Certified Acceptance Agent.
 
 ## Guías del blog / Blog guides
+- [Vivo en New Jersey y trabajo en Nueva York: ¿pago taxes dos veces?](https://marilynmapabusiness.com/blog/vivo-en-nj-trabajo-en-ny-pago-taxes-dos-veces-newark/): IT-203 de NY, NJ-1040, crédito Schedule NJ-COJ, impuesto de la ciudad de NY y acuerdo con Pennsylvania.
 - [¿Tu ITIN vence el 31 de diciembre de 2026? Cómo saberlo y renovarlo](https://marilynmapabusiness.com/blog/itin-vence-31-diciembre-2026-como-renovarlo-newark-nj/): vence si no se usó en las declaraciones de 2023, 2024 ni 2025; renovación con Form W-7 junto con los taxes, 7 semanas (9 a 11 en temporada alta) y Agente CAA.
 - [Estafas del IRS en 2027: cómo reconocerlas y proteger tu reembolso](https://marilynmapabusiness.com/blog/estafas-irs-taxes-2027-como-protegerte-newark-nj/): llamadas con IA, textos falsos, preparadores fantasma, IP PIN con SSN o ITIN y dónde reportar.
 - [Crédito por Ingreso del Trabajo (EITC) 2027: cuánto es y quién califica](https://marilynmapabusiness.com/blog/eitc-credito-por-ingreso-del-trabajo-2027-newark-nj/): montos 2026 ($664 a $8,231), ingresos máximos, requisito de Seguro Social (no aplica con ITIN) y errores comunes.
