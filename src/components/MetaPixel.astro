@@ -12,6 +12,7 @@ const PIXEL_ID = '989673483422937';
 ---
 <!-- Meta Pixel Code -->
 <script is:inline>
+if (!window.mapaNoTrack) {
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -22,6 +23,7 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '989673483422937');
 fbq('track', 'PageView');
+}
 
 (function () {
   if (window.__mapaWaPixel) return;

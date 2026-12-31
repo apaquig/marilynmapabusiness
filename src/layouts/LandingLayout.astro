@@ -1,5 +1,7 @@
 ---
 import MetaPixel from '../components/MetaPixel.astro';
+import CookieGate from '../components/CookieGate.astro';
+import CookieNotice from '../components/CookieNotice.astro';
 import Actions from '../components/lp/Actions.astro';
 import LegalNotice from '../components/lp/LegalNotice.astro';
 import { BRAND, PHONE, ATTRIBUTION_KEYS } from '../components/lp/config';
@@ -10,6 +12,7 @@ const { title, description, path, schema, thankYou = false, contactForm = false 
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
+  <CookieGate />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
   <title>{title}</title><meta name="description" content={description} />
@@ -19,12 +22,14 @@ const { title, description, path, schema, thankYou = false, contactForm = false 
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
-  <script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  <script is:inline>if(!window.mapaNoTrack)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
   j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-TW289QXQ');</script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E9BVZ26P78" is:inline></script>
+  <script is:inline>
+    if (!window.mapaNoTrack) { var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-E9BVZ26P78'; document.head.appendChild(g); }
+  </script>
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){ window.dataLayer.push(arguments); }
@@ -94,13 +99,14 @@ const { title, description, path, schema, thankYou = false, contactForm = false 
   <a class="skip" href="#contenido">Ir al contenido</a>
   <header class="topbar"><div class="topbar-inner"><img class="topbar-logo" src="/mapa-business-newark-nj-logo.png" width="191" height="54" alt={BRAND} loading="eager" decoding="async" /><a href={PHONE} data-button-location="header" class="header-call">Llamar <span>(862) 622-8339</span></a></div></header>
   <main id="contenido"><slot /></main>
-  <footer><div class="footer-inner"><strong>{BRAND}</strong><p>20 Bloomfield Pl, Newark, NJ 07104</p><a href={PHONE} data-button-location="footer">(862) 622-8339</a><LegalNotice /><a href="/es/privacy-policy/" target="_blank" rel="noopener">Política de Privacidad</a></div></footer>
+  <footer><div class="footer-inner"><strong>{BRAND}</strong><p>20 Bloomfield Pl, Newark, NJ 07104</p><a href={PHONE} data-button-location="footer">(862) 622-8339</a><LegalNotice /><a href="/es/privacy-policy/" target="_blank" rel="noopener">Política de Privacidad</a> <button type="button" class="cookie-prefs-link" data-cookie-prefs>Preferencias de cookies</button></div></footer>
   <div class="sticky-actions" aria-label="Contacto rápido"><Actions location="sticky" compact /></div>
   {contactForm && <>
     <script src="/js/script.js" is:inline></script>
     <script src="/js/ghl-form-confirmation.js" is:inline></script>
   <script src="https://link.msgsndr.com/js/external-tracking.js" data-tracking-id="tk_92b14bc678ea4eb3b89a2a27dca3f16f" is:inline></script>
   </>}
+  <CookieNotice lang="es" />
 </body>
 </html>
 <style is:global>

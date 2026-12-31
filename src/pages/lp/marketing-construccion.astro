@@ -1,5 +1,7 @@
 ---
 import MetaPixel from '../../components/MetaPixel.astro';
+import CookieGate from '../../components/CookieGate.astro';
+import CookieNotice from '../../components/CookieNotice.astro';
 import GoogleTags from '../../components/GoogleTags.astro';
 import { Image } from 'astro:assets';
 import heroImage from '../../../public/images/lp/marketing-para-construccion-new-jersey.webp';
@@ -89,6 +91,7 @@ const schema = [
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <CookieGate />
     <GoogleTags />
     <MetaPixel />
   </head>
@@ -235,12 +238,14 @@ const schema = [
         <div><strong>MAPA Business &amp; Financial Services LLC</strong><p>20 Bloomfield Pl, Newark, NJ 07104</p></div>
         <div><a href={phone}>(862) 622-8339</a><a href="/es/privacy-policy/">Política de privacidad</a></div>
       </div>
+      <p style="text-align:center;margin:12px 0 0"><button type="button" class="cookie-prefs-link" data-cookie-prefs>Preferencias de cookies</button></p>
     </footer>
 
     <div class="mobile-bar"><a href={whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="#consulta">Solicitar evaluación</a></div>
     <script src="/js/script.js" is:inline></script>
     <script src="/js/ghl-form-confirmation.js" is:inline></script>
     <script src="https://link.msgsndr.com/js/external-tracking.js" data-tracking-id="tk_92b14bc678ea4eb3b89a2a27dca3f16f" is:inline></script>
+    <CookieNotice lang="es" />
   </body>
 </html>
 

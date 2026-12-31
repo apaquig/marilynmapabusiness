@@ -1,8 +1,8 @@
 ---
-/** Google Tag Manager (GTM-TW289QXQ) + GA4 (G-E9BVZ26P78), igual que en BaseLayout. Para páginas que no usan un layout. */
+/** Google Tag Manager (GTM-TW289QXQ) + GA4 (G-E9BVZ26P78), igual que en BaseLayout. Para páginas que no usan un layout. Requiere <CookieGate /> antes. */
 ---
 <!-- Google Tag Manager -->
-<script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+<script is:inline>if(!window.mapaNoTrack)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
@@ -10,7 +10,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-E9BVZ26P78" is:inline></script>
+<script is:inline>
+  if (!window.mapaNoTrack) { var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-E9BVZ26P78'; document.head.appendChild(g); }
+</script>
 <script is:inline>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
