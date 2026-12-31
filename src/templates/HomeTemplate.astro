@@ -190,7 +190,6 @@ const getSlideKey = (slug: string) => {
   description={description}
   canonical={canonical}
   schema={schema}
-  loadMap={true}
   activeSection="hero"
   currentPath={currentPath}
 >
@@ -269,7 +268,11 @@ const getSlideKey = (slug: string) => {
         <div class="hero-ecosystem">
           <!-- Central Portrait of Marilyn -->
           <div class="portrait-frame">
-            <img src="/marilyn-paladinez-mapa-business-newark-nj.webp" alt={lang === 'es' ? 'Marilyn Paladinez, notaria pública y estratega financiera en Newark, NJ' : 'Marilyn Paladinez, notary public and financial strategist in Newark, NJ'} class="portrait-img" fetchpriority="high" width="1536" height="1024" />
+            <picture>
+              <!-- Celular vertical: la misma foto recortada a la parte visible (recorte centrado al 55%, igual que object-position) -->
+              <source media="(max-width: 992px) and (max-aspect-ratio: 7/10)" srcset="/marilyn-paladinez-mapa-business-newark-nj-movil.webp" width="840" height="1024" />
+              <img src="/marilyn-paladinez-mapa-business-newark-nj.webp" alt={lang === 'es' ? 'Marilyn Paladinez, notaria pública y estratega financiera en Newark, NJ' : 'Marilyn Paladinez, notary public and financial strategist in Newark, NJ'} class="portrait-img" fetchpriority="high" width="1536" height="1024" />
+            </picture>
 
             <!-- Mobile Dynamic Services Stream (Floating & Scaling Carousel in Hero) -->
             <div class="hero-stream-mobile" aria-label="Servicios destacados">
@@ -460,7 +463,7 @@ const getSlideKey = (slug: string) => {
         <div class="about-img-wrap reveal">
           <!-- Organic Blob Portrait Frame -->
           <div class="about-portrait-frame">
-            <img src="/marilyn-paladinez-notaria-publica-newark-nj.webp" alt={lang === 'es' ? 'Marilyn Paladinez, fundadora de MAPA Business & Financial Services en Newark, NJ' : 'Marilyn Paladinez, founder of MAPA Business & Financial Services in Newark, NJ'} class="about-portrait-img" />
+            <img src="/marilyn-paladinez-notaria-publica-newark-nj.webp" alt={lang === 'es' ? 'Marilyn Paladinez, fundadora de MAPA Business & Financial Services en Newark, NJ' : 'Marilyn Paladinez, founder of MAPA Business & Financial Services in Newark, NJ'} class="about-portrait-img" loading="lazy" width="1536" height="1024" />
           </div>
 
           <!-- Floating Badge 1 (Top Right): Atención personalizada -->
@@ -761,7 +764,22 @@ const getSlideKey = (slug: string) => {
   </section>
 
   <script define:vars={{ cities, cityLinkPrefix }}>
-    // Wait for Leaflet to be fully loaded
+    // Leaflet se descarga solo cuando la persona se acerca al mapa, para no frenar la carga inicial
+    const loadLeaflet = () => new Promise((resolve, reject) => {
+      if (window.L) { resolve(); return; }
+      const css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = '/vendor/leaflet/leaflet.css';
+      const cssReady = new Promise((done) => { css.onload = css.onerror = done; });
+      const js = document.createElement('script');
+      js.src = '/vendor/leaflet/leaflet.js';
+      js.onload = () => cssReady.then(resolve);
+      js.onerror = () => reject(new Error('leaflet.js'));
+      // Antes de global.css, para que los estilos propios del mapa sigan mandando
+      document.head.insertBefore(css, document.head.querySelector('link[rel="stylesheet"]'));
+      document.head.appendChild(js);
+    });
+
     const initMap = () => {
       const mapEl = document.getElementById('nj-map');
       if (!mapEl) return;
@@ -772,19 +790,15 @@ const getSlideKey = (slug: string) => {
         entries.forEach(entry => {
           if (entry.isIntersecting && !mapInitialized) {
             mapInitialized = true;
-            initializeMap();
             observer.disconnect();
+            loadLeaflet().then(initializeMap).catch((err) => console.warn('No se pudo cargar el mapa:', err));
           }
         });
-      }, { rootMargin: '200px' });
+      }, { rootMargin: '600px' });
 
       observer.observe(mapEl);
 
       function initializeMap() {
-        if (typeof L === 'undefined') {
-          console.error('Leaflet library (L) is not defined. Map tiles cannot be loaded.');
-          return;
-        }
         const map = L.map('nj-map', {
           center: [40.40, -74.40],
           zoom: 8.5,
